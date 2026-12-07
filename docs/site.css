@@ -95,10 +95,10 @@ h2 { font-family: var(--serif); font-weight: 350; font-variation-settings: "opsz
 .caveat h2 { font-size: 30px; color: #f3d2c0; }
 .caveat p { margin-top: 12px; color: var(--muted); line-height: 1.7; }
 
-footer { border-top: 1px solid #1d1a2e; padding: 34px 0 48px; color: var(--faint); font-size: 14px; }
+footer { border-top: 1px solid #1d1a2e; padding: 34px 0 48px; color: var(--muted); font-size: 14px; }
 .footer-inner { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
 footer nav { display: flex; gap: 18px; }
-footer a { text-decoration: none; color: var(--muted); }
+footer a { text-decoration: none; color: var(--text); }
 footer a:hover { color: var(--text); }
 
 @media (max-width: 860px) {
@@ -106,6 +106,7 @@ footer a:hover { color: var(--text); }
   .cards { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
   *, *::before { animation: none !important; }
   .term p { opacity: 1; }
 }
