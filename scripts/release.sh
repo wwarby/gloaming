@@ -81,7 +81,8 @@ xcodebuild -exportArchive -archivePath $OUT/Gloaming.xcarchive -exportPath $OUT/
 APP=$OUT/export/Gloaming.app
 codesign --verify --deep --strict --verbose=2 $APP
 for bin in $APP/Contents/MacOS/Gloaming $APP/Contents/MacOS/gloaming-watchdog; do
-  codesign -dv $bin 2>&1 | grep -q 'flags=0x10000(runtime)' || { echo "hardened runtime missing on $bin" >&2; exit 1; }
+  info=$(codesign -dv $bin 2>&1)
+  [[ $info == *'(runtime)'* ]] || { echo "hardened runtime missing on $bin" >&2; exit 1; }
 done
 
 step "Notarise and staple the app"
