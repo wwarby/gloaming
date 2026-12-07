@@ -39,7 +39,7 @@ free_kb() { df -k /System/Volumes/Data | awk 'NR == 2 {print $4}'; }
 
 echo "Free space: $(df -h /System/Volumes/Data | awk 'NR == 2 {print $4 " of " $2}')"
 
-running="$(pgrep -fl "xcodebuild.*gloaming|swift-build.*gloaming|functional-test.sh|notarytool submit" || true)"
+running="$(pgrep -ifl "xcodebuild.*gloaming|swift-(build|test|frontend).*gloaming|scratch/core-build|functional-test.sh|release.sh|notarytool submit" || true)"
 if [[ -n "$running" ]]; then
   echo "Still running:"; echo "$running" | sed 's/^/  /'
 fi

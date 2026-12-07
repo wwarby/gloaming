@@ -33,9 +33,9 @@ more, Fade 3 s.
 
 ## Agent input
 - [ ] With "Stay Dark While Agents Work" on and Input Monitoring granted:
-      while black, `Tests/Functional/probe move` (a synthetic mouse nudge)
+      while black, `scratch/functional/probe move` (a synthetic mouse nudge; the functional test builds the probe)
       leaves the screen black; touching the trackpad wakes it.
-- [ ] Turn it off: `probe move` wakes the screen.
+- [ ] Turn it off: `scratch/functional/probe move` wakes the screen.
 - [ ] Revoke Input Monitoring and relaunch: menu shows "Allow Input
       Monitoring…"; synthetic input wakes the screen (safe fallback).
 

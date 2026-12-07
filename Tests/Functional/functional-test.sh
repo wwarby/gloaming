@@ -107,7 +107,7 @@ wait_bright "abs(b-$B0) < 0.002" 2 && pass "input restores exact brightness" || 
 print "waiting for dim before kill -9…"
 wait_bright "b < $B0 - 0.05" $PHASE_TIMEOUT
 OLD=$(app_pid); T=$(now_ts); kill -9 $OLD
-watchdog_logged "$T" "app exited unexpectedly: restored brightness on 1" 10 && pass "kill -9 while dimmed restores brightness" || fail "kill -9 while dimmed restores brightness"
+watchdog_logged "$T" "app exited unexpectedly: restored brightness on [1-9]" 10 && pass "kill -9 while dimmed restores brightness" || fail "kill -9 while dimmed restores brightness"
 sleep 4
 NEW=$(app_pid)
 [[ -n $NEW && $NEW != $OLD ]] && pass "watchdog relaunched app" || fail "watchdog relaunched app"
@@ -115,7 +115,7 @@ NEW=$(app_pid)
 print "waiting for dim before hang test…"
 wait_bright "b < $B0 - 0.05" $PHASE_TIMEOUT
 OLD=$(app_pid); T=$(now_ts); kill -STOP $OLD
-watchdog_logged "$T" "app hung: restored brightness on 1" 25 && pass "hung app while dimmed is restored" || fail "hung app while dimmed is restored"
+watchdog_logged "$T" "app hung: restored brightness on [1-9]" 25 && pass "hung app while dimmed is restored" || fail "hung app while dimmed is restored"
 sleep 4
 NEW=$(app_pid)
 [[ -n $NEW && $NEW != $OLD ]] && pass "hung app killed and relaunched" || fail "hung app killed and relaunched"

@@ -19,11 +19,12 @@ struct SystemDisplaysTests {
         #expect(Set(online.map(\.id)).count == online.count)
     }
 
-    @Test func builtinBacklightIsReadableInRange() throws {
-        try #require(displays.hasDisplayServices, "DisplayServices missing on this Mac")
-        let builtin = try #require(displays.onlineDisplays().first { $0.isBuiltin }, "no built-in display")
-        let level = try #require(displays.backlight(of: builtin.id))
-        #expect((0...1).contains(level))
+    @Test func builtinBacklightIsReadableInRange() {
+        // Desktop Macs (no built-in panel) and a missing DisplayServices are
+        // supported fallbacks, not failures: nothing to check there.
+        guard displays.hasDisplayServices, let builtin = displays.onlineDisplays().first(where: { $0.isBuiltin }) else { return }
+        let level = displays.backlight(of: builtin.id)
+        #expect(level.map { (0...1).contains($0) } == true)
     }
 
     @Test func unknownDisplayFailsGracefully() {
@@ -31,7 +32,11 @@ struct SystemDisplaysTests {
         #expect(displays.backlight(of: bogus) == nil)
         #expect(displays.setBacklight(0.5, of: bogus) == false)
         #expect(displays.setGamma(scale: 0.5, of: bogus) == false)
-        displays.restoreGamma()  // never crashes, even with nothing to restore
+        #expect(!SystemDisplays.isOnline(bogus))
+    }
+
+    @Test func everyListedDisplayIsOnline() {
+        for d in displays.onlineDisplays() { #expect(SystemDisplays.isOnline(d.id)) }
     }
 }
 

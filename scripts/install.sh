@@ -21,15 +21,23 @@ else
 fi
 [[ -d $APP ]] || { echo "no Gloaming.app at $APP" >&2; exit 1; }
 
-# Quit the running copy cleanly (restores brightness, stops its watchdog).
-if pgrep -xq Gloaming; then
-  osascript -e 'tell application id "com.wwarby.gloaming" to quit' || pkill -TERM -x Gloaming || true
-  for _ in {1..20}; do pgrep -xq Gloaming || break; sleep 0.25; done
+running() { pgrep -x Gloaming >/dev/null }
+
+# Quit any running copy cleanly (restores brightness, stops its watchdog).
+if running; then
+  osascript -e 'tell application id "com.wwarby.gloaming" to quit' 2>/dev/null || pkill -TERM -x Gloaming || true
+  for _ in {1..40}; do running || break; sleep 0.25; done
+  running && { echo "Gloaming is still running; quit it and try again." >&2; exit 1; }
 fi
 
 if [[ -d $DEST ]]; then
-  # Keep the old copy recoverable instead of deleting it.
-  trash $DEST
+  # Keep the old copy recoverable instead of deleting it. /usr/bin/trash
+  # arrived in macOS 15; Finder does the same job on macOS 14.
+  if command -v trash >/dev/null; then
+    trash $DEST
+  else
+    osascript -e "tell application \"Finder\" to delete POSIX file \"$DEST\"" >/dev/null
+  fi
 fi
 ditto $APP $DEST
 open $DEST
