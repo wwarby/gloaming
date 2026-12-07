@@ -29,7 +29,18 @@ pass() { print "PASS $1" }
 fail() { print "FAIL $1"; fails=$((fails + 1)) }
 bright() { $PROBE brightness }
 app_pid() { pgrep -f "$APP/Contents/MacOS/Gloaming" | head -1 }
-near() { python3 -c "import sys; sys.exit(0 if abs($1-$2) <= ${3:-0.002} else 1)" }
+# The relaunched app re-dims almost at once if the user is still idle, so the
+# watchdog's restore is checked in its log rather than by sampling brightness.
+watchdog_logged() {  # since-timestamp pattern timeout
+  local deadline=$((SECONDS + $3))
+  while (( SECONDS < deadline )); do
+    /usr/bin/log show --start "$1" --info --style compact \
+      --predicate 'subsystem == "com.wwarby.gloaming" AND category == "watchdog"' 2>/dev/null | grep -q "$2" && return 0
+    sleep 1
+  done
+  return 1
+}
+now_ts() { date '+%Y-%m-%d %H:%M:%S' }
 
 # Waits until brightness satisfies a python expression in b, or times out.
 wait_bright() {  # expr timeout
@@ -84,16 +95,16 @@ wait_bright "abs(b-$B0) < 0.002" 2 && pass "input restores exact brightness" || 
 
 print "waiting for dim before kill -9…"
 wait_bright "b < $B0 - 0.05" $PHASE_TIMEOUT
-OLD=$(app_pid); kill -9 $OLD
-wait_bright "abs(b-$B0) < 0.002" 5 && pass "kill -9 while dimmed restores brightness" || fail "kill -9 while dimmed restores brightness"
+OLD=$(app_pid); T=$(now_ts); kill -9 $OLD
+watchdog_logged "$T" "app exited unexpectedly: restored brightness on 1" 10 && pass "kill -9 while dimmed restores brightness" || fail "kill -9 while dimmed restores brightness"
 sleep 4
 NEW=$(app_pid)
 [[ -n $NEW && $NEW != $OLD ]] && pass "watchdog relaunched app" || fail "watchdog relaunched app"
 
 print "waiting for dim before hang test…"
 wait_bright "b < $B0 - 0.05" $PHASE_TIMEOUT
-OLD=$(app_pid); kill -STOP $OLD
-wait_bright "abs(b-$B0) < 0.002" 20 && pass "hung app while dimmed is restored" || fail "hung app while dimmed is restored"
+OLD=$(app_pid); T=$(now_ts); kill -STOP $OLD
+watchdog_logged "$T" "app hung: restored brightness on 1" 25 && pass "hung app while dimmed is restored" || fail "hung app while dimmed is restored"
 sleep 4
 NEW=$(app_pid)
 [[ -n $NEW && $NEW != $OLD ]] && pass "hung app killed and relaunched" || fail "hung app killed and relaunched"

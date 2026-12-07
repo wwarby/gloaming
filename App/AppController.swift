@@ -155,11 +155,23 @@ final class AppController: ObservableObject {
                 guard let self else { return }
                 self.engine.tick()
                 self.watchdog.heartbeat()
+                self.retryHardwareMonitorIfNeeded()
                 if self.engine.phase != self.phase || self.engine.isPaused != self.isPaused { self.refresh() }
                 let interval = self.engine.preferredTickInterval
                 try? await Task.sleep(for: .seconds(interval))
             }
         }
+    }
+
+    private var lastMonitorRetry: TimeInterval = 0
+
+    /// Input Monitoring may be granted while we run; pick it up without a relaunch.
+    private func retryHardwareMonitorIfNeeded() {
+        guard settings.ignoreSyntheticInput, !hardwareMonitor.isRunning else { return }
+        let now = ProcessInfo.processInfo.systemUptime
+        guard now - lastMonitorRetry >= 5 else { return }
+        lastMonitorRetry = now
+        if hardwareMonitor.start() { refresh() }
     }
 
     private func applySettings() {

@@ -52,6 +52,7 @@ public final class HardwareInputMonitor {
     private var tap: CFMachPort?
     private var source: CFRunLoopSource?
     private let log: EventLog
+    private var loggedNoPermission = false
 
     public init(log: EventLog) {
         self.log = log
@@ -69,7 +70,10 @@ public final class HardwareInputMonitor {
     public func start() -> Bool {
         guard tap == nil else { return true }
         guard Self.hasPermission else {
-            log.log("hardware input monitor: no Input Monitoring permission")
+            if !loggedNoPermission {
+                loggedNoPermission = true
+                log.log("hardware input monitor: no Input Monitoring permission; agent input will wake the screen")
+            }
             return false
         }
         let types: [CGEventType] = [
