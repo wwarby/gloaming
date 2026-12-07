@@ -39,9 +39,24 @@ free_kb() { df -k /System/Volumes/Data | awk 'NR == 2 {print $4}'; }
 
 echo "Free space: $(df -h /System/Volumes/Data | awk 'NR == 2 {print $4 " of " $2}')"
 
-running="$(pgrep -ifl "xcodebuild.*gloaming|swift-(build|test|frontend).*gloaming|scratch/core-build|functional-test.sh|release.sh|notarytool submit" || true)"
+# Only processes that belong to this checkout count: other projects have their
+# own release.sh and builds running at the same time.
+running=""
+pids="$(pgrep -if "xcodebuild|swift-(build|test|frontend)|scratch/core-build|functional-test.sh|release.sh|notarytool submit" | paste -sd, - || true)"
+if [[ -n "$pids" ]]; then
+  # One lsof call for every candidate's working directory ("p<pid>" then "n<path>").
+  cwds="$(lsof -a -d cwd -Fn -p "$pids" 2>/dev/null | awk '/^p/ {p = substr($0, 2)} /^n/ {print p " " substr($0, 2)}' || true)"
+  for pid in ${pids//,/ }; do
+    cmd="$(ps -o command= -p "$pid" 2>/dev/null || true)"
+    cwd="$(awk -v p="$pid" '$1 == p {sub(/^[^ ]+ /, ""); print}' <<< "$cwds")"
+    if [[ "$cmd" == *"$ROOT"* || "$cwd" == "$ROOT" || "$cwd" == "$ROOT"/* ]]; then
+      running+="  $pid $cmd"$'\n'
+    fi
+  done
+fi
+running="${running%$'\n'}"
 if [[ -n "$running" ]]; then
-  echo "Still running:"; echo "$running" | sed 's/^/  /'
+  echo "Still running:"; echo "$running"
 fi
 
 DELETE=(); KEEP=()
