@@ -1,0 +1,177 @@
+import DimCore
+import DimSystem
+import Foundation
+
+// gloaming-watchdog: a tiny helper the app starts at launch.
+//
+// It restores the screen brightness if the app dies (crash, kill -9) or
+// hangs while the screen is dimmed, then relaunches the app. See
+// WatchdogSupervisor (app side) and WatchdogPolicy/HangDetector (DimCore).
+//
+// Usage: gloaming-watchdog --parent-pid PID --journal PATH --app PATH
+//
+// Everything runs on the main queue.
+
+@MainActor
+final class Watchdog {
+    let log = UnifiedLog(subsystem: "com.wwarby.gloaming", category: "watchdog")
+    let parentPID: pid_t
+    let appPath: String
+    let journal: FileJournal
+    let relaunchLog: URL
+    var hang = HangDetector(now: ProcessInfo.processInfo.systemUptime)
+    var sawQuitToken = false
+    var beingTerminated = false
+    var finished = false
+    var sources: [DispatchSourceProtocol] = []
+
+    init(parentPID: pid_t, journalPath: String, appPath: String) {
+        self.parentPID = parentPID
+        self.appPath = appPath
+        let url = URL(fileURLWithPath: journalPath)
+        journal = FileJournal(url: url, log: log)
+        relaunchLog = url.deletingLastPathComponent().appendingPathComponent("watchdog-relaunches.json")
+    }
+
+    var uptime: TimeInterval { ProcessInfo.processInfo.systemUptime }
+
+    func run() {
+        watchPipe()
+        watchSignals()
+        watchTimer()
+        log.log("watching pid \(parentPID)")
+    }
+
+    // Pipe from the app: heartbeats, the quit token, then EOF when it's gone.
+    private func watchPipe() {
+        FileHandle.standardInput.readabilityHandler = { [weak self] handle in
+            let data = handle.availableData
+            if data.isEmpty { handle.readabilityHandler = nil }
+            DispatchQueue.main.async {
+                MainActor.assumeIsolated { self?.received(data) }
+            }
+        }
+    }
+
+    private func received(_ data: Data) {
+        if data.isEmpty {
+            parentGone()
+            return
+        }
+        if String(decoding: data, as: UTF8.self).contains(WatchdogPolicy.quitToken) { sawQuitToken = true }
+        hang.heartbeat(at: uptime)
+    }
+
+    // SIGTERM to us (logout, `killall`): give the app a moment to quit
+    // cleanly, then act on whatever happened without relaunching.
+    private func watchSignals() {
+        for sig in [SIGTERM, SIGINT, SIGHUP] {
+            signal(sig, SIG_IGN)
+            let source = DispatchSource.makeSignalSource(signal: sig, queue: .main)
+            source.setEventHandler { [weak self] in
+                MainActor.assumeIsolated { self?.terminated() }
+            }
+            source.resume()
+            sources.append(source)
+        }
+    }
+
+    private func terminated() {
+        beingTerminated = true
+        DispatchQueue.main.asyncAfter(deadline: .now() + 2) { [weak self] in
+            MainActor.assumeIsolated {
+                guard let self else { return }
+                // App still alive: it restarts us if needed; just go.
+                if kill(self.parentPID, 0) == 0 { exit(0) }
+                self.parentGone()
+            }
+        }
+    }
+
+    // Once a second: is the app hung while dimmed, or gone without EOF?
+    private func watchTimer() {
+        let timer = DispatchSource.makeTimerSource(queue: .main)
+        timer.schedule(deadline: .now() + 1, repeating: 1)
+        timer.setEventHandler { [weak self] in
+            MainActor.assumeIsolated { self?.check() }
+        }
+        timer.resume()
+        sources.append(timer)
+    }
+
+    private func check() {
+        if kill(parentPID, 0) != 0 && errno == ESRCH {
+            parentGone()
+            return
+        }
+        let dimmed = journal.load() != nil
+        guard hang.isHung(now: uptime, dimmed: dimmed) else { return }
+        log.log("app unresponsive for \(Int(HangDetector.timeout)) s while dimmed")
+        restoreBrightness(reason: "app hung")
+        // Killing it makes WindowServer revert its gamma tables and closes
+        // the pipe, so parentGone() relaunches it.
+        kill(parentPID, SIGKILL)
+        hang.heartbeat(at: uptime)
+    }
+
+    private func parentGone() {
+        guard !finished else { return }
+        finished = true
+        let action = WatchdogPolicy.onParentExit(cleanQuit: sawQuitToken, beingTerminated: beingTerminated,
+                                                 recentRelaunches: recentRelaunches().count)
+        switch action {
+        case .none:
+            log.log("app quit cleanly")
+        case .restore(let relaunch):
+            restoreBrightness(reason: "app exited unexpectedly")
+            if relaunch { relaunchApp() } else { log.log("not relaunching") }
+        }
+        exit(0)
+    }
+
+    private func restoreBrightness(reason: String) {
+        guard let record = journal.load() else {
+            log.log("\(reason): nothing to restore")
+            return
+        }
+        let n = Restorer.restore(record, using: SystemDisplays(log: log), log: log)
+        journal.clear()
+        log.log("\(reason): restored brightness on \(n) display(s)")
+    }
+
+    private func recentRelaunches() -> [Date] {
+        guard let data = try? Data(contentsOf: relaunchLog),
+              let dates = try? JSONDecoder().decode([Date].self, from: data) else { return [] }
+        return dates.filter { Date().timeIntervalSince($0) < WatchdogPolicy.relaunchWindow }
+    }
+
+    private func relaunchApp() {
+        try? JSONEncoder().encode(recentRelaunches() + [Date()]).write(to: relaunchLog, options: .atomic)
+        let open = Process()
+        open.executableURL = URL(fileURLWithPath: "/usr/bin/open")
+        open.arguments = ["-g", appPath, "--args", "--relaunched-by-watchdog"]
+        do {
+            try open.run()
+            open.waitUntilExit()
+            log.log("relaunched app (open exit \(open.terminationStatus))")
+        } catch {
+            log.log("relaunch failed: \(error)")
+        }
+    }
+}
+
+func argument(_ name: String) -> String? {
+    let args = CommandLine.arguments
+    guard let i = args.firstIndex(of: name), i + 1 < args.count else { return nil }
+    return args[i + 1]
+}
+
+guard let parent = argument("--parent-pid").flatMap({ pid_t($0) }),
+      let journalPath = argument("--journal"), let appPath = argument("--app") else {
+    FileHandle.standardError.write(Data("usage: gloaming-watchdog --parent-pid PID --journal PATH --app PATH\n".utf8))
+    exit(2)
+}
+
+let watchdog = Watchdog(parentPID: parent, journalPath: journalPath, appPath: appPath)
+watchdog.run()
+dispatchMain()

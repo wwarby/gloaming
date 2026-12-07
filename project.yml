@@ -1,0 +1,75 @@
+name: Gloaming
+options:
+  bundleIdPrefix: com.wwarby
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+
+packages:
+  Core:
+    path: Core
+
+settings:
+  base:
+    DEVELOPMENT_TEAM: 57KPKGV2SY
+    # Distributed outside the App Store: Developer ID signing, hardened
+    # runtime (required for notarization), no sandbox (private API use).
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "Developer ID Application"
+    ENABLE_HARDENED_RUNTIME: YES
+    OTHER_CODE_SIGN_FLAGS: --timestamp
+    SWIFT_VERSION: "6.0"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    # scripts/release.sh sets both from the git tag / commit count.
+    MARKETING_VERSION: 1.0.0
+    CURRENT_PROJECT_VERSION: 1
+
+targets:
+  Gloaming:
+    type: application
+    platform: macOS
+    sources:
+      - path: App
+    resources:
+      - path: App/Assets.xcassets
+    dependencies:
+      - package: Core
+        product: DimCore
+      - package: Core
+        product: DimSystem
+      - target: GloamingWatchdog
+        embed: true
+        codeSign: true
+        copy:
+          destination: executables
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Gloaming
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationCategoryType: public.app-category.utilities
+        # Menu bar only: no Dock icon, no app switcher entry.
+        LSUIElement: true
+        NSHumanReadableCopyright: "© 2026 William Warby. MIT licence."
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.wwarby.gloaming
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: NO
+
+  GloamingWatchdog:
+    type: tool
+    platform: macOS
+    sources:
+      - path: Watchdog
+    dependencies:
+      - package: Core
+        product: DimCore
+      - package: Core
+        product: DimSystem
+    settings:
+      base:
+        PRODUCT_NAME: gloaming-watchdog
+        PRODUCT_BUNDLE_IDENTIFIER: com.wwarby.gloaming.watchdog
+        SKIP_INSTALL: YES

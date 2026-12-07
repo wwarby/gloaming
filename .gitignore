@@ -1,0 +1,9 @@
+scratch/
+build/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+.DS_Store
+.build/
+.swiftpm/
+Core/.build/
+Core/.swiftpm/
