@@ -83,6 +83,7 @@ Gloaming lives in the menu bar as a small moon. It has no Dock icon and no windo
 | **Launch at Login** | Starts Gloaming when you log in. | On |
 | **Check for Updates…** | Checks GitHub for a newer version now. | |
 | **Gloaming *version* on GitHub…** | Opens this repository. | |
+| **Report an Issue…** | Opens [GitHub Issues](https://github.com/wwarby/gloaming/issues) to report a bug or ask for a feature. Issues are read on a best-endeavours basis, with no guarantee they'll be fixed. | |
 | **Quit Gloaming** (⌘Q) | Restores the screen and quits. The Mac can sleep normally again. | |
 
 Settings are saved as you change them and kept across restarts and updates.
