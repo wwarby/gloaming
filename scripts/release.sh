@@ -98,10 +98,7 @@ notarise $OUT/Gloaming-app.zip
 xcrun stapler staple $APP
 
 step "Build, sign, notarise and staple the DMG"
-mkdir -p $OUT/dmg
-ditto $APP $OUT/dmg/Gloaming.app
-ln -s /Applications $OUT/dmg/Applications
-hdiutil create -volname Gloaming -srcfolder $OUT/dmg -fs HFS+ -format UDZO -ov $OUT/Gloaming.dmg -quiet
+scripts/make-dmg.sh $APP $OUT/Gloaming.dmg
 codesign --force --timestamp --sign "$SIGNING_IDENTITY" $OUT/Gloaming.dmg
 notarise $OUT/Gloaming.dmg
 xcrun stapler staple $OUT/Gloaming.dmg
