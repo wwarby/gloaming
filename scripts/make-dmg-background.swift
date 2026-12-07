@@ -105,4 +105,8 @@ let p = Process()
 p.executableURL = URL(fileURLWithPath: "/usr/bin/tiffutil")
 p.arguments = ["-cathidpicheck"] + paths + ["-out", tiff]
 try! p.run(); p.waitUntilExit()
+guard p.terminationStatus == 0 else {
+    FileHandle.standardError.write("tiffutil failed (\(p.terminationStatus)); \(tiff) not written\n".data(using: .utf8)!)
+    exit(1)
+}
 print("wrote \(tiff)")

@@ -22,13 +22,14 @@ WORK=$ROOT/scratch/dmg-build
 mkdir -p $WORK/stage/.background
 # Finder only sees the disk under /Volumes; the unique name keeps it apart from any open Gloaming disk.
 MNT=/Volumes/$BUILDNAME
-MOUNTED=0
+DEV=""
 cleanup() {
-  (( MOUNTED )) && { hdiutil detach $MNT -quiet -force 2>/dev/null || hdiutil detach /Volumes/$VOLNAME-$BUILDNAME -quiet -force 2>/dev/null; } || true
-  # Everything in $WORK is regenerated each run; scripts/clean.sh also removes it.
-  if mount | grep -qF " on $MNT "; then
-    echo "$MNT is still mounted; leaving $WORK for scripts/clean.sh. Eject it with: hdiutil detach $MNT" >&2
+  # Detach by device: after the rename the mount point is no longer $MNT.
+  if [[ -n $DEV ]]; then hdiutil detach $DEV -quiet -force 2>/dev/null && DEV=""; fi
+  if [[ -n $DEV ]] || hdiutil info | grep -qF "$WORK/rw.dmg"; then
+    echo "The build image is still attached ($DEV); leaving $WORK for scripts/clean.sh. Eject it with: hdiutil detach $DEV" >&2
   elif [[ -d $WORK ]]; then
+    # Everything in $WORK is regenerated each run.
     /bin/rm -rf -- $WORK
   fi
 }
@@ -43,8 +44,8 @@ SIZE_MB=$(( $(du -sm $WORK/stage | cut -f1) + 20 ))
 hdiutil create -volname $BUILDNAME -srcfolder $WORK/stage -fs HFS+ -format UDRW -megabytes $SIZE_MB \
   -ov $WORK/rw.dmg -quiet
 [[ -e $MNT ]] && { echo "$MNT already exists." >&2; exit 1; }
-hdiutil attach $WORK/rw.dmg -readwrite -noverify -noautoopen -quiet
-MOUNTED=1
+DEV=$(hdiutil attach $WORK/rw.dmg -readwrite -noverify -noautoopen | awk -F'\t' '/\/Volumes\// {print $1}' | tr -d ' ' | head -1)
+[[ -n $DEV ]] || { echo "Couldn't attach $WORK/rw.dmg" >&2; exit 1; }
 
 osascript <<APPLESCRIPT
 tell application "Finder"
@@ -86,10 +87,9 @@ $SETFILE -a V $MNT/.background $MNT/.VolumeIcon.icns
 $SETFILE -a C $MNT
 chmod -Rf go-w $MNT || true
 sync
-DEV=$(hdiutil info | awk -v m="$MNT" '$NF == m {print $1}')
 diskutil rename $DEV $VOLNAME >/dev/null
 hdiutil detach $DEV -quiet
-MOUNTED=0
+DEV=""
 
 hdiutil convert $WORK/rw.dmg -format UDZO -imagekey zlib-level=9 -ov -o $OUT -quiet
 print "Built $OUT"
