@@ -17,7 +17,7 @@
 Gloaming is a free, open-source menu bar app for macOS. It keeps your Mac awake and unlocked while AI agents work on it unattended, and fades the screen to black while you're away, so it isn't lighting up an empty room or burning a static image into the panel. Touch the keyboard or trackpad and the screen comes straight back, exactly as bright as it was.
 
 > [!WARNING]
-> **Use Gloaming at your own risk. No support of any kind is offered.** It's a tool its author built for his own use and publishes as is, with no warranty, no roadmap and no promise to answer issues or pull requests. It controls the backlight through a private Apple framework that a macOS update could break. An awake, unlocked Mac can be used by anyone who can reach it, so only run Gloaming somewhere you trust.
+> **Use Gloaming at your own risk. There's no warranty and no guaranteed support.** It's a tool its author built for his own use and publishes as is. You're welcome to [raise an issue](https://github.com/wwarby/gloaming/issues), but issues are handled on a best-endeavours basis, with no guarantee that any will be answered or acted on. It controls the backlight through a private Apple framework that a macOS update could break. An awake, unlocked Mac can be used by anyone who can reach it, so only run Gloaming somewhere you trust.
 
 ## Contents
 
@@ -33,6 +33,7 @@ Gloaming is a free, open-source menu bar app for macOS. It keeps your Mac awake 
 - [Limitations](#limitations)
 - [FAQ](#faq)
 - [Troubleshooting](#troubleshooting)
+- [Reporting a problem](#reporting-a-problem)
 - [Building from source](#building-from-source)
 - [Project layout](#project-layout)
 - [Licence](#licence)
@@ -165,7 +166,7 @@ These paths are covered by unit tests and by an end-to-end functional test that 
 
 **Why is it called Gloaming?** Gloaming is an old Scots word for twilight: the light that's left after the sun goes down.
 
-**Where do I report a bug?** You can open an issue, but there's no support and it may never be answered. Pull requests are welcome on the same terms.
+**Where do I report a bug or ask for a feature?** On [GitHub Issues](https://github.com/wwarby/gloaming/issues). See [Reporting a problem](#reporting-a-problem).
 
 ## Troubleshooting
 
@@ -177,6 +178,12 @@ These paths are covered by unit tests and by an end-to-end functional test that 
   ```bash
   log stream --info --predicate 'subsystem == "com.wwarby.gloaming"'
   ```
+
+## Reporting a problem
+
+There's no formal support, but you can [raise an issue on GitHub](https://github.com/wwarby/gloaming/issues) for a bug, a question or a feature request. Issues are looked at on a best-endeavours basis: there's no guarantee that any will be answered, fixed or acted on, and no timescale. Pull requests are welcome on the same terms.
+
+A good report says which version of Gloaming and macOS you're on, what you expected, what happened instead, and includes any relevant lines from the log (see [Troubleshooting](#troubleshooting)). You need a GitHub account, and issues are public.
 
 ## Building from source
 
@@ -227,4 +234,4 @@ It runs the unit tests, archives the app, signs it with the Developer ID certifi
 
 [MIT](LICENSE) © William Warby. Gloaming uses [Sparkle](https://sparkle-project.org) (MIT) for updates.
 
-The software is provided as is, without warranty of any kind, and the author is not liable for any damage or loss arising from its use. In plain English: you use Gloaming entirely at your own risk, and there's no support.
+The software is provided as is, without warranty of any kind, and the author is not liable for any damage or loss arising from its use. In plain English: you use Gloaming entirely at your own risk, and any help is on a best-endeavours basis only.
