@@ -34,7 +34,7 @@
         "image": "https://gloaming.wwarby.com/img/icon.png",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "macOS 14 or later",
-        "downloadUrl": "https://github.com/wwarby/gloaming/releases/latest",
+        "downloadUrl": "https://github.com/wwarby/gloaming/releases/latest/download/Gloaming.dmg",
         "isAccessibleForFree": true,
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "license": "https://opensource.org/licenses/MIT",
@@ -59,7 +59,7 @@
   }
   </script>
   <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="site.css?v=1">
+  <link rel="stylesheet" href="site.css?v=2">
 </head>
 <body>
   <a class="skip" href="#how">Skip to content</a>
@@ -74,7 +74,7 @@
         <p class="tag">Let your Mac work in the dark.</p>
         <p class="lede">Keeps your Mac awake and unlocked so your AI agents can carry on, and fades the screen to black while you're away.</p>
         <div class="cta">
-          <a class="btn btn-main" href="https://github.com/wwarby/gloaming/releases/latest">
+          <a class="btn btn-main" href="https://github.com/wwarby/gloaming/releases/latest/download/Gloaming.dmg">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>
             Download for Mac
           </a>
@@ -146,9 +146,16 @@
       <div>
         <h2>Install it</h2>
         <ol class="steps">
-          <li>Download the DMG from the <a href="https://github.com/wwarby/gloaming/releases/latest">latest release</a>, open it and drag Gloaming to Applications.</li>
+          <li>Download the <a href="https://github.com/wwarby/gloaming/releases/latest/download/Gloaming.dmg">DMG</a>, open it and drag Gloaming to Applications.</li>
           <li>Open it. It's signed and notarised by Apple, and a moon appears in the menu bar.</li>
           <li>Allow <strong>Input Monitoring</strong> when asked, so the screen can stay dark while agents work. Without it, any input wakes the screen.</li>
+        </ol>
+        <h3 class="sub" id="uninstall">Uninstall it</h3>
+        <ol class="steps">
+          <li>Click the moon in the menu bar and choose <strong>Quit Gloaming</strong>. Your screen brightness comes back as it quits.</li>
+          <li>Drag <strong>Gloaming</strong> from Applications to the Bin. That also removes it from your login items; if it's still listed in System Settings › General › Login Items, remove it there.</li>
+          <li>If you allowed Input Monitoring, remove Gloaming from System Settings › Privacy &amp; Security › Input Monitoring.</li>
+          <li>Optional: delete its leftover settings at <code>~/Library/Preferences/com.wwarby.gloaming.plist</code>, <code>~/Library/Application Support/com.wwarby.gloaming</code> and <code>~/Library/Caches/com.wwarby.gloaming</code>.</li>
         </ol>
       </div>
       <div class="caveat">
