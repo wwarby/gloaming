@@ -77,6 +77,11 @@ h1 { font-family: var(--serif); font-weight: 350; font-variation-settings: "opsz
 h2 { font-family: var(--serif); font-weight: 350; font-variation-settings: "opsz" 96; font-size: clamp(34px, 4vw, 46px); line-height: 1.1; color: var(--moon); }
 .demo p.body { margin-top: 18px; color: var(--muted); font-size: 17px; line-height: 1.7; }
 
+/* Menu screenshot */
+.menu-shot { grid-template-columns: 1fr 1fr; padding-top: 0; }
+.menu-shot picture { justify-self: center; }
+.menu-shot img { display: block; width: min(437px, 100%); height: auto; }
+
 /* Features */
 .cards { padding: 0 28px 110px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
 .cards article { padding: 30px 30px 32px; border-radius: 20px; background: linear-gradient(180deg, rgb(42 34 87 / 35%), rgb(27 24 56 / 15%)); border: 1px solid var(--line); }
@@ -107,6 +112,7 @@ footer a:hover { color: var(--text); }
 
 @media (max-width: 860px) {
   .demo, .install { grid-template-columns: 1fr; gap: 40px; }
+  .menu-shot { grid-template-columns: 1fr; }
   .cards { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
