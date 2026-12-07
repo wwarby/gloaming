@@ -64,6 +64,8 @@ Meanwhile, **Keep Mac Awake** stops the display and the system from idle-sleepin
 
 Gloaming lives in the menu bar as a small moon. It has no Dock icon and no windows: everything is in that one menu.
 
+<p align="center"><img src="docs/img/menu.png" width="437" alt="Gloaming's menu, open from the moon in the menu bar"></p>
+
 | Item | What it does | Default |
 | --- | --- | --- |
 | *Status line* | Shows what's happening now: "Dims after 2 min idle", "Dimmed", "Screen black", "Paused for 1 h" or "Dimming is off". | |
