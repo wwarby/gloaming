@@ -6,7 +6,8 @@
 # Needs the user to leave the keyboard and trackpad alone: each phase waits
 # (up to PHASE_TIMEOUT) for enough idle time. Touching the Mac mid-phase just
 # restarts that wait. Uses short test delays, then restores the app's
-# preferences as they were.
+# settings keys it changed (or removes them if they were absent). Don't change
+# Gloaming's settings from the menu while it runs.
 #
 # Checks: dim then black on idle; screencapture shows real content while
 # black; input restores the exact brightness; power assertions are held;
@@ -53,11 +54,21 @@ wait_bright() {  # expr timeout
   return 1
 }
 
-defaults export $BID $OUT/prefs-backup.plist 2>/dev/null || true
+# Save exactly the keys the test overwrites, so cleanup can put them back or
+# remove them. (Importing an exported plist doesn't remove keys that were
+# absent, which once left the test's 10-second delay in a real install.)
+OLD_SETTINGS=$(defaults export $BID - 2>/dev/null | python3 -c "
+import plistlib, sys
+try: print(plistlib.loads(sys.stdin.buffer.read()).get('settings.v1', b'').hex())
+except Exception: pass" || true)
+OLD_LOGIN=$(defaults read $BID loginItemSetUp 2>/dev/null || true)
 cleanup() {
   local pid=$(app_pid); [[ -n $pid ]] && kill $pid 2>/dev/null
   sleep 1
-  if [[ -s $OUT/prefs-backup.plist ]]; then defaults import $BID $OUT/prefs-backup.plist; fi
+  if [[ -n $OLD_SETTINGS ]]; then defaults write $BID settings.v1 -data $OLD_SETTINGS
+  else defaults delete $BID settings.v1 2>/dev/null; fi
+  if [[ -n $OLD_LOGIN ]]; then defaults write $BID loginItemSetUp -bool $OLD_LOGIN
+  else defaults delete $BID loginItemSetUp 2>/dev/null; fi
   [[ -n ${B0:-} ]] && $PROBE set $B0
 }
 trap cleanup EXIT
