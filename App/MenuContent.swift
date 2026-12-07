@@ -1,10 +1,12 @@
 import DimCore
+import Sparkle
 import SwiftUI
 
 /// The whole UI: a native menu (MenuBarExtra .menu style). Pickers render
 /// as submenus with a checkmark on the current choice.
 struct MenuContent: View {
     @ObservedObject var controller: AppController
+    let updater: SPUUpdater
 
     var body: some View {
         Text(controller.statusText)
@@ -54,6 +56,7 @@ struct MenuContent: View {
         Toggle("Launch at Login", isOn: Binding(
             get: { controller.launchAtLogin },
             set: { controller.setLaunchAtLogin($0) }))
+        Button("Check for Updates…") { updater.checkForUpdates() }
         Button("Gloaming \(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "?") on GitHub…") {
             NSWorkspace.shared.open(AppController.repoURL)
         }

@@ -132,7 +132,7 @@ Versions are numbered *year.month.n*, so 2026.12.1 is the first release of Decem
 The worst thing a dimmer can do is leave you with a black screen and no way to get it back. Gloaming has several layers of protection:
 
 - **The original brightness is saved to disk before anything changes**, and restored exactly on input, on pause, when dimming is turned off, when the Mac sleeps or wakes, when you switch users, when displays are connected or disconnected, on quit, and when the app is asked to stop (SIGTERM, SIGINT, SIGHUP).
-- **A watchdog** (`gloaming-watchdog`, a tiny helper inside the app bundle) keeps an eye on the app. If the app crashes or is force-quit while the screen is dimmed, the watchdog restores the brightness and relaunches it. If the app stops responding for 10 seconds while dimmed, the watchdog restores the brightness, ends the app and relaunches it. It gives up after 3 relaunches in 10 minutes, so it can never loop.
+- **A watchdog** (`gloaming-watchdog`, a tiny helper inside the app bundle) keeps an eye on the app. If the app crashes or is force-quit while the screen is dimmed, the watchdog restores the brightness and relaunches it. If the app stops responding for 4 seconds while dimmed, the watchdog restores the brightness, ends the app and relaunches it. It gives up after 3 relaunches in 10 minutes, so it can never loop.
 - **Gamma resets itself.** macOS reverts colour-table changes automatically when the process that made them exits, so only the backlight needs the journal and the watchdog.
 - **At the next launch**, if a saved brightness is still on disk because everything else failed, Gloaming restores it before doing anything else.
 
@@ -167,7 +167,7 @@ These paths are covered by unit tests and by an end-to-end functional test that 
 
 ## Troubleshooting
 
-- **The screen stays dark after I come back.** Move the pointer or touch the trackpad; a key press can be missed while a password field has focus. If the app has hung, the watchdog restores the screen within about 10 seconds and relaunches Gloaming.
+- **The screen stays dark after I come back.** Move the pointer or touch the trackpad; a key press can be missed while a password field has focus. If the app has hung, the watchdog restores the screen within about 4 seconds and relaunches Gloaming.
 - **Agents keep waking the screen.** Check that **Stay Dark While Agents Work** is on and that Gloaming is allowed in **System Settings › Privacy & Security › Input Monitoring**. If **Allow Input Monitoring…** shows in the menu, the permission is missing.
 - **The Mac still locks.** Check that **Keep Mac Awake** is on and Gloaming is running (the moon is in the menu bar). Closing the lid will still sleep a MacBook.
 - **Logs.** Every capture, restore, fallback and relaunch is logged. To watch them live:

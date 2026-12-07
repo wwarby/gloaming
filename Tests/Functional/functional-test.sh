@@ -6,7 +6,8 @@
 # Needs the user to leave the keyboard and trackpad alone: each phase waits
 # (up to PHASE_TIMEOUT) for enough idle time. Touching the Mac mid-phase just
 # restarts that wait. Uses short test delays, then restores the app's
-# preferences as they were.
+# settings keys it changed (or removes them if they were absent). Don't change
+# Gloaming's settings from the menu while it runs.
 #
 # Checks: dim then black on idle; screencapture shows real content while
 # black; input restores the exact brightness; power assertions are held;
@@ -29,7 +30,18 @@ pass() { print "PASS $1" }
 fail() { print "FAIL $1"; fails=$((fails + 1)) }
 bright() { $PROBE brightness }
 app_pid() { pgrep -f "$APP/Contents/MacOS/Gloaming" | head -1 }
-near() { python3 -c "import sys; sys.exit(0 if abs($1-$2) <= ${3:-0.002} else 1)" }
+# The relaunched app re-dims almost at once if the user is still idle, so the
+# watchdog's restore is checked in its log rather than by sampling brightness.
+watchdog_logged() {  # since-timestamp pattern timeout
+  local deadline=$((SECONDS + $3))
+  while (( SECONDS < deadline )); do
+    /usr/bin/log show --start "$1" --info --style compact \
+      --predicate 'subsystem == "com.wwarby.gloaming" AND category == "watchdog"' 2>/dev/null | grep -q "$2" && return 0
+    sleep 1
+  done
+  return 1
+}
+now_ts() { date '+%Y-%m-%d %H:%M:%S' }
 
 # Waits until brightness satisfies a python expression in b, or times out.
 wait_bright() {  # expr timeout
@@ -42,11 +54,21 @@ wait_bright() {  # expr timeout
   return 1
 }
 
-defaults export $BID $OUT/prefs-backup.plist 2>/dev/null || true
+# Save exactly the keys the test overwrites, so cleanup can put them back or
+# remove them. (Importing an exported plist doesn't remove keys that were
+# absent, which once left the test's 10-second delay in a real install.)
+OLD_SETTINGS=$(defaults export $BID - 2>/dev/null | python3 -c "
+import plistlib, sys
+try: print(plistlib.loads(sys.stdin.buffer.read()).get('settings.v1', b'').hex())
+except Exception: pass" || true)
+OLD_LOGIN=$(defaults read $BID loginItemSetUp 2>/dev/null || true)
 cleanup() {
   local pid=$(app_pid); [[ -n $pid ]] && kill $pid 2>/dev/null
   sleep 1
-  if [[ -s $OUT/prefs-backup.plist ]]; then defaults import $BID $OUT/prefs-backup.plist; fi
+  if [[ -n $OLD_SETTINGS ]]; then defaults write $BID settings.v1 -data $OLD_SETTINGS
+  else defaults delete $BID settings.v1 2>/dev/null; fi
+  if [[ -n $OLD_LOGIN ]]; then defaults write $BID loginItemSetUp -bool $OLD_LOGIN
+  else defaults delete $BID loginItemSetUp 2>/dev/null; fi
   [[ -n ${B0:-} ]] && $PROBE set $B0
 }
 trap cleanup EXIT
@@ -84,16 +106,16 @@ wait_bright "abs(b-$B0) < 0.002" 2 && pass "input restores exact brightness" || 
 
 print "waiting for dim before kill -9…"
 wait_bright "b < $B0 - 0.05" $PHASE_TIMEOUT
-OLD=$(app_pid); kill -9 $OLD
-wait_bright "abs(b-$B0) < 0.002" 5 && pass "kill -9 while dimmed restores brightness" || fail "kill -9 while dimmed restores brightness"
+OLD=$(app_pid); T=$(now_ts); kill -9 $OLD
+watchdog_logged "$T" "app exited unexpectedly: restored brightness on [1-9]" 10 && pass "kill -9 while dimmed restores brightness" || fail "kill -9 while dimmed restores brightness"
 sleep 4
 NEW=$(app_pid)
 [[ -n $NEW && $NEW != $OLD ]] && pass "watchdog relaunched app" || fail "watchdog relaunched app"
 
 print "waiting for dim before hang test…"
 wait_bright "b < $B0 - 0.05" $PHASE_TIMEOUT
-OLD=$(app_pid); kill -STOP $OLD
-wait_bright "abs(b-$B0) < 0.002" 20 && pass "hung app while dimmed is restored" || fail "hung app while dimmed is restored"
+OLD=$(app_pid); T=$(now_ts); kill -STOP $OLD
+watchdog_logged "$T" "app hung: restored brightness on [1-9]" 25 && pass "hung app while dimmed is restored" || fail "hung app while dimmed is restored"
 sleep 4
 NEW=$(app_pid)
 [[ -n $NEW && $NEW != $OLD ]] && pass "hung app killed and relaunched" || fail "hung app killed and relaunched"

@@ -39,7 +39,7 @@ public enum WatchdogPolicy {
 /// Times are monotonic (system uptime, which stops during sleep), so a long
 /// sleep never looks like a hang.
 public struct HangDetector: Sendable {
-    public static let timeout: TimeInterval = 10
+    public static let timeout: TimeInterval = 4
 
     public private(set) var lastHeartbeat: TimeInterval
 
