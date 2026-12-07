@@ -71,12 +71,14 @@ struct WatchdogTests {
     }
 
     @Test func hangOnlyWhenDimmedAndHeartbeatStale() {
+        let t = HangDetector.timeout
         var h = HangDetector(now: 100)
-        #expect(!h.isHung(now: 105, dimmed: true))
+        #expect(!h.isHung(now: 100 + t - 0.5, dimmed: true))
         #expect(!h.isHung(now: 200, dimmed: false), "a stale heartbeat while not dimmed is harmless")
-        #expect(h.isHung(now: 110, dimmed: true))
+        #expect(h.isHung(now: 100 + t, dimmed: true))
         h.heartbeat(at: 109)
         #expect(!h.isHung(now: 110, dimmed: true))
+        #expect(t <= 5, "a hung app must not leave the screen dark for long")
         h.heartbeat(at: 50)  // out-of-order beat never moves time backwards
         #expect(h.lastHeartbeat == 109)
     }

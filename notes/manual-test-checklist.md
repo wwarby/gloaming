@@ -45,7 +45,7 @@ more, Fade 3 s.
       not relaunch.
 - [ ] `kill -9` while black: brightness restored within a second by the
       watchdog, app relaunches.
-- [ ] `kill -STOP` while black: within ~10 s the watchdog restores, kills and
+- [ ] `kill -STOP` while black: within ~4 s the watchdog restores, kills and
       relaunches the app.
 - [ ] Simulate a crash with the watchdog gone too (`kill -9` the watchdog, then
       the app, while black), then relaunch the app: it restores the
