@@ -8,6 +8,11 @@ options:
 packages:
   Core:
     path: Core
+  # Automatic updates: feed (appcast.xml) in the latest GitHub release,
+  # EdDSA-signed DMGs, key in the login Keychain. See scripts/release.sh.
+  Sparkle:
+    url: https://github.com/sparkle-project/Sparkle
+    from: 2.10.1
 
 settings:
   base:
@@ -38,6 +43,7 @@ targets:
         product: DimCore
       - package: Core
         product: DimSystem
+      - package: Sparkle
       - target: GloamingWatchdog
         embed: true
         codeSign: true
@@ -53,6 +59,11 @@ targets:
         # Menu bar only: no Dock icon, no app switcher entry.
         LSUIElement: true
         NSHumanReadableCopyright: "© 2026 William Warby. MIT licence."
+        SUFeedURL: https://github.com/wwarby/gloaming/releases/latest/download/appcast.xml
+        SUPublicEDKey: sTkvVqf+r3iIqOmnHMCroGVk2OiYyzG0dVsb5UWwDHQ=
+        SUEnableAutomaticChecks: true
+        SUAutomaticallyUpdate: true
+        SUScheduledCheckInterval: 86400
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.wwarby.gloaming

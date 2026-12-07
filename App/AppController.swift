@@ -128,23 +128,8 @@ final class AppController: ObservableObject {
     }
 
     var statusText: String {
-        switch phase {
-        case .off:
-            if !settings.dimmingEnabled { return "Dimming is off" }
-            return isPaused ? pausedText : "Dimming is off"
-        case .watching:
-            return "Dims after \(Format.duration(settings.dimDelay)) idle"
-        case .dimming, .dimmed:
-            return "Dimmed"
-        case .blacking, .black:
-            return "Screen black"
-        }
-    }
-
-    private var pausedText: String {
-        guard let until = engine.pausedUntil, until.isFinite else { return "Paused until resumed" }
-        let remaining = until - ProcessInfo.processInfo.systemUptime
-        return "Paused for \(Format.duration(max(60, remaining)))"
+        let remaining = engine.pausedUntil.map { $0 - ProcessInfo.processInfo.systemUptime }
+        return StatusText.describe(phase: phase, settings: settings, pauseRemaining: isPaused ? remaining : nil)
     }
 
     // MARK: - Internals
@@ -247,17 +232,4 @@ final class AppController: ObservableObject {
             UserDefaults.standard.set(data, forKey: Self.settingsKey)
         }
     }
-}
-
-enum Format {
-    static func duration(_ seconds: TimeInterval) -> String {
-        let s = Int(seconds.rounded())
-        if s < 60 { return "\(s) s" }
-        let m = s / 60
-        if m < 60 { return "\(m) min" }
-        let h = m / 60, rem = m % 60
-        return rem == 0 ? "\(h) h" : "\(h) h \(rem) min"
-    }
-
-    static func percent(_ v: Double) -> String { "\(Int((v * 100).rounded()))%" }
 }

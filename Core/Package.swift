@@ -15,5 +15,8 @@ let package = Package(
         .target(name: "DimCore"),
         .target(name: "DimSystem", dependencies: ["DimCore"]),
         .testTarget(name: "DimCoreTests", dependencies: ["DimCore"]),
+        // Runs against the real system, read-only: it never changes the
+        // brightness or the gamma of a real display.
+        .testTarget(name: "DimSystemTests", dependencies: ["DimSystem", "DimCore"]),
     ]
 )

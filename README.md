@@ -24,6 +24,7 @@ Nothing is drawn over the screen. It isn't a screensaver or a lock screen, so ag
 - **External displays** dim through gamma.
 - **Dim Now** and **Pause Dimming** (15 minutes, 1 hour, 3 hours, or until resumed).
 - **Launch at Login**, a menu bar icon only, and no Dock icon.
+- **Automatic updates:** checks GitHub for a new version once a day, downloads it in the background, verifies its signature and installs it. **Check for Updates…** is in the menu.
 - **Built not to leave you in the dark:** brightness comes back on quit, on sleep, when displays change, and on SIGTERM. A small watchdog restores it if the app crashes, is force-killed or hangs, then relaunches the app. A journal on disk restores it at the next launch if everything else failed.
 
 ## Install
@@ -32,7 +33,23 @@ Nothing is drawn over the screen. It isn't a screensaver or a lock screen, so ag
 
 On first launch Gloaming adds itself to your login items and asks for **Input Monitoring** permission, which "Stay Dark While Agents Work" needs. You can decline: the screen will then wake for agent input too.
 
+**If you quit it**, open it again like any other app: press ⌘-Space, type *Gloaming* and press Return, or double-click it in Applications. The moon reappears in the menu bar. It has no Dock icon and no window; everything is in that menu. It also starts by itself at login (**Launch at Login** in the menu, on by default).
+
 Closing the lid still puts a Mac to sleep unless an external display is connected. Gloaming doesn't change that, because preventing it needs admin rights.
+
+## Uninstall
+
+1. Click the moon in the menu bar and choose **Quit Gloaming**. Your screen brightness comes back as it quits.
+2. Drag **Gloaming** from Applications to the Bin. That also removes it from your login items; if it's still listed in System Settings › General › Login Items, remove it there.
+3. If you allowed Input Monitoring, remove Gloaming from System Settings › Privacy & Security › Input Monitoring.
+4. Optional: delete its leftover settings at `~/Library/Preferences/com.wwarby.gloaming.plist`, `~/Library/Application Support/com.wwarby.gloaming` and `~/Library/Caches/com.wwarby.gloaming`.
+
+## How it works
+
+- **Backlight:** the built-in display's brightness is set through Apple's private DisplayServices framework, which is what the brightness keys use. If that's unavailable, or for external displays, Gloaming scales the display's colour tables instead.
+- **Black:** the backlight goes to 0 *and* the colour tables are faded to black, because a panel at minimum backlight can still glow faintly. Neither change affects screenshots.
+- **Idle time** comes from macOS's own input timers. To tell your input from an agent's, Gloaming watches input events (listen-only, never changing them) and counts only those that came from a real device.
+- **Safety:** the brightness is saved to disk before anything changes, and restored on every exit path. A watchdog process restores it and relaunches Gloaming if the app dies or stops responding while the screen is dark.
 
 ## Build
 
@@ -44,8 +61,8 @@ xcodegen generate
 xcodebuild -project Gloaming.xcodeproj -scheme Gloaming -derivedDataPath scratch/DerivedData build
 ```
 
-`Tests/Functional/functional-test.sh` runs an end-to-end test on the real display. Release steps are in [CLAUDE.md](CLAUDE.md).
+`Tests/Functional/functional-test.sh` runs an end-to-end test on the real display (leave the Mac alone while it runs). Releases are built, signed and notarised locally with `scripts/release.sh`; see [CLAUDE.md](CLAUDE.md), which also describes the architecture.
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE). Gloaming uses [Sparkle](https://sparkle-project.org) (MIT) for updates.

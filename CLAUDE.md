@@ -1,10 +1,10 @@
 # Gloaming
 
-A hobby macOS menu bar app (Swift 6, SwiftUI, macOS 14+). It keeps the Mac awake and unlocked for AI agents working unattended, and dims then blackens the screen when the owner is idle, restoring it on real input. Free, MIT, no support, distributed only as a notarised DMG on GitHub Releases (never the App Store, so private APIs are fine). Maintained by agents: keep it small and dependency-free.
+A hobby macOS menu bar app (Swift 6, SwiftUI, macOS 14+). It keeps the Mac awake and unlocked for AI agents working unattended, and dims then blackens the screen when the owner is idle, restoring it on real input. Free, MIT, no support, distributed only as a notarised DMG on GitHub Releases (never the App Store, so private APIs are fine). Maintained by agents: keep it small and free of dependencies apart from Sparkle (updates).
 
 ## Architecture
 
-- `Core/` is a Swift package, tested with `swift test`:
+- `Core/` is a Swift package, tested with `swift test` (`DimCoreTests` with fakes; `DimSystemTests` against the real system, read-only):
   - `DimCore` is pure logic behind protocols (`Clock`, `IdleSource`, `DisplayControlling`, `RestoreJournal`, `EventLog`). `DimEngine` is the idle/dim state machine; `Appearance` and `DisplayTarget` map idle time to backlight and gamma values; `FileJournal` persists the pre-dim brightness; `WatchdogPolicy` and `HangDetector` hold the watchdog's decisions.
   - `DimSystem` holds the macOS implementations: `SystemDisplays` (DisplayServices backlight plus gamma tables), `SystemIdleSource`, `HardwareInputMonitor` (listen-only event tap), `KeepAwake` (IOPM assertions) and `UnifiedLog`.
 - `App/` is the menu bar app. `AppController` owns the engine, the tick loop, settings (JSON in UserDefaults `settings.v1`), signals, sleep/wake and display-change observers, and launch at login (SMAppService). `MenuContent` is the whole UI, a native `MenuBarExtra` menu. `LSUIElement` means no Dock icon.
@@ -42,6 +42,7 @@ Tests/Functional/functional-test.sh                               # end to end o
 - Versions are year.month.n (`MARKETING_VERSION` in `project.yml`, the same scheme as Spectra Space). The build number is the commit count.
 - To release: bump the version, merge to `main`, then run `scripts/release.sh "What changed"` from an up-to-date `main`. It runs the unit tests, archives, exports with Developer ID, notarises and staples the app, builds the DMG, then signs, notarises and staples that, checks Gatekeeper, and creates the GitHub release with `Gloaming.dmg`. Links use `releases/latest/download/Gloaming.dmg`. `scripts/release.sh --build-only` does everything except publish.
 - Notarisation uses the App Store Connect API key `private_keys/AuthKey_H4THVVDRTA.p8` (git-ignored, copied from Spectra Space). Signing uses "Developer ID Application: William Warby (57KPKGV2SY)" from the login Keychain. Never commit keys.
+- Automatic updates use Sparkle 2 (the one dependency; Spectra Space's updater pattern): `SUFeedURL` is `releases/latest/download/appcast.xml`, and `release.sh` signs the stapled DMG with `sign_update --account gloaming` and uploads `appcast.xml` beside it. The EdDSA private key is in the login Keychain (Sparkle's `generate_keys --account gloaming`); the public key is `SUPublicEDKey` in `project.yml`. Losing the private key means installed copies can never update again, so William keeps a backup (`generate_keys --account gloaming -x <file>` exports it). Sparkle's quit-to-install path goes through `applicationWillTerminate`, so brightness is restored and the watchdog sees a clean quit.
 - Everything builds locally. No GitHub Actions.
 - `scripts/install.sh scratch/release/Gloaming.dmg` installs into /Applications (the old copy goes to the Trash) and launches it.
 

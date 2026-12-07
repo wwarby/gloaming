@@ -1,3 +1,4 @@
+import Sparkle
 import SwiftUI
 
 @main
@@ -6,7 +7,7 @@ struct GloamingApp: App {
 
     var body: some Scene {
         MenuBarExtra {
-            MenuContent(controller: delegate.controller)
+            MenuContent(controller: delegate.controller, updater: delegate.updater.updater)
         } label: {
             MenuBarIcon(controller: delegate.controller)
         }
@@ -17,6 +18,10 @@ struct GloamingApp: App {
 @MainActor
 final class AppDelegate: NSObject, NSApplicationDelegate {
     let controller = AppController()
+    /// Sparkle: checks the appcast in the latest GitHub release daily (and
+    /// shortly after launch), downloads updates in the background, verifies
+    /// the EdDSA signature and Developer ID, and installs them.
+    let updater = SPUStandardUpdaterController(startingUpdater: true, updaterDelegate: nil, userDriverDelegate: nil)
 
     func applicationDidFinishLaunching(_ notification: Notification) {
         if AppController.anotherInstanceIsRunning() {

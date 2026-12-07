@@ -57,13 +57,15 @@ public final class SystemDisplays: DisplayControlling {
     }
 
     public func setBacklight(_ value: Float, of id: DisplayID) -> Bool {
-        guard let setBrightness else { return false }
+        // DisplayServices reports success even for ids that don't exist.
+        guard let setBrightness, onlineDisplays().contains(where: { $0.id == id }) else { return false }
         let clamped = max(0, min(1, value))
         return setBrightness(id, clamped) == 0
     }
 
     public func setGamma(scale: Float, of id: DisplayID) -> Bool {
         let scale = max(0, min(1, scale))
+        guard onlineDisplays().contains(where: { $0.id == id }) else { return false }
         if originalTables[id] == nil {
             guard let tables = Self.readTables(id) else {
                 log.log("gamma: could not read transfer table for display \(id)")

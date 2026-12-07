@@ -26,5 +26,15 @@
 	<true/>
 	<key>NSHumanReadableCopyright</key>
 	<string>© 2026 William Warby. MIT licence.</string>
+	<key>SUAutomaticallyUpdate</key>
+	<true/>
+	<key>SUEnableAutomaticChecks</key>
+	<true/>
+	<key>SUFeedURL</key>
+	<string>https://github.com/wwarby/gloaming/releases/latest/download/appcast.xml</string>
+	<key>SUPublicEDKey</key>
+	<string>sTkvVqf+r3iIqOmnHMCroGVk2OiYyzG0dVsb5UWwDHQ=</string>
+	<key>SUScheduledCheckInterval</key>
+	<integer>86400</integer>
 </dict>
 </plist>

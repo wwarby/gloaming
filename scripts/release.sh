@@ -10,6 +10,13 @@
 # without a Gatekeeper warning. Notarisation uses the App Store Connect API
 # key in private_keys/ (git ignores that folder; same key as Spectra Space).
 #
+# Automatic updates (Sparkle, the same pattern as Spectra Space's updater):
+# the release also carries appcast.xml, which installed copies read from
+# releases/latest/download/appcast.xml. The DMG is signed for Sparkle with the
+# EdDSA key in the login Keychain (generate_keys --account gloaming); its
+# public half is SUPublicEDKey in project.yml. Keep a backup of that key:
+# without it, installed copies can't be updated.
+#
 # Usage: scripts/release.sh ["What changed"]
 #        scripts/release.sh --build-only     sign + notarise into scratch/release, no publish
 set -euo pipefail
@@ -101,6 +108,32 @@ xcrun stapler staple $OUT/Gloaming.dmg
 spctl --assess --type execute --verbose $APP
 spctl --assess --type open --context context:primary-signature --verbose $OUT/Gloaming.dmg
 
+step "Sign the update and write appcast.xml"
+SPARKLE_BIN=$PWD/scratch/DerivedData/SourcePackages/artifacts/sparkle/Sparkle/bin
+SIG_ATTRS=$($SPARKLE_BIN/sign_update --account gloaming $OUT/Gloaming.dmg)
+[[ $SIG_ATTRS == *'sparkle:edSignature='* ]] || { echo "sign_update failed: $SIG_ATTRS" >&2; exit 1; }
+NOTES_HTML=$(print -r -- "${NOTES:-Gloaming $VERSION}" | sed 's/&/\&amp;/g; s/</\&lt;/g; s/>/\&gt;/g')
+PUB_DATE=$(LC_ALL=C date -u '+%a, %d %b %Y %H:%M:%S +0000')
+cat > $OUT/appcast.xml <<APPCAST
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Gloaming</title>
+    <link>https://github.com/$REPO</link>
+    <item>
+      <title>$VERSION</title>
+      <pubDate>$PUB_DATE</pubDate>
+      <sparkle:version>$BUILD</sparkle:version>
+      <sparkle:shortVersionString>$VERSION</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>$NOTES_HTML</p>]]></description>
+      <enclosure url="https://github.com/$REPO/releases/download/$TAG/Gloaming.dmg" type="application/octet-stream" $SIG_ATTRS/>
+    </item>
+  </channel>
+</rss>
+APPCAST
+xmllint --noout $OUT/appcast.xml
+
 if [[ $BUILD_ONLY == 1 ]]; then
   print "\nBuilt $OUT/Gloaming.dmg (not published)"
   exit 0
@@ -109,5 +142,5 @@ fi
 step "Publish $TAG"
 if [[ -n $NOTES ]]; then NOTE_ARGS=(--notes "$NOTES"); else NOTE_ARGS=(--generate-notes); fi
 gh release create $TAG --repo $REPO --target $(git rev-parse HEAD) \
-  --title "Gloaming $VERSION" $NOTE_ARGS $OUT/Gloaming.dmg
+  --title "Gloaming $VERSION" $NOTE_ARGS $OUT/Gloaming.dmg $OUT/appcast.xml
 print "\nReleased $TAG: https://github.com/$REPO/releases/tag/$TAG"
