@@ -91,6 +91,7 @@ h2 { font-family: var(--serif); font-weight: 350; font-variation-settings: "opsz
 .steps li { counter-increment: s; position: relative; padding: 0 0 22px 52px; color: var(--muted); line-height: 1.65; }
 .steps li::before { content: counter(s); position: absolute; left: 0; top: -2px; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-family: var(--serif); font-size: 17px; color: var(--moon); border: 1px solid rgb(255 241 208 / 25%); }
 .sub { margin-top: 18px; font-family: var(--serif); font-weight: 400; font-size: 26px; color: var(--moon); }
+.steps code { font-family: var(--mono); font-size: 13px; color: var(--text); overflow-wrap: anywhere; }
 .steps strong, .caveat strong { color: var(--text); font-weight: 600; }
 .caveat { padding: 34px 36px; border-radius: 20px; border: 1px dashed rgb(217 138 108 / 45%); background: rgb(176 96 106 / 6%); }
 .caveat h2 { font-size: 30px; color: #f3d2c0; }
