@@ -60,6 +60,8 @@ struct MenuContent: View {
         Button("Gloaming \(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "?") on GitHub…") {
             NSWorkspace.shared.open(AppController.repoURL)
         }
+        Button("Report an Issue…") { NSWorkspace.shared.open(AppController.issuesURL) }
+            .help("Gloaming comes with no support. Issues are read on a best-endeavours basis, with no guarantee they'll be fixed.")
         Button("Quit Gloaming") { NSApp.terminate(nil) }
             .keyboardShortcut("q")
     }

@@ -10,6 +10,8 @@ import ServiceManagement
 final class AppController: ObservableObject {
     static let bundleID = Bundle.main.bundleIdentifier ?? "com.wwarby.gloaming"
     static let repoURL = URL(string: "https://github.com/wwarby/gloaming")!
+    /// Best-endeavours issue reports; there is no other support channel.
+    static let issuesURL = repoURL.appending(path: "issues")
     private static let settingsKey = "settings.v1"
     private static let loginItemSetupKey = "loginItemSetUp"
 

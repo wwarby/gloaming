@@ -61,3 +61,5 @@ more, Fade 3 s.
       System Settings › General › Login Items).
 - [ ] Log out and in: Gloaming starts on its own. (manual)
 - [ ] Opening a second copy quits the second copy.
+- [ ] Report an Issue… opens github.com/wwarby/gloaming/issues; hovering it
+      shows the best-endeavours note.
