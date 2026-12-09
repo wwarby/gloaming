@@ -11,6 +11,8 @@
 #   scratch/release       archives, notarization zips and DMGs from scripts/release.sh
 #   scratch/functional    Tests/Functional output (probe binary, screenshots, prefs backup)
 #   scratch/*             any other loose temp file
+# Worktrees live in .worktrees/ (git-ignored) and are removed with
+# `git worktree remove`, never by this script.
 # Plus Core/.build and Core/.swiftpm if someone ran swift without --scratch-path.
 # Nothing outside the repo is touched. Compatible with macOS's bash 3.2.
 set -euo pipefail
@@ -20,7 +22,7 @@ for arg in "$@"; do
   case "$arg" in
     --apply) APPLY=1 ;;
     --deep) DEEP=1 ;;
-    -h|--help) sed -n '2,16p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
+    -h|--help) sed -n '2,17p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
     *) echo "Unknown option: $arg" >&2; exit 2 ;;
   esac
 done
@@ -38,6 +40,9 @@ size_kb() { du -sk "$1" 2>/dev/null | awk '{print $1}'; }
 free_kb() { df -k /System/Volumes/Data | awk 'NR == 2 {print $4}'; }
 
 echo "Free space: $(df -h /System/Volumes/Data | awk 'NR == 2 {print $4 " of " $2}')"
+echo "Biggest folders in this checkout:"
+for p in "$ROOT"/* "$ROOT"/.[!.]*; do if [[ -d "$p" ]]; then printf '%s\t%s\n' "$(size_kb "$p")" "${p#$ROOT/}"; fi; done |
+  sort -rn | head -5 | while IFS=$'\t' read -r kb name; do printf '  %8s  %s\n' "$(human "${kb:-0}")" "$name"; done
 
 # Only processes that belong to this checkout count: other projects have their
 # own release.sh and builds running at the same time.
@@ -75,6 +80,9 @@ for p in ${DELETE[@]+"${DELETE[@]}"}; do
   printf '  %8s  %s\n' "$(human "${kb:-0}")" "${p#$ROOT/}"
 done
 [[ ${#DELETE[@]} == 0 ]] && echo "  (nothing)"
+# Nothing this project makes needs a judgement call today; list such items here if that changes.
+echo "Needs your call:"
+echo "  (nothing)"
 echo "Keeping (--deep to include):"
 for p in ${KEEP[@]+"${KEEP[@]}"}; do printf '  %8s  %s\n' "$(human "$(size_kb "$p")")" "${p#$ROOT/}"; done
 [[ ${#KEEP[@]} == 0 ]] && echo "  (nothing)"
