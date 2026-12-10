@@ -215,7 +215,7 @@ Releases are built, signed and notarised locally; there's no CI. Bump `MARKETING
 scripts/release.sh "What changed"
 ```
 
-It runs the unit tests, archives the app, signs it with the Developer ID certificate, has Apple notarise and staple the app and the DMG, checks Gatekeeper, signs the DMG for Sparkle, writes `appcast.xml`, and creates the GitHub release with `Gloaming.dmg` and `appcast.xml`. `scripts/release.sh --build-only` does everything except publish. [CLAUDE.md](CLAUDE.md) covers the architecture, keys and release details.
+It runs the unit tests, archives the app, signs it with the Developer ID certificate, has Apple notarise and staple the app and the DMG, checks Gatekeeper, signs the DMG for Sparkle, writes `appcast.xml`, and creates the GitHub release with `Gloaming.dmg` and `appcast.xml`. `scripts/release.sh --build-only` does everything except publish.
 
 ## Project layout
 
