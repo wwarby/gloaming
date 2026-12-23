@@ -3,7 +3,7 @@
 url: https://gloaming.wwarby.com
 download_url: https://github.com/wwarby/gloaming/releases/latest/download/Gloaming.dmg
 repo_url: https://github.com/wwarby/gloaming
-asset_version: 6
+asset_version: 7
 
 # Languages are listed in _data/languages.yml, their text is in _data/i18n/<code>.json.
 default_lang: en
