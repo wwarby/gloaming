@@ -31,8 +31,8 @@ body { min-height: 100vh; overflow-x: hidden; }
 a { color: inherit; }
 img { display: block; }
 .wrap { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
-.skip { position: absolute; left: -999px; top: 8px; z-index: 10; background: var(--moon); color: #1a1530; padding: 8px 14px; border-radius: 8px; }
-.skip:focus { left: 8px; }
+.skip { position: absolute; inset-inline-start: 8px; transform: translateY(-80px); top: 8px; z-index: 10; background: var(--moon); color: #1a1530; padding: 8px 14px; border-radius: 8px; }
+.skip:focus { transform: none; }
 :focus-visible { outline: 2px solid var(--moon); outline-offset: 3px; border-radius: 6px; }
 
 /* Language menu */
@@ -41,7 +41,7 @@ img { display: block; }
 .lang:hover { background: rgb(255 255 255 / 12%); }
 .lang svg { position: absolute; inset-inline-start: 13px; width: 17px; height: 17px; color: var(--moon); pointer-events: none; }
 .lang .chev { inset-inline: auto 12px; width: 14px; height: 14px; color: var(--muted); }
-.lang select { appearance: none; border: 0; background: none; color: inherit; font: 500 14px/1.4 var(--sans); min-height: 42px; max-width: 14em; padding-block: 0; padding-inline: 38px 34px; border-radius: inherit; text-overflow: ellipsis; cursor: pointer; }
+.lang select { appearance: none; field-sizing: content; border: 0; background: none; color: inherit; font: 500 14px/1.4 var(--sans); min-height: 42px; max-width: 17em; padding-block: 0; padding-inline: 38px 34px; border-radius: inherit; text-overflow: ellipsis; cursor: pointer; }
 .lang option { background: #1b1838; color: var(--text); }
 
 /* Sky */
@@ -155,7 +155,7 @@ footer a:hover { color: var(--text); }
 /* Other scripts. Fraunces has only Latin letters, and letter-spacing, slanted
    text and tight lines are wrong or hard to read outside Latin, Greek and Cyrillic. */
 :is(:lang(ar), :lang(fa), :lang(ur), :lang(he), :lang(am), :lang(bn), :lang(gu), :lang(hi), :lang(kn), :lang(ml), :lang(mr), :lang(pa), :lang(ta), :lang(te), :lang(th), :lang(ja), :lang(ko), :lang(zh)) {
-  .eyebrow { letter-spacing: normal; font-size: 15px; }
+  .eyebrow { letter-spacing: normal; text-transform: none; font-size: 15px; }
   .tag, .still { font-style: normal; }
   h2, .hero-small h1, .prose h1 { line-height: 1.35; letter-spacing: normal; }
   .cards h3 { letter-spacing: normal; }
@@ -163,5 +163,7 @@ footer a:hover { color: var(--text); }
 :is(:lang(ja), :lang(zh)) :is(h1, h2, h3, .tag, .lede, .note) { word-break: auto-phrase; text-wrap: balance; }
 :lang(ko) { word-break: keep-all; }
 :is(:lang(bg), :lang(el), :lang(kk), :lang(mk), :lang(ru), :lang(sr), :lang(uk)) :is(.tag, .still) { font-style: normal; }
-h1, h2, h3, .btn { overflow-wrap: break-word; }
+.tag, .lede, .note, .eyebrow, h2 { text-wrap: balance; }
+body { overflow-wrap: break-word; }
+.demo > *, .install > *, .cards > * { min-width: 0; }
 .hero-small h1 { max-width: 100%; }
