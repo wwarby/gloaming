@@ -57,6 +57,8 @@ When you stop using your Mac, Gloaming dims in two stages:
 | 2. Black | after **3 min** more | The backlight goes to zero *and* the display's colour tables fade to black, so the panel is truly dark. |
 | Wake | the moment you touch the Mac | Brightness comes straight back to exactly where it was. |
 
+The menu is translated into 57 languages besides English and follows your Mac's language.
+
 Every delay, the dim level and the fade time can be changed from the menu, and "Then Black After" can be set to **Never** if you only want the first stage.
 
 Meanwhile, **Keep Mac Awake** stops the display and the system from idle-sleeping, so the screen never locks and agents keep their terminals, browsers and signed-in sessions.
@@ -81,6 +83,7 @@ Gloaming lives in the menu bar as a small moon. It has no Dock icon and no windo
 | **Dim Now** | Starts dimming straight away, without waiting for the idle delay. | |
 | **Pause Dimming** | Stops dimming for 15 minutes, 1 hour, 3 hours, or until you choose **Resume Dimming**. Keep Mac Awake carries on. | |
 | **Launch at Login** | Starts Gloaming when you log in. | On |
+| **Language** | Shows Gloaming in any of its 58 languages, or in your Mac's own (**System Default**). It's the same setting as Gloaming's entry in **System Settings › General › Language & Region**. | System Default |
 | **Check for Updates…** | Checks GitHub for a newer version now. | |
 | **Gloaming *version* on GitHub…** | Opens this repository. | |
 | **Report an Issue…** | Opens [GitHub Issues](https://github.com/wwarby/gloaming/issues) to report a bug or ask for a feature. Issues are read on a best-endeavours basis, with no guarantee they'll be fixed. | |
@@ -205,6 +208,10 @@ xcodebuild -project Gloaming.xcodeproj -scheme Gloaming -configuration Debug \
 Tests/Functional/functional-test.sh
 ```
 
+### Translations
+
+The app's text is in `App/Localizable.xcstrings`, keyed by the English; the website's is in `docs/_data/i18n/<language>.json`. New text goes into every language in the same change. `scripts/check-translations.py` lists anything missing.
+
 All build output goes under `scratch/`, which git ignores. `scripts/clean.sh` lists what it would delete and `scripts/clean.sh --apply` deletes it.
 
 ### Releasing
@@ -228,7 +235,7 @@ It runs the unit tests, archives the app, signs it with the Developer ID certifi
 | `Tests/Functional/` | The end-to-end test and a small probe tool for the display APIs. |
 | `notes/` | Measurements and the manual test checklist. |
 | `scripts/` | Release, install, clean and icon scripts. |
-| `docs/` | The website, [gloaming.wwarby.com](https://gloaming.wwarby.com), served by GitHub Pages. |
+| `docs/` | The website, [gloaming.wwarby.com](https://gloaming.wwarby.com), built with Jekyll by GitHub Pages. `_data/i18n/` holds its text, one file per language. |
 | `project.yml` | The XcodeGen project spec. |
 
 ## Licence

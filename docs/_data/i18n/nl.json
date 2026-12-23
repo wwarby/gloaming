@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Gloaming · Laat je Mac in het donker werken",
+    "description": "Gratis opensource-app voor de Mac-menubalk. Houdt je Mac wakker en ontgrendeld terwijl AI-agents werken en laat het scherm zwart worden als je weg bent.",
+    "og_description": "Houdt je Mac wakker en ontgrendeld terwijl AI-agents werken en laat het scherm langzaam zwart worden als je weg bent. Gratis en open source.",
+    "image_alt": "Het symbool van Gloaming: een maansikkel boven heuvels in de schemering"
+  },
+  "nav": {
+    "skip": "Ga naar de inhoud",
+    "language": "Taal",
+    "footer": "Voettekst"
+  },
+  "hero": {
+    "eyebrow": "Een app voor de Mac-menubalk",
+    "tagline": "Laat je Mac in het donker werken.",
+    "lede": "Houdt je Mac wakker en ontgrendeld, zodat je AI-agents door kunnen werken, en laat het scherm langzaam zwart worden als je weg bent.",
+    "download": "Download voor Mac",
+    "source": "Bekijk de broncode",
+    "note": "Gratis en open source, voor macOS 14 of nieuwer."
+  },
+  "demo": {
+    "still": "nog bezig",
+    "title": "Jij loopt weg.<br>Het werk loopt door.",
+    "body": "Agents die lang bezig zijn, vallen stil als een Mac in de sluimerstand gaat of wordt vergrendeld. Gloaming houdt die van jou wakker en ingelogd en draait het scherm helemaal dicht, zodat het geen lege kamer verlicht en er geen stilstaand beeld inbrandt. Raak het toetsenbord of trackpad aan en alles is er meteen weer."
+  },
+  "features": {
+    "label": "Functies",
+    "awake_title": "Wakker en ontgrendeld",
+    "awake_body": "Geen sluimerstand, geen schermvergrendeling, geen verloren sessies. Je agents houden hun terminals, browsers en inlogsessies zolang ze die nodig hebben.",
+    "dark_title": "Echt donker",
+    "dark_body": "Gloaming verlaagt de achtergrondverlichting en de gammawaarde van het scherm tegelijk. Zo wordt het paneel echt zwart, en niet flets, gloeiend grijs.",
+    "agents_title": "Blijft donker terwijl agents werken",
+    "agents_body": "Gloaming kan de klikken en toetsaanslagen van een agent onderscheiden van die van jou. Het scherm blijft dus uit terwijl zij werken en gaat pas weer aan als jij terug bent.",
+    "screenshots_title": "Schermafbeeldingen werken gewoon",
+    "screenshots_body": "Er ligt geen venster over het scherm heen. Agents die naar je scherm kijken, zien dus nog steeds precies wat er staat."
+  },
+  "menu": {
+    "title": "Eén maantje.<br>Eén menu.",
+    "body": "Geen symbool in het Dock en geen vensters. Kies hoelang er wordt gewacht, hoe donker het wordt en wanneer het scherm helemaal zwart wordt. Pauzeer het voor een vergadering of dim het scherm nu meteen. Wat je wijzigt, wordt direct bewaard.",
+    "image_alt": "Het menu van Gloaming: Houd Mac wakker, Dim bij inactiviteit, Dim na, Dim tot, Daarna zwart na, Overgang, Blijf donker terwijl AI-agents werken, Dim nu, Pauzeer dimmen, Open bij inloggen, Zoek naar updates en Stop Gloaming"
+  },
+  "install": {
+    "title": "Installeren",
+    "steps": [
+      "Download de {download}DMG{/a}, open hem en sleep Gloaming naar de map Apps.",
+      "Open de app. Die is ondertekend en door Apple genotariseerd, en er verschijnt een maan in de menubalk.",
+      "Sta <strong>Invoer vastleggen</strong> toe wanneer daarom wordt gevraagd, zodat het scherm donker kan blijven terwijl agents werken. Zonder die toestemming gaat het scherm bij elke invoer weer aan."
+    ],
+    "aside": "<strong>Per ongeluk gestopt?</strong> Open Gloaming vanuit de map Apps of via Spotlight, en de maan staat weer in de menubalk. De app start ook vanzelf als je inlogt."
+  },
+  "uninstall": {
+    "title": "Verwijderen",
+    "steps": [
+      "Klik op de maan in de menubalk en kies <strong>Stop Gloaming</strong>. De helderheid van je scherm wordt daarbij hersteld.",
+      "Sleep <strong>Gloaming</strong> van de map Apps naar de prullenmand. Daarmee verdwijnt de app ook uit je inlogonderdelen. Staat hij nog in Systeeminstellingen › Algemeen › Inlogonderdelen, verwijder hem dan daar.",
+      "Heb je ‘Invoer vastleggen’ toegestaan, verwijder Gloaming dan uit Systeeminstellingen › Privacy en beveiliging › Invoer vastleggen.",
+      "Optioneel: verwijder de achtergebleven instellingen in {path1}, {path2} en {path3}."
+    ]
+  },
+  "risk": {
+    "title": "Gebruik op eigen risico.",
+    "warranty": "Gloaming is een hulpmiddel dat ik voor mezelf heb gemaakt en dat ik deel zoals het is, onder de MIT-licentie. Er is <strong>geen garantie en geen gegarandeerde ondersteuning</strong>, en de app regelt de achtergrondverlichting via een privéframework van Apple dat na een macOS-update niet meer zou kunnen werken.",
+    "issues": "Bug gevonden of een verzoek? {issues}Maak een issue aan op GitHub{/a}. Ik bekijk issues zo goed en zo kwaad als het gaat, maar kan niet beloven dat ik overal op reageer of iets mee doe.",
+    "trust": "Een Mac die wakker en ontgrendeld is, kan worden gebruikt door iedereen die erbij kan. <strong>Gebruik Gloaming alleen op een plek die je vertrouwt.</strong>"
+  },
+  "footer": {
+    "made_by": "Gemaakt door {author}",
+    "report": "Meld een probleem",
+    "licence": "MIT-licentie",
+    "privacy": "Privacy"
+  },
+  "notfound": {
+    "title": "Verdwaald in het donker",
+    "body": "Op dit adres is niets te vinden. Misschien is de pagina verplaatst of klopt de link niet.",
+    "back": "Terug naar Gloaming"
+  },
+  "privacy": {
+    "title": "Privacy",
+    "description": "Wat de app en de website van Gloaming verzamelen: de app helemaal niets, en de website telt anonieme bezoeken, wat je kunt uitzetten.",
+    "app_title": "De app",
+    "app_body": "Gloaming verzamelt niets. De app verstuurt geen gebruiksgegevens, geen crashrapporten en geen persoonlijke gegevens, nergens naartoe. Het enige wat hij van internet ophaalt, is de updatefeed op GitHub, wanneer hij controleert of er een nieuwe versie is.",
+    "site_title": "Deze website",
+    "site_what": "Om te zien hoe de site wordt gebruikt en hem te verbeteren, telt een klein script op mijn eigen Cloudflare-account anoniem de bezoeken. Het registreert welke pagina je bekijkt, hoelang je blijft en hoe ver je scrolt, op welke links je klikt (zoals de download), via welke site je hier kwam, je browser, je besturingssysteem en de grootteklasse van je scherm, en waar je ongeveer bent (land, regio en stad, afgeleid van je verbinding).",
+    "site_storage": "Het script bewaart niets op je apparaat: geen cookies en geen lokale opslag. Je IP-adres wordt alleen heel even gebruikt, om die globale locatie te bepalen en de bezoeken van één dag uit elkaar te houden, en wordt nooit bewaard. Bezoeken zijn niet aan jou of aan bezoeken op andere dagen te koppelen, en de gegevens worden met niemand gedeeld en niet voor advertenties gebruikt. De losse gebeurtenissen worden drie maanden bewaard; daarna blijven alleen dagtotalen over.",
+    "site_optout": "Er wordt niets verstuurd als Global Privacy Control in je browser aanstaat. Je kunt deze browser ook hier laten uitsluiten van de telling: {opt_out}tel mijn bezoeken niet mee{/a}. Toch van gedachten veranderd? {opt_in}Tel mijn bezoeken weer mee{/a}. Als je je afmeldt, bewaart de site alleen die ene keuze in je browser, om die te kunnen onthouden.",
+    "site_language": "Als je in het menu een taal kiest, onthoudt de site ook die keuze in je browser, en nergens anders.",
+    "state_out": "Je bezoeken aan deze site worden niet geteld.",
+    "state_in": "Je bezoeken aan deze site worden anoniem geteld.",
+    "questions_title": "Vragen",
+    "questions_body": "Maak een issue aan op {issues}GitHub{/a}.",
+    "updated": "Bijgewerkt op 23 december 2026"
+  }
+}

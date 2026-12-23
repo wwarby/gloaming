@@ -1,0 +1,38 @@
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://gloaming.wwarby.com/#app",
+        "name": "Gloaming",
+        "description": {{ t.meta.description | jsonify }},
+        "url": "{{ site.url }}{{ base }}/",
+        "inLanguage": "{{ lang.hreflang }}",
+        "image": "https://gloaming.wwarby.com/img/icon.png",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "macOS 14 or later",
+        "downloadUrl": "https://github.com/wwarby/gloaming/releases/latest/download/Gloaming.dmg",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "license": "https://opensource.org/licenses/MIT",
+        "author": { "@id": "https://wwarby.com/#me" },
+        "sameAs": ["https://github.com/wwarby/gloaming"]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://wwarby.com/#me",
+        "name": "William Warby",
+        "url": "https://wwarby.com"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://gloaming.wwarby.com/#website",
+        "name": "Gloaming",
+        "url": "https://gloaming.wwarby.com/",
+        "inLanguage": {{ site.data.languages | map: "hreflang" | jsonify }},
+        "publisher": { "@id": "https://wwarby.com/#me" }
+      }
+    ]
+  }
+  </script>

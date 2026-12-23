@@ -1,0 +1,15 @@
+{%- comment -%}
+  t     this page's text, from _data/i18n/<page.lang>.json
+  lang  this language's row in _data/languages.yml
+  base  URL prefix: "" for English, "/fr" for French
+  a_*   opening tags for the link placeholders used in the text
+{%- endcomment -%}
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign lang = site.data.languages | where: "code", page.lang | first -%}
+{%- assign base = "" -%}{%- if lang.slug != "" -%}{%- assign base = "/" | append: lang.slug -%}{%- endif -%}
+{%- assign a_end = "{/a}" -%}
+{%- assign p_download = "{download}" -%}{%- capture a_download -%}<a href="{{ site.download_url }}" data-event="download" data-prop-placement="install">{%- endcapture -%}
+{%- assign p_issues = "{issues}" -%}{%- capture a_issues -%}<a href="{{ site.repo_url }}/issues">{%- endcapture -%}
+{%- assign p_out = "{opt_out}" -%}{%- assign p_in = "{opt_in}" -%}
+{%- assign p_author = "{author}" -%}{%- assign a_author = '<a href="https://wwarby.com">William Warby</a>' -%}
+{%- assign p_path1 = "{path1}" -%}{%- assign p_path2 = "{path2}" -%}{%- assign p_path3 = "{path3}" -%}

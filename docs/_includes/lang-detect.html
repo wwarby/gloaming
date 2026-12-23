@@ -1,0 +1,20 @@
+{%- comment -%}
+  First visit to an English page: if the browser prefers another language the
+  site has, go to this page in that language. A choice from the language menu
+  is remembered and always wins. Search engine crawlers are left alone, so each
+  language's pages are indexed at their own address.
+{%- endcomment -%}
+<script>
+(function () {
+  try {
+{% include lang-pick.js %}
+    if (/bot|crawl|spider|slurp|preview|facebookexternalhit|embedly|lighthouse/i.test(navigator.userAgent)) return;
+    var here = {{ page.lang | jsonify }};
+    var target = saved() || (here === {{ site.default_lang | jsonify }} ? preferred() : null);
+    if (target && target !== here) {
+      var slug = slugs[langs.indexOf(target)];
+      location.replace((slug ? '/' + slug : '') + '/' + {{ page.path_suffix | jsonify }} + location.search + location.hash);
+    }
+  } catch (e) { /* stay on this page */ }
+})();
+</script>

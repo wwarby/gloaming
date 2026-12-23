@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Gloaming · Deixa que el teu Mac treballi a les fosques",
+    "description": "App gratuïta i de codi obert per a la barra de menús. Manté el Mac actiu i desbloquejat mentre treballen els agents d’IA, i fon la pantalla a negre si no hi ets.",
+    "og_description": "Manté el teu Mac actiu i desbloquejat mentre treballen els agents d’IA, i fon la pantalla a negre quan no hi ets. Gratuïta i de codi obert.",
+    "image_alt": "La icona de Gloaming: una lluna creixent damunt d’uns turons al capvespre"
+  },
+  "nav": {
+    "skip": "Ves al contingut",
+    "language": "Idioma",
+    "footer": "Peu de pàgina"
+  },
+  "hero": {
+    "eyebrow": "Una app per a la barra de menús del Mac",
+    "tagline": "Deixa que el teu Mac treballi a les fosques.",
+    "lede": "Manté el teu Mac actiu i desbloquejat perquè els teus agents d’IA puguin anar fent, i fon la pantalla a negre quan no hi ets.",
+    "download": "Baixa-la per al Mac",
+    "source": "Mostra el codi font",
+    "note": "Gratuïta i de codi obert, per a macOS 14 o posterior."
+  },
+  "demo": {
+    "still": "encara treballa",
+    "title": "Tu te’n vas.<br>La feina, no.",
+    "body": "Les tasques llargues dels agents s’encallen quan un Mac entra en repòs o es bloqueja. Gloaming manté el teu actiu i amb la sessió iniciada, i després abaixa la brillantor del tot perquè la pantalla no il·lumini una habitació buida ni hi quedi marcada una imatge fixa. Toca el teclat o el trackpad i tot torna a l’instant."
+  },
+  "features": {
+    "label": "Funcions",
+    "awake_title": "Actiu i desbloquejat",
+    "awake_body": "Sense repòs, sense bloqueig de pantalla, sense sessions perdudes. Els teus agents conserven els terminals, els navegadors i les sessions iniciades tant de temps com calgui.",
+    "dark_title": "Fosc de debò",
+    "dark_body": "Gloaming abaixa alhora la retroil·luminació i la gamma de la pantalla, de manera que el panell queda negre de debò i no pas d’un gris apagat que encara fa llum.",
+    "agents_title": "A les fosques mentre treballen els agents",
+    "agents_body": "Gloaming distingeix els clics i les tecles d’un agent dels teus. Així, la pantalla continua apagada mentre treballen i només s’encén quan tornes.",
+    "screenshots_title": "Les captures de pantalla continuen funcionant",
+    "screenshots_body": "No hi ha cap finestra que tapi la pantalla, de manera que els agents que la miren continuen veient exactament el que hi ha."
+  },
+  "menu": {
+    "title": "Una lluna petita.<br>Un sol menú.",
+    "body": "Sense icona al Dock i sense finestres. Tria quanta estona cal esperar, fins on s’ha d’atenuar i quan ha de quedar negra del tot, posa-la en pausa durant una reunió o atenua la pantalla ara mateix. Els canvis es desen a mesura que els fas.",
+    "image_alt": "El menú de Gloaming: Mantén el Mac actiu, Atenua per inactivitat, Atenua després de, Atenua al, Passa a negre després de, Fosa, Continua a les fosques mentre treballen els agents d’IA, Atenua ara, Posa en pausa l’atenuació, Obre en iniciar sessió, Busca actualitzacions i Surt de Gloaming"
+  },
+  "install": {
+    "title": "Com s’instal·la",
+    "steps": [
+      "Baixa el {download}DMG{/a}, obre’l i arrossega Gloaming a la carpeta Apps.",
+      "Obre l’app. Està signada i notaritzada per Apple, i a la barra de menús hi apareixerà una lluna.",
+      "Permet el <strong>Monitoratge dels dispositius d’entrada</strong> quan se’t demani, perquè la pantalla pugui continuar a les fosques mentre treballen els agents. Sense aquest permís, qualsevol tecla o clic encén la pantalla."
+    ],
+    "aside": "<strong>N’has sortit sense voler?</strong> Obre Gloaming des de la carpeta Apps o amb Spotlight i la lluna tornarà a la barra de menús. També s’obre tota sola quan inicies sessió."
+  },
+  "uninstall": {
+    "title": "Com es desinstal·la",
+    "steps": [
+      "Fes clic a la lluna de la barra de menús i tria <strong>Surt de Gloaming</strong>. En sortir-ne, la pantalla recupera la brillantor.",
+      "Arrossega <strong>Gloaming</strong> de la carpeta Apps a la Paperera. Així també desapareix dels ítems d’inici de sessió; si encara surt a Configuració del Sistema › General › Ítems d’inici de sessió, elimina-la d’allà.",
+      "Si vas permetre el monitoratge dels dispositius d’entrada, elimina Gloaming de Configuració del Sistema › Privacitat i seguretat › Monitoratge dels dispositius d’entrada.",
+      "Opcional: esborra la configuració que queda a {path1}, {path2} i {path3}."
+    ]
+  },
+  "risk": {
+    "title": "Fes-la servir sota la teva responsabilitat.",
+    "warranty": "Gloaming és una eina que vaig fer per a mi i que comparteixo tal com és, amb llicència MIT. <strong>No hi ha cap garantia ni suport assegurat</strong>, i controla la retroil·luminació amb un framework privat d’Apple que podria deixar de funcionar amb una actualització de macOS.",
+    "issues": "Has trobat un error o vols demanar alguna cosa? {issues}Obre una incidència a GitHub{/a}. Me les miraré en la mesura que pugui, però no puc prometre que totes tinguin resposta o solució.",
+    "trust": "Un Mac actiu i desbloquejat el pot fer servir qualsevol que hi tingui accés. <strong>Utilitza Gloaming només en un lloc de confiança.</strong>"
+  },
+  "footer": {
+    "made_by": "Creada per {author}",
+    "report": "Informa d’un problema",
+    "licence": "Llicència MIT",
+    "privacy": "Privacitat"
+  },
+  "notfound": {
+    "title": "Perdut en la foscor",
+    "body": "En aquesta adreça no hi ha res. Potser la pàgina s’ha mogut o l’enllaç no és correcte.",
+    "back": "Torna a Gloaming"
+  },
+  "privacy": {
+    "title": "Privacitat",
+    "description": "Què recullen l’app i el lloc web de Gloaming: l’app, res; el lloc web compta les visites de manera anònima, i pots desactivar-ho.",
+    "app_title": "L’app",
+    "app_body": "Gloaming no recull res. No envia estadístiques d’ús, informes d’error ni dades personals enlloc. L’única cosa que obté d’internet és el canal d’actualitzacions a GitHub, quan comprova si hi ha una versió nova.",
+    "site_title": "Aquest lloc web",
+    "site_what": "Per veure com es fa servir el lloc web i millorar-lo, un petit script compta les visites de manera anònima al meu propi compte de Cloudflare. Registra la pàgina que veus, quanta estona t’hi quedes i fins on et desplaces, els enllaços on fas clic (com el de baixada), el lloc web des d’on arribes, el navegador, el sistema operatiu i la categoria de mida de la pantalla, i també la teva zona aproximada (país, regió i ciutat, deduïts de la connexió).",
+    "site_storage": "L’script no desa res al teu dispositiu: ni galetes ni emmagatzematge local. La teva adreça IP només es fa servir un moment, per deduir aquesta zona aproximada i distingir les visites d’un mateix dia, i no es desa mai. Les visites no es poden relacionar d’un dia a l’altre ni amb tu, i les dades no es comparteixen amb ningú ni s’utilitzen per a publicitat. Els esdeveniments en brut es conserven tres mesos; després només en queden els totals diaris.",
+    "site_optout": "No s’envia res si el teu navegador té activat Global Privacy Control. També pots fer que aquest navegador es deixi de comptar aquí: {opt_out}no comptis les meves visites{/a}. Has canviat d’opinió? {opt_in}Torna a comptar les meves visites{/a}. Si ho desactives, el lloc web desa només aquesta decisió al teu navegador per poder-la recordar.",
+    "site_language": "Si tries un idioma al menú, el lloc web també recorda aquesta tria al teu navegador, i enlloc més.",
+    "state_out": "Les teves visites a aquest lloc web no es compten.",
+    "state_in": "Les teves visites a aquest lloc web es compten de manera anònima.",
+    "questions_title": "Preguntes",
+    "questions_body": "Obre una incidència a {issues}GitHub{/a}.",
+    "updated": "Actualitzat el 23 de desembre de 2026"
+  }
+}

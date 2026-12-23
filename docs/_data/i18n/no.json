@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Gloaming · La Mac-en din jobbe i mørket",
+    "description": "Gratis app med åpen kildekode for menylinjen på Mac. Holder Mac-en våken og ulåst mens KI-agenter jobber, og toner skjermen ned til svart når du er borte.",
+    "og_description": "Holder Mac-en våken og ulåst mens KI-agenter jobber, og toner skjermen ned til svart når du er borte. Gratis og med åpen kildekode.",
+    "image_alt": "Symbolet for Gloaming: en månesigd over åser i skumringen"
+  },
+  "nav": {
+    "skip": "Hopp til innholdet",
+    "language": "Språk",
+    "footer": "Bunntekst"
+  },
+  "hero": {
+    "eyebrow": "En app for menylinjen på Mac",
+    "tagline": "La Mac-en din jobbe i mørket.",
+    "lede": "Holder Mac-en våken og ulåst så KI-agentene dine kan jobbe videre, og toner skjermen ned til svart når du er borte.",
+    "download": "Last ned for Mac",
+    "source": "Se kildekoden",
+    "note": "Gratis og med åpen kildekode, for macOS 14 eller nyere."
+  },
+  "demo": {
+    "still": "jobber fortsatt",
+    "title": "Du går.<br>Jobben går videre.",
+    "body": "Agenter som jobber lenge, stopper opp når en Mac går i dvale eller låses. Gloaming holder din våken og pålogget, og skrur skjermen helt ned så den ikke lyser opp et tomt rom eller får et stillestående bilde brent inn. Ta på tastaturet eller styreflaten, så er alt tilbake med en gang."
+  },
+  "features": {
+    "label": "Funksjoner",
+    "awake_title": "Våken og ulåst",
+    "awake_body": "Ingen dvale, ingen skjermlås, ingen tapte økter. Agentene dine beholder terminaler, nettlesere og pålogginger så lenge de trenger dem.",
+    "dark_title": "Skikkelig mørkt",
+    "dark_body": "Gloaming senker bakgrunnslyset og skjermens gamma samtidig, så skjermen blir helt svart og ikke bare svakt lysende grå.",
+    "agents_title": "Forblir mørk mens agenter jobber",
+    "agents_body": "Gloaming kan skille klikkene og tastetrykkene til en agent fra dine. Derfor holder skjermen seg av mens agentene jobber, og våkner først når du kommer tilbake.",
+    "screenshots_title": "Skjermbilder fungerer fortsatt",
+    "screenshots_body": "Det ligger ikke noe vindu over skjermen, så agenter som ser på den, ser fortsatt nøyaktig det som er der."
+  },
+  "menu": {
+    "title": "Én liten måne.<br>Én meny.",
+    "body": "Ikke noe symbol i Dock og ingen vinduer. Velg hvor lenge den skal vente, hvor mørkt det skal bli, og når skjermen skal bli helt svart. Sett den på pause under et møte, eller demp skjermen med en gang. Innstillingene lagres når du endrer dem.",
+    "image_alt": "Menyen i Gloaming: Hold Mac-en våken, Demp ved inaktivitet, Demp etter, Demp til, Deretter svart etter, Overgang, Forbli mørk mens KI-agenter jobber, Demp nå, Sett demping på pause, Åpne ved pålogging, Se etter oppdateringer og Avslutt Gloaming"
+  },
+  "install": {
+    "title": "Installer",
+    "steps": [
+      "Last ned {download}DMG-filen{/a}, åpne den og dra Gloaming til Apper-mappen.",
+      "Åpne appen. Den er signert og notarisert av Apple, og en måne dukker opp i menylinjen.",
+      "Tillat <strong>Inndataovervåkning</strong> når du blir spurt, så skjermen kan forbli mørk mens agenter jobber. Uten dette vekkes skjermen av alle inndata."
+    ],
+    "aside": "<strong>Avsluttet du ved et uhell?</strong> Åpne Gloaming fra Apper-mappen eller med Spotlight, så er månen tilbake i menylinjen. Appen starter også av seg selv når du logger på."
+  },
+  "uninstall": {
+    "title": "Avinstaller",
+    "steps": [
+      "Klikk på månen i menylinjen og velg <strong>Avslutt Gloaming</strong>. Lysstyrken på skjermen kommer tilbake når appen avsluttes.",
+      "Dra <strong>Gloaming</strong> fra Apper-mappen til papirkurven. Da forsvinner appen også fra påloggingsobjektene dine. Hvis den fortsatt står i Systeminnstillinger › Generelt › Påloggingsobjekter, fjerner du den der.",
+      "Hvis du har tillatt Inndataovervåkning, fjerner du Gloaming i Systeminnstillinger › Personvern og sikkerhet › Inndataovervåkning.",
+      "Valgfritt: Slett innstillingene som ligger igjen i {path1}, {path2} og {path3}."
+    ]
+  },
+  "risk": {
+    "title": "Bruk på eget ansvar.",
+    "warranty": "Gloaming er et verktøy jeg har laget til eget bruk og deler som det er, under MIT-lisensen. Det følger <strong>ingen garanti og ingen garantert brukerstøtte</strong> med, og appen styrer bakgrunnslyset gjennom et privat Apple-rammeverk som kan slutte å virke etter en macOS-oppdatering.",
+    "issues": "Funnet en feil, eller har du et ønske? {issues}Opprett en sak på GitHub{/a}. Jeg ser på saker så godt jeg får tid til, men lover ikke at alle blir besvart eller fulgt opp.",
+    "trust": "En Mac som er våken og ulåst, kan brukes av alle som kommer til den. <strong>Bruk Gloaming bare på et sted du stoler på.</strong>"
+  },
+  "footer": {
+    "made_by": "Laget av {author}",
+    "report": "Rapporter et problem",
+    "licence": "MIT-lisens",
+    "privacy": "Personvern"
+  },
+  "notfound": {
+    "title": "Gått seg vill i mørket",
+    "body": "Det er ingenting på denne adressen. Kanskje siden er flyttet, eller kanskje lenken er feil.",
+    "back": "Tilbake til Gloaming"
+  },
+  "privacy": {
+    "title": "Personvern",
+    "description": "Hva appen og nettstedet til Gloaming samler inn: Appen samler ikke inn noe, og nettstedet teller anonyme besøk, noe du kan slå av.",
+    "app_title": "Appen",
+    "app_body": "Gloaming samler ikke inn noe. Appen sender ingen bruksdata, ingen krasjrapporter og ingen personopplysninger noe sted. Det eneste den henter fra internett, er oppdateringsstrømmen på GitHub når den ser etter en ny versjon.",
+    "site_title": "Dette nettstedet",
+    "site_what": "For å se hvordan nettstedet brukes og gjøre det bedre teller et lite skript på min egen Cloudflare-konto besøk anonymt. Det registrerer hvilken side du ser på, hvor lenge du blir og hvor langt du ruller, hvilke lenker du klikker på (for eksempel nedlastingen), hvilket nettsted du kom fra, nettleseren, operativsystemet og skjermens størrelsesklasse, og omtrent hvor du er (land, region og by, beregnet ut fra tilkoblingen din).",
+    "site_storage": "Skriptet lagrer ingenting på enheten din: ingen informasjonskapsler og ingen lokal lagring. IP-adressen din brukes bare et øyeblikk, for å finne det omtrentlige området og skille besøkene på én dag fra hverandre, og lagres aldri. Besøk kan ikke kobles sammen fra dag til dag eller til deg, og dataene deles ikke med noen og brukes ikke til reklame. Enkelthendelser oppbevares i tre måneder. Etter det er det bare daglige summer igjen.",
+    "site_optout": "Ingenting sendes hvis Global Privacy Control er slått på i nettleseren din. Du kan også slå av tellingen for denne nettleseren her: {opt_out}ikke tell besøkene mine{/a}. Har du ombestemt deg? {opt_in}Tell besøkene mine igjen{/a}. Hvis du velger bort tellingen, lagrer nettstedet bare det ene valget i nettleseren din, så det kan huske det.",
+    "site_language": "Hvis du velger et språk i menyen, husker nettstedet også det valget i nettleseren din, og ingen andre steder.",
+    "state_out": "Besøkene dine på dette nettstedet telles ikke.",
+    "state_in": "Besøkene dine på dette nettstedet telles anonymt.",
+    "questions_title": "Spørsmål",
+    "questions_body": "Opprett en sak på {issues}GitHub{/a}.",
+    "updated": "Oppdatert 23. desember 2026"
+  }
+}

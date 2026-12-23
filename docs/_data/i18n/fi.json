@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Gloaming · Anna Macisi tehdä töitä pimeässä",
+    "description": "Ilmainen avoimen lähdekoodin appi Macille. Pitää Macin hereillä ja lukitsematta tekoälyagenttien työskennellessä ja mustaa näytön, kun olet poissa.",
+    "og_description": "Pitää Macisi hereillä ja lukitsematta, kun tekoälyagentit työskentelevät, ja häivyttää näytön mustaksi, kun olet poissa. Ilmainen ja avointa lähdekoodia.",
+    "image_alt": "Gloamingin kuvake: kuunsirppi kukkuloiden yllä iltahämärässä"
+  },
+  "nav": {
+    "skip": "Siirry sisältöön",
+    "language": "Kieli",
+    "footer": "Alatunniste"
+  },
+  "hero": {
+    "eyebrow": "Appi Macin valikkoriville",
+    "tagline": "Anna Macisi tehdä töitä pimeässä.",
+    "lede": "Pitää Macisi hereillä ja lukitsematta, jotta tekoälyagenttisi voivat jatkaa työtään, ja häivyttää näytön mustaksi, kun olet poissa.",
+    "download": "Lataa Macille",
+    "source": "Katso lähdekoodi",
+    "note": "Ilmainen ja avointa lähdekoodia. macOS 14 tai uudempi."
+  },
+  "demo": {
+    "still": "työ jatkuu yhä",
+    "title": "Sinä lähdet.<br>Työ jatkuu.",
+    "body": "Agenttien pitkät työt pysähtyvät, kun Mac nukahtaa tai lukittuu. Gloaming pitää omasi hereillä ja sisäänkirjautuneena ja himmentää sitten näytön kokonaan, jottei se valaise tyhjää huonetta tai paikallaan pysyvä kuva pala siihen kiinni. Kosketa näppäimistöä tai ohjauslevyä, niin kaikki palaa heti näkyviin."
+  },
+  "features": {
+    "label": "Ominaisuudet",
+    "awake_title": "Hereillä ja lukitsematta",
+    "awake_body": "Ei nukkumista, ei näytön lukitusta, ei katkenneita istuntoja. Agenttisi pitävät päätteensä, selaimensa ja kirjautumisensa niin kauan kuin tarvitsevat niitä.",
+    "dark_title": "Kunnolla pimeä",
+    "dark_body": "Gloaming laskee taustavaloa ja näytön gammaa yhtä aikaa, joten näytöstä tulee aidosti musta eikä himmeästi hohtavan harmaa.",
+    "agents_title": "Pysyy pimeänä agenttien työskennellessä",
+    "agents_body": "Gloaming erottaa agentin klikkaukset ja näppäinpainallukset omistasi. Siksi näyttö pysyy pimeänä agenttien työskennellessä ja herää vasta, kun palaat.",
+    "screenshots_title": "Näyttökuvat toimivat yhä",
+    "screenshots_body": "Näytön päällä ei ole peittävää ikkunaa, joten näyttöäsi katsovat agentit näkevät edelleen täsmälleen sen, mitä siinä on."
+  },
+  "menu": {
+    "title": "Yksi pieni kuu.<br>Yksi valikko.",
+    "body": "Ei kuvaketta Dockissa eikä ikkunoita. Valitse, kuinka kauan odotetaan, kuinka himmeäksi mennään ja milloin näyttö muuttuu täysin mustaksi. Keskeytä himmennys kokouksen ajaksi tai himmennä näyttö saman tien. Asetukset tallentuvat sitä mukaa kuin muutat niitä.",
+    "image_alt": "Gloamingin valikko: Pidä Mac hereillä, Himmennä käyttämättömänä, Himmennyksen viive, Himmennyksen taso, Mustaksi himmennyksen jälkeen, Häivytys, Pysy pimeänä tekoälyagenttien työskennellessä, Himmennä nyt, Keskeytä himmennys, Avaa sisäänkirjauduttaessa, Tarkista päivitykset ja Lopeta Gloaming"
+  },
+  "install": {
+    "title": "Asenna",
+    "steps": [
+      "Lataa {download}DMG{/a}, avaa se ja vedä Gloaming Apit-kansioon.",
+      "Avaa appi. Se on allekirjoitettu ja Applen notarisoima, ja valikkoriville ilmestyy kuu.",
+      "Salli <strong>Syötteen tarkkailu</strong>, kun sitä pyydetään, jotta näyttö voi pysyä pimeänä agenttien työskennellessä. Ilman sitä mikä tahansa syöte herättää näytön."
+    ],
+    "aside": "<strong>Lopetitko vahingossa?</strong> Avaa Gloaming Apit-kansiosta tai Spotlightilla, niin kuu palaa valikkoriville. Appi käynnistyy myös itsestään, kun kirjaudut sisään."
+  },
+  "uninstall": {
+    "title": "Poista",
+    "steps": [
+      "Klikkaa valikkorivin kuuta ja valitse <strong>Lopeta Gloaming</strong>. Näytön kirkkaus palautuu, kun appi sulkeutuu.",
+      "Vedä <strong>Gloaming</strong> Apit-kansiosta roskakoriin. Samalla se poistuu kirjautumiskohteistasi. Jos se näkyy vielä kohdassa Järjestelmäasetukset › Yleiset › Kirjautumiskohteet, poista se sieltä.",
+      "Jos sallit syötteen tarkkailun, poista Gloaming kohdasta Järjestelmäasetukset › Tietosuoja ja suojaus › Syötteen tarkkailu.",
+      "Valinnaista: poista jäljelle jääneet asetukset sijainneista {path1}, {path2} ja {path3}."
+    ]
+  },
+  "risk": {
+    "title": "Käytä omalla vastuullasi.",
+    "warranty": "Gloaming on työkalu, jonka tein omaan käyttööni ja jaan sellaisenaan MIT-lisenssillä. Sillä <strong>ei ole takuuta eikä luvattua tukea</strong>, ja se ohjaa taustavaloa Applen yksityisen ohjelmistokehyksen kautta, jonka toiminta voi katketa macOS-päivitykseen.",
+    "issues": "Löysitkö virheen tai onko sinulla toive? {issues}Tee ilmoitus GitHubissa{/a}. Käyn ilmoituksia läpi parhaani mukaan, mutta en lupaa, että vastaan kaikkiin tai toteutan pyynnöt.",
+    "trust": "Hereillä olevaa, lukitsematonta Macia voi käyttää kuka tahansa, joka pääsee sen ääreen. <strong>Käytä Gloamingia vain paikassa, johon luotat.</strong>"
+  },
+  "footer": {
+    "made_by": "Tekijä: {author}",
+    "report": "Ilmoita ongelmasta",
+    "licence": "MIT-lisenssi",
+    "privacy": "Tietosuoja"
+  },
+  "notfound": {
+    "title": "Eksyksissä pimeässä",
+    "body": "Tässä osoitteessa ei ole mitään. Sivu on ehkä siirretty tai linkki voi olla väärä.",
+    "back": "Takaisin Gloamingiin"
+  },
+  "privacy": {
+    "title": "Tietosuoja",
+    "description": "Mitä Gloamingin appi ja verkkosivusto keräävät: appi ei mitään, ja sivusto laskee nimettömät käynnit, minkä voit halutessasi estää.",
+    "app_title": "Appi",
+    "app_body": "Gloaming ei kerää mitään. Se ei lähetä minnekään analytiikkaa, kaatumisraportteja eikä henkilötietoja. Ainoa asia, jonka se hakee internetistä, on GitHubissa oleva päivityssyöte, kun se tarkistaa, onko uutta versiota saatavilla.",
+    "site_title": "Tämä sivusto",
+    "site_what": "Jotta näen, miten sivustoa käytetään, ja voin parantaa sitä, pieni skripti omalla Cloudflare-tililläni laskee käynnit nimettömästi. Se kirjaa katsomasi sivun, kuinka kauan viivyt ja kuinka pitkälle vierität, mitä linkkejä klikkaat (esimerkiksi latauslinkkiä), miltä sivustolta tulit, selaimesi, käyttöjärjestelmäsi ja näyttösi kokoluokan sekä likimääräisen sijaintisi (maa, alue ja kaupunki yhteytesi perusteella pääteltynä).",
+    "site_storage": "Skripti ei tallenna laitteellesi mitään: ei evästeitä eikä paikallista tallennustilaa. IP-osoitettasi käytetään vain hetki likimääräisen sijainnin päättelemiseen ja saman päivän käyntien erottamiseen toisistaan, eikä sitä koskaan tallenneta. Käyntejä ei voi yhdistää eri päivien välillä eikä sinuun, eikä tietoja jaeta kenellekään tai käytetä mainontaan. Yksittäiset tapahtumat säilytetään kolme kuukautta, minkä jälkeen jäljelle jäävät vain päiväkohtaiset summat.",
+    "site_optout": "Mitään ei lähetetä, jos selaimessasi on käytössä Global Privacy Control. Voit myös estää tämän selaimen laskemisen täällä: {opt_out}älä laske käyntejäni{/a}. Muutitko mielesi? {opt_in}Laske käyntini taas{/a}. Jos kiellät laskemisen, sivusto säilyttää selaimessasi vain tämän yhden valinnan, jotta se muistaa sen.",
+    "site_language": "Jos valitset valikosta kielen, sivusto muistaa senkin valinnan selaimessasi eikä missään muualla.",
+    "state_out": "Käyntejäsi tällä sivustolla ei lasketa.",
+    "state_in": "Käyntisi tällä sivustolla lasketaan nimettömästi.",
+    "questions_title": "Kysymykset",
+    "questions_body": "Tee ilmoitus {issues}GitHubissa{/a}.",
+    "updated": "Päivitetty 23. joulukuuta 2026"
+  }
+}

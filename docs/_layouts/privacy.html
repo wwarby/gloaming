@@ -1,0 +1,35 @@
+---
+layout: base
+---
+{%- include i18n.html -%}
+  <main class="prose wrap">
+    <p class="eyebrow"><a href="{{ base }}/">Gloaming</a></p>
+    <h1>{{ t.privacy.title }}</h1>
+
+    <h2>{{ t.privacy.app_title }}</h2>
+    <p>{{ t.privacy.app_body }}</p>
+
+    <h2>{{ t.privacy.site_title }}</h2>
+    <p>{{ t.privacy.site_what }}</p>
+    <p>{{ t.privacy.site_storage }}</p>
+    <p>{{ t.privacy.site_optout | replace: p_out, '<a href="#" data-analytics-opt-out>' | replace: p_in, '<a href="#" data-analytics-opt-in>' | replace: a_end, "</a>" }}</p>
+    <p class="opt-state" id="opt-state" aria-live="polite" data-out="{{ t.privacy.state_out | escape }}" data-in="{{ t.privacy.state_in | escape }}"></p>
+    <p>{{ t.privacy.site_language }}</p>
+
+    <h2>{{ t.privacy.questions_title }}</h2>
+    <p>{{ t.privacy.questions_body | replace: p_issues, a_issues | replace: a_end, "</a>" }}</p>
+    <p class="updated">{{ t.privacy.updated }}</p>
+  </main>
+  <script>
+    (function () {
+      var out = document.getElementById("opt-state");
+      function show() {
+        if (!window.usage || !out) return;
+        out.textContent = window.usage.isOptedOut() ? out.dataset.out : out.dataset.in;
+      }
+      document.addEventListener("click", function (e) {
+        if (e.target.closest("[data-analytics-opt-out], [data-analytics-opt-in]")) { e.preventDefault(); setTimeout(show, 0); }
+      });
+      window.addEventListener("load", show);
+    })();
+  </script>

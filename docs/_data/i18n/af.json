@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Gloaming · Laat jou Mac in die donker werk",
+    "description": "’n Gratis oopbron-toep vir die Mac se kieslysbalk. Dit hou jou Mac wakker en ontsluit terwyl KI-agente werk, en verdof die skerm tot swart terwyl jy weg is.",
+    "og_description": "Hou jou Mac wakker en ontsluit terwyl KI-agente werk, en verdof die skerm tot swart terwyl jy weg is. Gratis en oopbron.",
+    "image_alt": "Die Gloaming-ikoon: ’n sekelmaan bo heuwels in die skemer"
+  },
+  "nav": {
+    "skip": "Slaan oor na inhoud",
+    "language": "Taal",
+    "footer": "Voetskrif"
+  },
+  "hero": {
+    "eyebrow": "’n Toep vir die Mac se kieslysbalk",
+    "tagline": "Laat jou Mac in die donker werk.",
+    "lede": "Hou jou Mac wakker en ontsluit sodat jou KI-agente kan aangaan, en verdof die skerm tot swart terwyl jy weg is.",
+    "download": "Laai af vir Mac",
+    "source": "Bekyk die bronkode",
+    "note": "Gratis en oopbron, vir macOS 14 of later."
+  },
+  "demo": {
+    "still": "werk nog",
+    "title": "Jy stap weg.<br>Die werk gaan aan.",
+    "body": "Agente wat lank aan iets werk, gaan staan wanneer ’n Mac aan die slaap raak of gesluit word. Gloaming hou joune wakker en aangemeld, en draai dan die skerm heeltemal af sodat dit nie ’n leë kamer verlig of ’n stilstaande beeld inbrand nie. Raak aan die sleutelbord of stuurvlak en alles is dadelik terug."
+  },
+  "features": {
+    "label": "Kenmerke",
+    "awake_title": "Wakker en ontsluit",
+    "awake_body": "Geen slaap, geen skermslot, geen verlore sessies nie. Jou agente behou hul terminale, blaaiers en aanmeldings so lank as wat hulle dit nodig het.",
+    "dark_title": "Behoorlik donker",
+    "dark_body": "Gloaming verlaag die agterlig en die skerm se gamma saam, sodat die paneel werklik swart word, eerder as ’n dowwe, gloeiende grys.",
+    "agents_title": "Bly donker terwyl KI-agente werk",
+    "agents_body": "Dit kan ’n agent se klieke en toetsaanslae van joune onderskei. Die skerm bly dus af terwyl hulle werk, en word eers wakker wanneer jy terugkom.",
+    "screenshots_title": "Skermskote werk steeds",
+    "screenshots_body": "Daar lê geen venster oor die skerm nie, so agente wat na jou skerm kyk, sien steeds presies wat daar is."
+  },
+  "menu": {
+    "title": "Een klein maantjie.<br>Een kieslys.",
+    "body": "Geen ikoon in die Dock nie, en geen vensters nie. Kies hoe lank om te wag, hoe dof om te gaan en wanneer die skerm heeltemal swart moet word. Onderbreek dit vir ’n vergadering, of verdof die skerm nou dadelik. Instellings word gestoor soos jy dit verander.",
+    "image_alt": "Gloaming se kieslys: Hou Mac wakker, Verdof wanneer onaktief, Verdof ná, Verdof tot, Dan swart ná, Oorgang, Bly donker terwyl KI-agente werk, Verdof nou, Onderbreek verdowwing, Begin by aanmelding, Kyk vir bywerkings en Sluit Gloaming af"
+  },
+  "install": {
+    "title": "Installeer dit",
+    "steps": [
+      "Laai die {download}DMG{/a} af, maak dit oop en sleep Gloaming na Toepassings (Applications).",
+      "Maak dit oop. Dit is onderteken en deur Apple gewaarmerk, en ’n maan verskyn in die kieslysbalk.",
+      "Laat <strong>Invoermonitering (Input Monitoring)</strong> toe wanneer jy gevra word, sodat die skerm donker kan bly terwyl agente werk. Daarsonder maak enige invoer die skerm wakker."
+    ],
+    "aside": "<strong>Per ongeluk afgesluit?</strong> Maak Gloaming oop vanuit Toepassings (Applications) of Spotlight, en die maan is terug in die kieslysbalk. Dit begin ook vanself wanneer jy aanmeld."
+  },
+  "uninstall": {
+    "title": "Verwyder dit",
+    "steps": [
+      "Klik op die maan in die kieslysbalk en kies <strong>Sluit Gloaming af</strong>. Jou skerm se helderheid kom terug wanneer dit afsluit.",
+      "Sleep <strong>Gloaming</strong> van Toepassings (Applications) na die asblik (Bin). Dit haal dit ook uit jou aanmelditems; as dit steeds onder Stelselinstellings (System Settings) › Algemeen (General) › Aanmelditems (Login Items) gelys is, verwyder dit daar.",
+      "As jy Invoermonitering toegelaat het, verwyder Gloaming onder Stelselinstellings (System Settings) › Privaatheid en sekuriteit (Privacy &amp; Security) › Invoermonitering (Input Monitoring).",
+      "Opsioneel: skrap die instellings wat agterbly by {path1}, {path2} en {path3}."
+    ]
+  },
+  "risk": {
+    "title": "Gebruik op eie risiko.",
+    "warranty": "Gloaming is ’n hulpmiddel wat ek vir my eie gebruik gebou het en deel net soos dit is, onder die MIT-lisensie. Daar is <strong>geen waarborg en geen gewaarborgde ondersteuning nie</strong>, en dit beheer die agterlig deur ’n private Apple-raamwerk wat ’n macOS-bywerking kan breek.",
+    "issues": "’n Fout gekry of het jy ’n versoek? {issues}Meld dit op GitHub aan{/a}. Ek kyk na meldings so goed ek kan, maar belowe nie dat ek op almal sal antwoord of iets daaraan sal doen nie.",
+    "trust": "’n Mac wat wakker en ontsluit is, kan gebruik word deur enigiemand wat daarby kan uitkom. <strong>Gebruik dit net op ’n plek wat jy vertrou.</strong>"
+  },
+  "footer": {
+    "made_by": "Gemaak deur {author}",
+    "report": "Meld ’n probleem aan",
+    "licence": "MIT-lisensie",
+    "privacy": "Privaatheid"
+  },
+  "notfound": {
+    "title": "Verdwaal in die donker",
+    "body": "Daar is niks by hierdie adres nie. Dit is dalk geskuif, of die skakel is dalk verkeerd.",
+    "back": "Terug na Gloaming"
+  },
+  "privacy": {
+    "title": "Privaatheid",
+    "description": "Wat die Gloaming-toep en -webwerf insamel: die toep niks nie, en die webwerf tel anonieme besoeke, wat jy kan afskakel.",
+    "app_title": "Die toep",
+    "app_body": "Gloaming samel niks in nie. Dit stuur geen gebruiksdata, geen omvalverslae en geen persoonlike data enige plek heen nie. Al wat dit van die internet af haal, is die bywerkingsvoer op GitHub, wanneer dit kyk of daar ’n nuwe weergawe is.",
+    "site_title": "Hierdie webwerf",
+    "site_what": "Om te sien hoe die werf gebruik word en dit te verbeter, tel ’n klein skrip op my eie Cloudflare-rekening besoeke anoniem. Dit teken aan watter bladsy jy bekyk, hoe lank jy bly en hoe ver jy rol, op watter skakels jy klik (soos die aflaai), watter werf jou hierheen gestuur het, jou blaaier, bedryfstelsel en skermgrootteklas, en jou benaderde ligging (land, streek en stad, afgelei van jou verbinding).",
+    "site_storage": "Die skrip stoor niks op jou toestel nie: geen koekies en geen plaaslike berging nie. Jou IP-adres word net vir ’n oomblik gebruik, om daardie benaderde ligging te bepaal en een dag se besoeke van mekaar te onderskei, en word nooit gestoor nie. Besoeke kan nie oor dae heen of met jou verbind word nie, en die data word met niemand gedeel of vir advertensies gebruik nie. Die rou data word drie maande lank gehou; daarna bly net daaglikse totale oor.",
+    "site_optout": "Niks word gestuur as Global Privacy Control in jou blaaier aangeskakel is nie. Jy kan ook hier keer dat hierdie blaaier getel word: {opt_out}moenie my besoeke tel nie{/a}. Van plan verander? {opt_in}Tel weer my besoeke{/a}. As jy kies om nie getel te word nie, hou die werf net daardie een keuse in jou blaaier, sodat dit dit kan onthou.",
+    "site_language": "As jy ’n taal uit die kieslys kies, onthou die werf daardie keuse ook in jou blaaier, en nêrens anders nie.",
+    "state_out": "Jou besoeke aan hierdie werf word nie getel nie.",
+    "state_in": "Jou besoeke aan hierdie werf word anoniem getel.",
+    "questions_title": "Vrae",
+    "questions_body": "Meld dit op {issues}GitHub{/a} aan.",
+    "updated": "Bygewerk op 23 Desember 2026"
+  }
+}

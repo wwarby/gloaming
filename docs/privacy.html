@@ -1,55 +1,6 @@
-<!doctype html>
-<html lang="en-GB">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy · Gloaming</title>
-  <meta name="description" content="What the Gloaming app and website collect: the app collects nothing, and the website counts anonymous visits with an opt-out.">
-  <meta name="theme-color" content="#0b0a14">
-  <link rel="canonical" href="https://gloaming.wwarby.com/privacy.html">
-  <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="icon" type="image/png" href="/img/icon.png" sizes="256x256">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css?v=5">
-</head>
-<body>
-  <main class="prose wrap">
-    <p class="eyebrow"><a href="/">Gloaming</a></p>
-    <h1>Privacy</h1>
-
-    <h2>The app</h2>
-    <p>Gloaming collects nothing. It sends no analytics, no crash reports and no personal data anywhere. The only thing it fetches from the internet is the update feed on GitHub, when it checks for a new version.</p>
-
-    <h2>This website</h2>
-    <p>To see how the site is used and improve it, it counts visits anonymously with a small script on my own Cloudflare account. It records the page you view, how long you stay and how far you scroll, which links you click (such as the download), the site that sent you, your browser, operating system and screen size class, and your approximate area (country, region and city, worked out from your connection).</p>
-    <p>It stores nothing on your device: no cookies and no local storage. Your IP address is used only for a moment, to work out that approximate area and to tell one day's visits apart, and is never stored. Visits can't be linked across days or to you, and the data isn't shared with anyone or used for advertising. Raw events are kept for three months; after that only daily totals remain.</p>
-    <p>Nothing is sent if your browser has Global Privacy Control turned on. You can also stop this browser being counted here: <a href="#" data-analytics-opt-out>don't count my visits</a>. Changed your mind? <a href="#" data-analytics-opt-in>Count my visits again</a>. If you opt out, the site keeps that one choice in your browser so it can remember it.</p>
-    <p class="opt-state" id="opt-state" aria-live="polite"></p>
-
-    <h2>Questions</h2>
-    <p>Raise an issue on <a href="https://github.com/wwarby/gloaming/issues">GitHub</a>.</p>
-    <p class="updated">Updated 19 December 2026</p>
-  </main>
-  <footer>
-    <div class="wrap footer-inner">
-      <p>Made by <a href="https://wwarby.com">William Warby</a></p>
-      <nav aria-label="Footer"><a href="https://github.com/wwarby/gloaming">GitHub</a><a href="https://github.com/wwarby/gloaming/issues">Report an issue</a><a href="https://github.com/wwarby/gloaming/blob/main/LICENSE">MIT licence</a><a href="/privacy.html">Privacy</a></nav>
-    </div>
-  </footer>
-  <script defer src="https://i.wwarby.com/s.js" data-site="gloaming-site"></script>
-  <script>
-    (function () {
-      var out = document.getElementById("opt-state");
-      function show() {
-        if (!window.usage || !out) return;
-        out.textContent = window.usage.isOptedOut() ? "Your visits to this site aren't being counted." : "Your visits to this site are counted anonymously.";
-      }
-      document.addEventListener("click", function (e) {
-        if (e.target.closest("[data-analytics-opt-out], [data-analytics-opt-in]")) { e.preventDefault(); setTimeout(show, 0); }
-      });
-      window.addEventListener("load", show);
-    })();
-  </script>
-</body>
-</html>
+---
+layout: privacy
+key: privacy
+lang: "en"
+path_suffix: "privacy.html"
+---

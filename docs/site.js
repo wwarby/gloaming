@@ -1,3 +1,11 @@
+// Language menu: remember the choice, so automatic detection never overrides it.
+document.querySelectorAll("[data-lang-menu]").forEach((menu) => {
+  menu.addEventListener("change", () => {
+    try { localStorage.setItem("lang", menu.selectedOptions[0].dataset.code); } catch { /* private mode */ }
+    location.href = menu.value;
+  });
+});
+
 // Scatter twinkling stars across the hero sky, thicker towards the top.
 const sky = document.getElementById("stars");
 if (sky) {

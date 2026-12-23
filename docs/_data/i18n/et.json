@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Gloaming · Lase oma Macil pimedas töötada",
+    "description": "Tasuta avatud lähtekoodiga rakendus Maci menüüribale. Hoiab Maci ärkvel ja lukustamata, kuni AI-agendid töötavad, ja hämardab ekraani mustaks, kui oled ära.",
+    "og_description": "Hoiab su Maci ärkvel ja lukustamata, kuni AI-agendid töötavad, ja hämardab ekraani mustaks, kui oled ära. Tasuta ja avatud lähtekoodiga.",
+    "image_alt": "Gloamingi ikoon: kuusirp videvikus küngaste kohal"
+  },
+  "nav": {
+    "skip": "Liigu sisu juurde",
+    "language": "Keel",
+    "footer": "Jalus"
+  },
+  "hero": {
+    "eyebrow": "Rakendus Maci menüüribale",
+    "tagline": "Lase oma Macil pimedas töötada.",
+    "lede": "Hoiab su Maci ärkvel ja lukustamata, et su AI-agendid saaksid jätkata, ja hämardab ekraani mustaks, kui oled ära.",
+    "download": "Laadi Macile alla",
+    "source": "Vaata lähtekoodi",
+    "note": "Tasuta ja avatud lähtekoodiga, macOS 14 või uuemale."
+  },
+  "demo": {
+    "still": "töö käib",
+    "title": "Sina lähed.<br>Töö läheb edasi.",
+    "body": "Agentide pikad tööd jäävad seisma, kui Mac uinub või lukustub. Gloaming hoiab sinu oma ärkvel ja sisselogituna ning keerab siis ekraani täiesti maha, et see ei valgustaks tühja tuba ja seisev pilt ei põleks ekraani sisse. Puuduta klaviatuuri või puuteplaati ja kõik on kohe tagasi."
+  },
+  "features": {
+    "label": "Omadused",
+    "awake_title": "Ärkvel ja lukustamata",
+    "awake_body": "Ei mingit uinumist, ekraanilukku ega kaotatud seansse. Su agentidele jäävad nende terminalid, brauserid ja sisselogimised alles nii kauaks, kui vaja.",
+    "dark_title": "Päriselt pime",
+    "dark_body": "Gloaming vähendab korraga nii taustvalgust kui ka ekraani gammat, nii et ekraan läheb tõeliselt mustaks, mitte tuhmilt helendavaks halliks.",
+    "agents_title": "Jääb pimedaks, kuni agendid töötavad",
+    "agents_body": "Gloaming eristab agendi klõpse ja klahvivajutusi sinu omadest. Nii püsib ekraan agentide töö ajal pime ja ärkab alles siis, kui sina tagasi tuled.",
+    "screenshots_title": "Ekraanipildid toimivad endiselt",
+    "screenshots_body": "Ekraani ei kata ükski lisaaken, seega näevad seda vaatavad agendid endiselt täpselt seda, mis seal on."
+  },
+  "menu": {
+    "title": "Üks väike kuu.<br>Üks menüü.",
+    "body": "Ei ikooni Dockis ega ühtki akent. Vali, kui kaua oodata, kui hämaraks minna ja millal ekraan päris mustaks muuta. Tee koosoleku ajaks paus või hämarda ekraan kohe. Seaded salvestuvad muutmise käigus.",
+    "image_alt": "Gloamingi menüü: Hoia Mac ärkvel, Hämarda jõudeolekus, Hämardamise viivitus, Hämardamise tase, Mustaks pärast hämardamist, Üleminek, Jää pimedaks, kuni AI-agendid töötavad, Hämarda kohe, Peata hämardamine, Käivita sisselogimisel, Otsi uuendusi ja Sulge Gloaming"
+  },
+  "install": {
+    "title": "Paigaldamine",
+    "steps": [
+      "Laadi alla {download}DMG{/a}, ava see ja lohista Gloaming rakenduste kausta (Applications).",
+      "Ava rakendus. See on allkirjastatud ja Apple’i notariseeritud ning menüüribale ilmub kuu.",
+      "Kui sinult küsitakse, luba <strong>sisendi jälgimine (Input Monitoring)</strong>, et ekraan saaks agentide töö ajal pimedaks jääda. Ilma selleta äratab ekraani igasugune sisend."
+    ],
+    "aside": "<strong>Sulgesid kogemata?</strong> Ava Gloaming rakenduste kaustast (Applications) või Spotlightiga ja kuu on menüüribal tagasi. Rakendus käivitub ka ise, kui sisse logid."
+  },
+  "uninstall": {
+    "title": "Eemaldamine",
+    "steps": [
+      "Klõpsa menüüribal kuud ja vali <strong>Sulge Gloaming</strong>. Sulgemisel taastub ekraani heledus.",
+      "Lohista <strong>Gloaming</strong> rakenduste kaustast (Applications) prügikasti (Bin). Sellega kaob see ka sisselogimisüksuste hulgast. Kui see on endiselt loendis Süsteemiseaded (System Settings) › Üldine (General) › Sisselogimisüksused (Login Items), eemalda see sealt.",
+      "Kui lubasid sisendi jälgimise, eemalda Gloaming loendist Süsteemiseaded (System Settings) › Privaatsus ja turvalisus (Privacy &amp; Security) › Sisendi jälgimine (Input Monitoring).",
+      "Soovi korral kustuta allesjäänud seaded asukohtadest {path1}, {path2} ja {path3}."
+    ]
+  },
+  "risk": {
+    "title": "Kasutad omal vastutusel.",
+    "warranty": "Gloaming on tööriist, mille tegin enda tarbeks ja jagan sellisena, nagu see on, MIT-litsentsi all. Sellel <strong>pole garantiid ega lubatud kasutajatuge</strong> ning see juhib taustvalgust Apple’i privaatse raamistiku kaudu, mille macOS-i uuendus võib katki teha.",
+    "issues": "Leidsid vea või on sul soov? {issues}Anna GitHubis teada{/a}. Vaatan teateid läbi nii, nagu jõuan, aga ei luba, et kõik saavad vastuse või lahenduse.",
+    "trust": "Ärkvel ja lukustamata Maci saab kasutada igaüks, kes sellele ligi pääseb. <strong>Kasuta Gloamingi ainult kohas, mida usaldad.</strong>"
+  },
+  "footer": {
+    "made_by": "Autor: {author}",
+    "report": "Teata probleemist",
+    "licence": "MIT-litsents",
+    "privacy": "Privaatsus"
+  },
+  "notfound": {
+    "title": "Pimeduses eksinud",
+    "body": "Sellel aadressil pole midagi. Leht võib olla teisale kolinud või on link vale.",
+    "back": "Tagasi Gloamingi juurde"
+  },
+  "privacy": {
+    "title": "Privaatsus",
+    "description": "Mida Gloamingi rakendus ja veebisait koguvad: rakendus ei kogu midagi ja veebisait loendab anonüümseid külastusi, millest saad loobuda.",
+    "app_title": "Rakendus",
+    "app_body": "Gloaming ei kogu midagi. See ei saada kuhugi analüütikat, krahhiaruandeid ega isikuandmeid. Ainus asi, mille see internetist alla laadib, on GitHubis olev uuenduste voog, kui see kontrollib, kas uus versioon on saadaval.",
+    "site_title": "See veebisait",
+    "site_what": "Et näha, kuidas saiti kasutatakse, ja seda paremaks teha, loendab külastusi anonüümselt väike skript minu enda Cloudflare’i kontol. See salvestab, millist lehte vaatad, kui kaua sa sinna jääd ja kui kaugele kerid, milliseid linke klõpsad (näiteks allalaadimist), milliselt saidilt tulid, su brauseri, operatsioonisüsteemi ja ekraani suurusklassi ning ligikaudse asukoha (riik, piirkond ja linn, tuletatud su ühendusest).",
+    "site_storage": "Skript ei salvesta su seadmesse midagi: ei küpsiseid ega kohalikku salvestusruumi. Su IP-aadressi kasutatakse vaid hetkeks, et tuletada see ligikaudne asukoht ja eristada ühe päeva külastusi üksteisest, ning seda ei salvestata kunagi. Külastusi ei saa siduda eri päevade lõikes ega sinuga ning andmeid ei jagata kellegagi ega kasutata reklaamiks. Töötlemata sündmusi hoitakse kolm kuud, pärast seda jäävad alles vaid päevased kogusummad.",
+    "site_optout": "Kui su brauseris on Global Privacy Control sisse lülitatud, ei saadeta midagi. Saad selle brauseri loendamise peatada ka siin: {opt_out}ära loenda minu külastusi{/a}. Mõtlesid ümber? {opt_in}Loenda minu külastusi jälle{/a}. Kui loobud, hoiab sait su brauseris ainult seda üht valikut, et see meeles püsiks.",
+    "site_language": "Kui valid menüüst keele, jätab sait ka selle valiku meelde sinu brauseris ja mitte kusagil mujal.",
+    "state_out": "Sinu külastusi sellel saidil ei loendata.",
+    "state_in": "Sinu külastusi sellel saidil loendatakse anonüümselt.",
+    "questions_title": "Küsimused",
+    "questions_body": "Kirjuta {issues}GitHubis{/a}.",
+    "updated": "Uuendatud 23. detsembril 2026"
+  }
+}
