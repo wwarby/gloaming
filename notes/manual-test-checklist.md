@@ -63,3 +63,9 @@ more, Fade 3 s.
 - [ ] Opening a second copy quits the second copy.
 - [ ] Report an Issue… opens github.com/wwarby/gloaming/issues; hovering it
       shows the best-endeavours note.
+
+## Language
+
+- [ ] Language › Deutsch changes the whole menu at once and is ticked;
+      System Settings › General › Language & Region shows the same choice.
+- [ ] Language › System Default goes back to the Mac's language.
