@@ -42,18 +42,18 @@
   "install": {
     "title": "Installera",
     "steps": [
-      "Hämta {download}DMG-filen{/a}, öppna den och dra Gloaming till mappen Program.",
+      "Hämta {download}DMG-filen{/a}, öppna den och dra Gloaming till mappen Appar.",
       "Öppna appen. Den är signerad och notariserad av Apple, och en måne dyker upp i menyraden.",
-      "Tillåt <strong>Inmatningsövervakning</strong> när du får frågan, så att skärmen kan förbli mörk medan agenter jobbar. Utan det väcks skärmen av all inmatning."
+      "Tillåt <strong>Övervakning av inmatning</strong> när du får frågan, så att skärmen kan förbli mörk medan agenter jobbar. Utan det väcks skärmen av all inmatning."
     ],
-    "aside": "<strong>Råkade du avsluta?</strong> Öppna Gloaming från mappen Program eller med Spotlight, så är månen tillbaka i menyraden. Appen startar också av sig själv när du loggar in."
+    "aside": "<strong>Råkade du avsluta?</strong> Öppna Gloaming från mappen Appar eller med Spotlight, så är månen tillbaka i menyraden. Appen startar också av sig själv när du loggar in."
   },
   "uninstall": {
     "title": "Avinstallera",
     "steps": [
       "Klicka på månen i menyraden och välj <strong>Avsluta Gloaming</strong>. Skärmens ljusstyrka återställs när appen avslutas.",
-      "Dra <strong>Gloaming</strong> från mappen Program till papperskorgen. Då försvinner appen också från dina inloggningsobjekt. Om den finns kvar i Systeminställningar › Allmänt › Inloggningsobjekt tar du bort den där.",
-      "Om du har tillåtit Inmatningsövervakning tar du bort Gloaming i Systeminställningar › Integritet och säkerhet › Inmatningsövervakning.",
+      "Dra <strong>Gloaming</strong> från mappen Appar till papperskorgen. Då försvinner appen också från dina startobjekt. Om den finns kvar i Systeminställningar › Allmänt › Startobjekt tar du bort den där.",
+      "Om du har tillåtit övervakning av inmatning tar du bort Gloaming i Systeminställningar › Integritet och säkerhet › Övervakning av inmatning.",
       "Valfritt: Radera inställningarna som blir kvar i {path1}, {path2} och {path3}."
     ]
   },

@@ -71,8 +71,10 @@ public struct AppLanguage: Identifiable, Equatable, Sendable {
     ]
 
     /// The menu choice for a localisation. The regional Englishes are picked
-    /// up from the Mac's settings but share one entry in the menu.
+    /// up from the Mac's settings but share one entry in the menu, and Xcode
+    /// compiles the catalog's "no" (Norwegian) into "nb" (Bokmål).
     public static func menuCode(for localization: String) -> String {
-        localization.hasPrefix("en-") ? "en" : localization
+        if localization == "nb" { return "no" }
+        return localization.hasPrefix("en-") ? "en" : localization
     }
 }

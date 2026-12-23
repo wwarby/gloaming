@@ -37,7 +37,7 @@
   "menu": {
     "title": "O lună mică.<br>Un singur meniu.",
     "body": "Fără pictogramă în Dock și fără ferestre. Alege cât să aștepte, cât de mult să întunece și când să treacă la negru complet, pune totul pe pauză în timpul unei ședințe sau întunecă ecranul chiar acum. Configurările se salvează pe măsură ce le modifici.",
-    "image_alt": "Meniul Gloaming: Ține Mac-ul activ, Întunecă la inactivitate, Întunecă după, Întunecă până la, Apoi negru după, Estompare, Rămâi pe întuneric cât lucrează agenții AI, Întunecă acum, Suspendă întunecarea, Deschide la login, Caută actualizări și Ieși din Gloaming"
+    "image_alt": "Meniul Gloaming: Ține Mac-ul activ, Întunecă la inactivitate, Întunecă după, Întunecă până la, Apoi negru după, Estompare, Rămâi pe întuneric cât lucrează agenții AI, Întunecă acum, Suspendă întunecarea, Deschide la login, Caută actualizări și Închide Gloaming"
   },
   "install": {
     "title": "Instalare",
@@ -51,8 +51,8 @@
   "uninstall": {
     "title": "Dezinstalare",
     "steps": [
-      "Fă clic pe luna din bara de meniu și alege <strong>Ieși din Gloaming</strong>. La ieșire, ecranul își recapătă luminozitatea.",
-      "Trage <strong>Gloaming</strong> din Aplicații în Coș. Astfel dispare și din articolele de login; dacă apare în continuare în Configurări sistem › General › Articole login, elimină-l de acolo.",
+      "Fă clic pe luna din bara de meniu și alege <strong>Închide Gloaming</strong>. La ieșire, ecranul își recapătă luminozitatea.",
+      "Trage <strong>Gloaming</strong> din Aplicații în Coș. Astfel dispare și din lista de aplicații lansate la login; dacă apare în continuare în Configurări sistem › General › Lansare la login, elimină-l de acolo.",
       "Dacă ai permis monitorizarea intrării, elimină Gloaming din Configurări sistem › Intimitate și securitate › Monitorizare intrare.",
       "Opțional: șterge configurările rămase în {path1}, {path2} și {path3}."
     ]

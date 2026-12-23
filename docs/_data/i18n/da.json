@@ -42,18 +42,18 @@
   "install": {
     "title": "Installer",
     "steps": [
-      "Hent {download}DMG-filen{/a}, åbn den, og træk Gloaming til mappen Programmer.",
+      "Hent {download}DMG-filen{/a}, åbn den, og træk Gloaming til mappen Apps.",
       "Åbn appen. Den er signeret og notariseret af Apple, og der dukker en måne op i menulinjen.",
-      "Tillad <strong>Inputovervågning</strong>, når du bliver spurgt, så skærmen kan forblive mørk, mens agenter arbejder. Uden den vækker ethvert input skærmen."
+      "Tillad <strong>Overvågning af tastatur</strong>, når du bliver spurgt, så skærmen kan forblive mørk, mens agenter arbejder. Uden den vækker ethvert input skærmen."
     ],
-    "aside": "<strong>Kom du til at slutte den?</strong> Åbn Gloaming fra mappen Programmer eller med Spotlight, så er månen tilbage i menulinjen. Den starter også af sig selv, når du logger ind."
+    "aside": "<strong>Kom du til at slutte den?</strong> Åbn Gloaming fra mappen Apps eller med Spotlight, så er månen tilbage i menulinjen. Den starter også af sig selv, når du logger ind."
   },
   "uninstall": {
     "title": "Afinstaller",
     "steps": [
       "Klik på månen i menulinjen, og vælg <strong>Slut Gloaming</strong>. Skærmens lysstyrke vender tilbage, når appen slutter.",
-      "Træk <strong>Gloaming</strong> fra mappen Programmer til papirkurven. Så forsvinder appen også fra dine loginemner. Hvis den stadig står i Systemindstillinger › Generelt › Loginemner, kan du fjerne den der.",
-      "Hvis du har tilladt Inputovervågning, skal du fjerne Gloaming i Systemindstillinger › Anonymitet &amp; sikkerhed › Inputovervågning.",
+      "Træk <strong>Gloaming</strong> fra mappen Apps til papirkurven. Så forsvinder appen også fra dine loginemner. Hvis den stadig står i Systemindstillinger › Generelt › Loginemner, kan du fjerne den der.",
+      "Hvis du har tilladt Overvågning af tastatur, skal du fjerne Gloaming i Systemindstillinger › Anonymitet &amp; sikkerhed › Overvågning af tastatur.",
       "Valgfrit: Slet de efterladte indstillinger i {path1}, {path2} og {path3}."
     ]
   },

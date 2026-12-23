@@ -44,7 +44,7 @@
     "steps": [
       "Download de {download}DMG{/a}, open hem en sleep Gloaming naar de map Apps.",
       "Open de app. Die is ondertekend en door Apple genotariseerd, en er verschijnt een maan in de menubalk.",
-      "Sta <strong>Invoercontrole</strong> toe wanneer daarom wordt gevraagd, zodat het scherm donker kan blijven terwijl agents werken. Zonder die toestemming gaat het scherm bij elke invoer weer aan."
+      "Sta <strong>Invoer vastleggen</strong> toe wanneer daarom wordt gevraagd, zodat het scherm donker kan blijven terwijl agents werken. Zonder die toestemming gaat het scherm bij elke invoer weer aan."
     ],
     "aside": "<strong>Per ongeluk gestopt?</strong> Open Gloaming vanuit de map Apps of via Spotlight, en de maan staat weer in de menubalk. De app start ook vanzelf als je inlogt."
   },
@@ -53,7 +53,7 @@
     "steps": [
       "Klik op de maan in de menubalk en kies <strong>Stop Gloaming</strong>. De helderheid van je scherm wordt daarbij hersteld.",
       "Sleep <strong>Gloaming</strong> van de map Apps naar de prullenmand. Daarmee verdwijnt de app ook uit je inlogonderdelen. Staat hij nog in Systeeminstellingen › Algemeen › Inlogonderdelen, verwijder hem dan daar.",
-      "Heb je Invoercontrole toegestaan, verwijder Gloaming dan uit Systeeminstellingen › Privacy en beveiliging › Invoercontrole.",
+      "Heb je ‘Invoer vastleggen’ toegestaan, verwijder Gloaming dan uit Systeeminstellingen › Privacy en beveiliging › Invoer vastleggen.",
       "Optioneel: verwijder de achtergebleven instellingen in {path1}, {path2} en {path3}."
     ]
   },

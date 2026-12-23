@@ -44,7 +44,7 @@
     "steps": [
       "Baixe o {download}DMG{/a}, abra-o e arraste o Gloaming para a pasta Aplicativos.",
       "Abra o app. Ele é assinado e autenticado pela Apple, e uma lua aparece na barra de menus.",
-      "Permita o <strong>Monitoramento de Entrada</strong> quando for solicitado, para que a tela possa continuar escura enquanto os agentes trabalham. Sem isso, qualquer tecla ou clique acende a tela."
+      "Permita a <strong>Monitoração de Entrada</strong> quando for solicitado, para que a tela possa continuar escura enquanto os agentes trabalham. Sem isso, qualquer tecla ou clique acende a tela."
     ],
     "aside": "<strong>Encerrou sem querer?</strong> Abra o Gloaming pela pasta Aplicativos ou pelo Spotlight e a lua volta para a barra de menus. Ele também abre sozinho quando você inicia a sessão."
   },
@@ -53,7 +53,7 @@
     "steps": [
       "Clique na lua na barra de menus e escolha <strong>Encerrar Gloaming</strong>. O brilho da tela volta ao normal nesse momento.",
       "Arraste o <strong>Gloaming</strong> da pasta Aplicativos para o Lixo. Isso também o remove dos seus itens de início; se ele ainda aparecer em Ajustes do Sistema › Geral › Itens de Início, remova-o por lá.",
-      "Se você permitiu o Monitoramento de Entrada, remova o Gloaming em Ajustes do Sistema › Privacidade e Segurança › Monitoramento de Entrada.",
+      "Se você permitiu a Monitoração de Entrada, remova o Gloaming em Ajustes do Sistema › Privacidade e Segurança › Monitoração de Entrada.",
       "Opcional: apague os ajustes que restaram em {path1}, {path2} e {path3}."
     ]
   },

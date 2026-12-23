@@ -44,7 +44,7 @@
     "steps": [
       "Preuzmite {download}DMG{/a}, otvorite ga i povucite Gloaming u mapu Aplikacije.",
       "Otvorite aplikaciju. Potpisana je i Apple ju je ovjerio, a u traci s izbornicima pojavljuje se mjesec.",
-      "Kad se pojavi upit, dopustite <strong>praćenje unosa</strong> kako bi zaslon ostao taman dok agenti rade. Bez tog dopuštenja svaki unos pali zaslon."
+      "Kad se pojavi upit, dopustite <strong>nadzor unosa</strong> kako bi zaslon ostao taman dok agenti rade. Bez tog dopuštenja svaki unos pali zaslon."
     ],
     "aside": "<strong>Slučajno ste je zatvorili?</strong> Otvorite Gloaming iz mape Aplikacije ili putem Spotlighta i mjesec će se vratiti u traku s izbornicima. Aplikacija se i sama pokreće kad se prijavite."
   },
@@ -52,8 +52,8 @@
     "title": "Deinstalacija",
     "steps": [
       "Kliknite mjesec u traci s izbornicima i odaberite <strong>Zatvori Gloaming</strong>. Pri zatvaranju se vraća prijašnja svjetlina zaslona.",
-      "Povucite <strong>Gloaming</strong> iz mape Aplikacije u Smeće. Time se aplikacija uklanja i iz stavki prijave. Ako je i dalje navedena u Postavke sustava › Općenito › Stavke prijave, uklonite je ondje.",
-      "Ako ste dopustili praćenje unosa, uklonite Gloaming iz Postavke sustava › Privatnost i sigurnost › Praćenje unosa.",
+      "Povucite <strong>Gloaming</strong> iz mape Aplikacije u Smeće. Time se aplikacija uklanja i iz stavki za prijavu. Ako je i dalje navedena u Postavke sustava › Općenito › Stavke za prijavu, uklonite je ondje.",
+      "Ako ste dopustili nadzor unosa, uklonite Gloaming iz Postavke sustava › Privatnost i sigurnost › Nadzor unosa.",
       "Po želji: izbrišite preostale datoteke s postavkama {path1}, {path2} i {path3}."
     ]
   },

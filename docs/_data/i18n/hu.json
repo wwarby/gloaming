@@ -44,7 +44,7 @@
     "steps": [
       "Töltse le a {download}DMG-fájlt{/a}, nyissa meg, és húzza a Gloamingot az Alkalmazások mappába.",
       "Nyissa meg az appot. Alá van írva, az Apple hitelesítette, és egy hold jelenik meg a menüsorban.",
-      "Engedélyezze a <strong>Bevitelfigyelés</strong> használatát, amikor a rendszer kéri, hogy a képernyő sötét maradhasson, amíg az ügynökök dolgoznak. Enélkül bármilyen bevitel felébreszti a képernyőt."
+      "Engedélyezze a <strong>Bemenet figyelése</strong> funkciót, amikor a rendszer kéri, hogy a képernyő sötét maradhasson, amíg az ügynökök dolgoznak. Enélkül bármilyen bevitel felébreszti a képernyőt."
     ],
     "aside": "<strong>Véletlenül kilépett?</strong> Nyissa meg a Gloamingot az Alkalmazások mappából vagy a Spotlighttal, és a hold visszatér a menüsorba. Bejelentkezéskor magától is elindul."
   },
@@ -52,8 +52,8 @@
     "title": "Eltávolítás",
     "steps": [
       "Kattintson a holdra a menüsorban, és válassza a <strong>Kilépés a Gloamingból</strong> lehetőséget. Kilépéskor a képernyő fényereje visszaáll.",
-      "Húzza a <strong>Gloaming</strong> appot az Alkalmazások mappából a Kukába. Ezzel a bejelentkezési elemek közül is kikerül. Ha még szerepel a Rendszerbeállítások › Általános › Bejelentkezési elemek listájában, ott távolítsa el.",
-      "Ha engedélyezte a bevitelfigyelést, távolítsa el a Gloamingot itt: Rendszerbeállítások › Adatvédelem és biztonság › Bevitelfigyelés.",
+      "Húzza a <strong>Gloaming</strong> appot az Alkalmazások mappából a Kukába. Ezzel az indítóelemek közül is kikerül. Ha még szerepel a Rendszerbeállítások › Általános › Indítóelemek listájában, ott távolítsa el.",
+      "Ha engedélyezte a bemenet figyelését, távolítsa el a Gloamingot itt: Rendszerbeállítások › Adatvédelem és biztonság › Bemenet figyelése.",
       "Nem kötelező: törölje a megmaradt beállításokat a következő helyekről: {path1}, {path2} és {path3}."
     ]
   },

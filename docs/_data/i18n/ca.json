@@ -37,23 +37,23 @@
   "menu": {
     "title": "Una lluna petita.<br>Un sol menú.",
     "body": "Sense icona al Dock i sense finestres. Tria quanta estona cal esperar, fins on s’ha d’atenuar i quan ha de quedar negra del tot, posa-la en pausa durant una reunió o atenua la pantalla ara mateix. Els canvis es desen a mesura que els fas.",
-    "image_alt": "El menú de Gloaming: Mantenir el Mac actiu, Atenuar per inactivitat, Atenuar després de, Atenuar al, Passar a negre després de, Fosa, Continuar a les fosques mentre treballen els agents d’IA, Atenuar ara, Posar en pausa l’atenuació, Obrir en iniciar sessió, Buscar actualitzacions i Sortir de Gloaming"
+    "image_alt": "El menú de Gloaming: Mantén el Mac actiu, Atenua per inactivitat, Atenua després de, Atenua al, Passa a negre després de, Fosa, Continua a les fosques mentre treballen els agents d’IA, Atenua ara, Posa en pausa l’atenuació, Obre en iniciar sessió, Busca actualitzacions i Surt de Gloaming"
   },
   "install": {
     "title": "Com s’instal·la",
     "steps": [
-      "Baixa el {download}DMG{/a}, obre’l i arrossega Gloaming a la carpeta Aplicacions.",
+      "Baixa el {download}DMG{/a}, obre’l i arrossega Gloaming a la carpeta Apps.",
       "Obre l’app. Està signada i notaritzada per Apple, i a la barra de menús hi apareixerà una lluna.",
-      "Permet la <strong>Monitorització d’entrada</strong> quan se’t demani, perquè la pantalla pugui continuar a les fosques mentre treballen els agents. Sense aquest permís, qualsevol tecla o clic encén la pantalla."
+      "Permet el <strong>Monitoratge dels dispositius d’entrada</strong> quan se’t demani, perquè la pantalla pugui continuar a les fosques mentre treballen els agents. Sense aquest permís, qualsevol tecla o clic encén la pantalla."
     ],
-    "aside": "<strong>N’has sortit sense voler?</strong> Obre Gloaming des d’Aplicacions o amb Spotlight i la lluna tornarà a la barra de menús. També s’obre tota sola quan inicies sessió."
+    "aside": "<strong>N’has sortit sense voler?</strong> Obre Gloaming des de la carpeta Apps o amb Spotlight i la lluna tornarà a la barra de menús. També s’obre tota sola quan inicies sessió."
   },
   "uninstall": {
     "title": "Com es desinstal·la",
     "steps": [
-      "Fes clic a la lluna de la barra de menús i tria <strong>Sortir de Gloaming</strong>. En sortir-ne, la pantalla recupera la brillantor.",
-      "Arrossega <strong>Gloaming</strong> de la carpeta Aplicacions a la Paperera. Així també desapareix dels ítems d’inici; si encara surt a Configuració del Sistema › General › Ítems d’inici, elimina-la d’allà.",
-      "Si vas permetre la monitorització d’entrada, elimina Gloaming de Configuració del Sistema › Privacitat i seguretat › Monitorització d’entrada.",
+      "Fes clic a la lluna de la barra de menús i tria <strong>Surt de Gloaming</strong>. En sortir-ne, la pantalla recupera la brillantor.",
+      "Arrossega <strong>Gloaming</strong> de la carpeta Apps a la Paperera. Així també desapareix dels ítems d’inici de sessió; si encara surt a Configuració del Sistema › General › Ítems d’inici de sessió, elimina-la d’allà.",
+      "Si vas permetre el monitoratge dels dispositius d’entrada, elimina Gloaming de Configuració del Sistema › Privacitat i seguretat › Monitoratge dels dispositius d’entrada.",
       "Opcional: esborra la configuració que queda a {path1}, {path2} i {path3}."
     ]
   },

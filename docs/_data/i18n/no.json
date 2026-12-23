@@ -42,18 +42,18 @@
   "install": {
     "title": "Installer",
     "steps": [
-      "Last ned {download}DMG-filen{/a}, åpne den og dra Gloaming til Programmer-mappen.",
+      "Last ned {download}DMG-filen{/a}, åpne den og dra Gloaming til Apper-mappen.",
       "Åpne appen. Den er signert og notarisert av Apple, og en måne dukker opp i menylinjen.",
-      "Tillat <strong>Inndataovervåking</strong> når du blir spurt, så skjermen kan forbli mørk mens agenter jobber. Uten dette vekkes skjermen av alle inndata."
+      "Tillat <strong>Inndataovervåkning</strong> når du blir spurt, så skjermen kan forbli mørk mens agenter jobber. Uten dette vekkes skjermen av alle inndata."
     ],
-    "aside": "<strong>Avsluttet du ved et uhell?</strong> Åpne Gloaming fra Programmer-mappen eller med Spotlight, så er månen tilbake i menylinjen. Appen starter også av seg selv når du logger på."
+    "aside": "<strong>Avsluttet du ved et uhell?</strong> Åpne Gloaming fra Apper-mappen eller med Spotlight, så er månen tilbake i menylinjen. Appen starter også av seg selv når du logger på."
   },
   "uninstall": {
     "title": "Avinstaller",
     "steps": [
       "Klikk på månen i menylinjen og velg <strong>Avslutt Gloaming</strong>. Lysstyrken på skjermen kommer tilbake når appen avsluttes.",
-      "Dra <strong>Gloaming</strong> fra Programmer-mappen til papirkurven. Da forsvinner appen også fra påloggingsobjektene dine. Hvis den fortsatt står i Systeminnstillinger › Generelt › Påloggingsobjekter, fjerner du den der.",
-      "Hvis du har tillatt Inndataovervåking, fjerner du Gloaming i Systeminnstillinger › Personvern og sikkerhet › Inndataovervåking.",
+      "Dra <strong>Gloaming</strong> fra Apper-mappen til papirkurven. Da forsvinner appen også fra påloggingsobjektene dine. Hvis den fortsatt står i Systeminnstillinger › Generelt › Påloggingsobjekter, fjerner du den der.",
+      "Hvis du har tillatt Inndataovervåkning, fjerner du Gloaming i Systeminnstillinger › Personvern og sikkerhet › Inndataovervåkning.",
       "Valgfritt: Slett innstillingene som ligger igjen i {path1}, {path2} og {path3}."
     ]
   },

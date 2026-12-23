@@ -52,7 +52,7 @@
     "title": "Odinštalovanie",
     "steps": [
       "Kliknite na mesiac v lište a vyberte <strong>Ukončiť Gloaming</strong>. Pri ukončení sa obnoví pôvodný jas obrazovky.",
-      "Presuňte <strong>Gloaming</strong> z priečinka Aplikácie do koša. Tým aplikácia zmizne aj z položiek prihlásenia. Ak je stále uvedená v časti Systémové nastavenia › Všeobecné › Položky prihlásenia, odstráňte ju tam.",
+      "Presuňte <strong>Gloaming</strong> z priečinka Aplikácie do koša. Tým aplikácia zmizne aj z položiek spúšťaných pri prihlásení. Ak je stále uvedená v časti Systémové nastavenia › Všeobecné › Položky a rozšírenia spúšťané pri prihlásení, odstráňte ju tam.",
       "Ak ste povolili monitorovanie vstupu, odstráňte Gloaming v časti Systémové nastavenia › Súkromie a bezpečnosť › Monitorovanie vstupu.",
       "Voliteľne: vymažte zvyšné súbory s nastaveniami {path1}, {path2} a {path3}."
     ]

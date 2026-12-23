@@ -44,7 +44,7 @@
     "steps": [
       "Lataa {download}DMG{/a}, avaa se ja vedä Gloaming Apit-kansioon.",
       "Avaa appi. Se on allekirjoitettu ja Applen notarisoima, ja valikkoriville ilmestyy kuu.",
-      "Salli <strong>Syötteen valvonta</strong>, kun sitä pyydetään, jotta näyttö voi pysyä pimeänä agenttien työskennellessä. Ilman sitä mikä tahansa syöte herättää näytön."
+      "Salli <strong>Syötteen tarkkailu</strong>, kun sitä pyydetään, jotta näyttö voi pysyä pimeänä agenttien työskennellessä. Ilman sitä mikä tahansa syöte herättää näytön."
     ],
     "aside": "<strong>Lopetitko vahingossa?</strong> Avaa Gloaming Apit-kansiosta tai Spotlightilla, niin kuu palaa valikkoriville. Appi käynnistyy myös itsestään, kun kirjaudut sisään."
   },
@@ -53,7 +53,7 @@
     "steps": [
       "Klikkaa valikkorivin kuuta ja valitse <strong>Lopeta Gloaming</strong>. Näytön kirkkaus palautuu, kun appi sulkeutuu.",
       "Vedä <strong>Gloaming</strong> Apit-kansiosta roskakoriin. Samalla se poistuu kirjautumiskohteistasi. Jos se näkyy vielä kohdassa Järjestelmäasetukset › Yleiset › Kirjautumiskohteet, poista se sieltä.",
-      "Jos sallit syötteen valvonnan, poista Gloaming kohdasta Järjestelmäasetukset › Tietosuoja ja suojaus › Syötteen valvonta.",
+      "Jos sallit syötteen tarkkailun, poista Gloaming kohdasta Järjestelmäasetukset › Tietosuoja ja suojaus › Syötteen tarkkailu.",
       "Valinnaista: poista jäljelle jääneet asetukset sijainneista {path1}, {path2} ja {path3}."
     ]
   },

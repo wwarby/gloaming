@@ -37,7 +37,7 @@
   "menu": {
     "title": "Bulan sabit mungil.<br>Cukup satu menu.",
     "body": "Tanpa ikon di Dock, tanpa jendela. Pilih berapa lama menunggu, seredup apa, dan kapan layar menjadi hitam total. Jeda saat rapat, atau redupkan layar sekarang juga. Pengaturan langsung tersimpan begitu Anda mengubahnya.",
-    "image_alt": "Menu Gloaming: Jaga Mac Tetap Menyala, Redupkan Saat Tidak Digunakan, Redupkan Setelah, Redupkan Hingga, Lalu Hitam Total, Durasi Transisi, Tetap Gelap Saat Agen AI Bekerja, Redupkan Sekarang, Jeda Peredupan, Buka Saat Masuk, Periksa Pembaruan, dan Keluar dari Gloaming"
+    "image_alt": "Menu Gloaming: Jaga Mac Tetap Menyala, Redupkan Saat Tidak Digunakan, Redupkan Setelah, Redupkan Hingga, Lalu Hitam Total, Durasi Transisi, Tetap Gelap Saat Agen AI Bekerja, Redupkan Sekarang, Jeda Peredupan, Buka Saat Masuk, Periksa Pembaruan, dan Tutup Gloaming"
   },
   "install": {
     "title": "Cara memasang",
@@ -51,7 +51,7 @@
   "uninstall": {
     "title": "Cara menghapus",
     "steps": [
-      "Klik ikon bulan di bar menu, lalu pilih <strong>Keluar dari Gloaming</strong>. Kecerahan layar akan kembali seperti semula.",
+      "Klik ikon bulan di bar menu, lalu pilih <strong>Tutup Gloaming</strong>. Kecerahan layar akan kembali seperti semula.",
       "Seret <strong>Gloaming</strong> dari folder Aplikasi ke Tong Sampah. Gloaming juga akan terhapus dari item masuk; jika masih tercantum di Pengaturan Sistem › Umum › Item Masuk, hapus dari sana.",
       "Jika Anda pernah mengizinkan Pemantauan Input, hapus Gloaming dari Pengaturan Sistem › Privasi &amp; Keamanan › Pemantauan Input.",
       "Opsional: hapus sisa file pengaturannya di {path1}, {path2}, dan {path3}."

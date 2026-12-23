@@ -44,7 +44,7 @@
     "steps": [
       "Descarga el {download}DMG{/a}, ábrelo y arrastra Gloaming a la carpeta Aplicaciones.",
       "Abre la app. Está firmada y notarizada por Apple, y verás aparecer una luna en la barra de menús.",
-      "Permite la <strong>Monitorización de entrada</strong> cuando se te pida, para que la pantalla pueda seguir a oscuras mientras trabajan los agentes. Sin ella, cualquier pulsación o clic enciende la pantalla."
+      "Permite la <strong>Monitorización de los dispositivos de entrada</strong> cuando se te pida, para que la pantalla pueda seguir a oscuras mientras trabajan los agentes. Sin ella, cualquier pulsación o clic enciende la pantalla."
     ],
     "aside": "<strong>¿Has salido sin querer?</strong> Abre Gloaming desde Aplicaciones o con Spotlight y la luna volverá a la barra de menús. También se abre sola al iniciar sesión."
   },
@@ -53,7 +53,7 @@
     "steps": [
       "Haz clic en la luna de la barra de menús y elige <strong>Salir de Gloaming</strong>. Al salir, la pantalla recupera su brillo.",
       "Arrastra <strong>Gloaming</strong> de la carpeta Aplicaciones a la Papelera. Con eso también desaparece de los ítems de inicio; si sigue en la lista de Ajustes del Sistema › General › Ítems de inicio, elimínalo ahí.",
-      "Si permitiste la monitorización de entrada, elimina Gloaming en Ajustes del Sistema › Privacidad y seguridad › Monitorización de entrada.",
+      "Si permitiste la monitorización de los dispositivos de entrada, elimina Gloaming en Ajustes del Sistema › Privacidad y seguridad › Monitorización de los dispositivos de entrada.",
       "Opcional: borra los ajustes que quedan en {path1}, {path2} y {path3}."
     ]
   },

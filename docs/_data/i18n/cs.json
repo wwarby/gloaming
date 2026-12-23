@@ -44,7 +44,7 @@
     "steps": [
       "Stáhněte si {download}DMG{/a}, otevřete ho a přetáhněte Gloaming do složky Aplikace.",
       "Otevřete aplikaci. Je podepsaná a notářsky ověřená společností Apple a v řádku nabídek se objeví měsíc.",
-      "Až se zobrazí výzva, povolte <strong>sledování vstupu</strong>, aby obrazovka mohla zůstat tmavá, dokud agenti pracují. Bez tohoto povolení ji rozsvítí jakýkoli vstup."
+      "Až se zobrazí výzva, povolte <strong>monitorování vstupu</strong>, aby obrazovka mohla zůstat tmavá, dokud agenti pracují. Bez tohoto povolení ji rozsvítí jakýkoli vstup."
     ],
     "aside": "<strong>Ukončili jste ji omylem?</strong> Otevřete Gloaming ze složky Aplikace nebo přes Spotlight a měsíc se vrátí do řádku nabídek. Po přihlášení se aplikace spustí i sama."
   },
@@ -52,8 +52,8 @@
     "title": "Odinstalace",
     "steps": [
       "Klikněte na měsíc v řádku nabídek a vyberte <strong>Ukončit Gloaming</strong>. Při ukončení se obnoví původní jas obrazovky.",
-      "Přetáhněte <strong>Gloaming</strong> ze složky Aplikace do koše. Tím aplikace zmizí i z položek přihlášení. Pokud je pořád uvedená v části Nastavení systému › Obecné › Položky přihlášení, odstraňte ji tam.",
-      "Pokud jste povolili sledování vstupu, odstraňte Gloaming v části Nastavení systému › Soukromí a zabezpečení › Sledování vstupu.",
+      "Přetáhněte <strong>Gloaming</strong> ze složky Aplikace do koše. Tím aplikace zmizí i z položek spouštěných při přihlášení. Pokud je pořád uvedená v části Nastavení systému › Obecné › Aktivace položek a rozšíření při přihlášení, odstraňte ji tam.",
+      "Pokud jste povolili monitorování vstupu, odstraňte Gloaming v části Nastavení systému › Soukromí a zabezpečení › Monitorování vstupu.",
       "Volitelně: smažte zbylé soubory s nastavením {path1}, {path2} a {path3}."
     ]
   },

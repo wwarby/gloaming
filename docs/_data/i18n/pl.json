@@ -44,7 +44,7 @@
     "steps": [
       "Pobierz {download}plik DMG{/a}, otwórz go i przeciągnij Gloaming do folderu Aplikacje.",
       "Otwórz aplikację. Jest podpisana i poświadczona przez Apple, a na pasku menu pojawi się księżyc.",
-      "Gdy pojawi się prośba, zezwól na <strong>Monitorowanie wejścia</strong>, żeby ekran mógł pozostać ciemny, gdy pracują agenci. Bez tej zgody budzi go każde kliknięcie i każdy klawisz."
+      "Gdy pojawi się prośba, zezwól na <strong>Monitorowanie wprowadzania</strong>, żeby ekran mógł pozostać ciemny, gdy pracują agenci. Bez tej zgody budzi go każde kliknięcie i każdy klawisz."
     ],
     "aside": "<strong>Aplikacja zamknięta przez przypadek?</strong> Otwórz Gloaming z folderu Aplikacje lub przez Spotlight, a księżyc wróci na pasek menu. Aplikacja uruchamia się też sama po zalogowaniu."
   },
@@ -52,8 +52,8 @@
     "title": "Odinstalowanie",
     "steps": [
       "Kliknij księżyc na pasku menu i wybierz <strong>Zakończ Gloaming</strong>. Ekran odzyska wtedy swoją jasność.",
-      "Przeciągnij <strong>Gloaming</strong> z folderu Aplikacje do Kosza. Aplikacja zniknie też z listy rzeczy otwieranych podczas logowania. Jeśli nadal widnieje w Ustawieniach systemowych › Ogólne › Rzeczy otwierane podczas logowania, usuń ją stamtąd.",
-      "Jeśli aplikacja ma zgodę na monitorowanie wejścia, usuń Gloaming z listy w Ustawieniach systemowych › Prywatność i ochrona › Monitorowanie wejścia.",
+      "Przeciągnij <strong>Gloaming</strong> z folderu Aplikacje do Kosza. Aplikacja zniknie też z listy rzeczy otwieranych podczas logowania. Jeśli nadal widnieje w Ustawieniach systemowych › Ogólne › Rzeczy i rozszerzenia otwierane podczas logowania, usuń ją stamtąd.",
+      "Jeśli aplikacja ma zgodę na monitorowanie wprowadzania, usuń Gloaming z listy w Ustawieniach systemowych › Prywatność i ochrona › Monitorowanie wprowadzania.",
       "Opcjonalnie: usuń pozostałe po niej ustawienia: {path1}, {path2} i {path3}."
     ]
   },

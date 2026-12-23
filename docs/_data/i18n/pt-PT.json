@@ -52,7 +52,7 @@
     "title": "Como desinstalar",
     "steps": [
       "Clique na lua na barra de menus e escolha <strong>Sair do Gloaming</strong>. Ao sair, o ecrã recupera a luminosidade.",
-      "Arraste o <strong>Gloaming</strong> da pasta Aplicações para o Lixo. Isto também o remove dos seus itens de início; se ainda aparecer em Definições do Sistema › Geral › Itens de início, remova-o aí.",
+      "Arraste o <strong>Gloaming</strong> da pasta Aplicações para o Lixo. Isto também o remove dos seus itens de início; se ainda aparecer em Definições do Sistema › Geral › Início de sessão, remova-o aí.",
       "Se permitiu a monitorização de entrada, remova o Gloaming em Definições do Sistema › Privacidade e segurança › Monitorização de entrada.",
       "Opcional: apague as definições que restam em {path1}, {path2} e {path3}."
     ]

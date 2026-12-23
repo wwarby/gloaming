@@ -71,6 +71,7 @@ struct LocalizerTests {
     @Test func menuLanguages() {
         #expect(Set(AppLanguage.all.map(\.code)).count == AppLanguage.all.count)
         #expect(AppLanguage.menuCode(for: "en-GB") == "en")
+        #expect(AppLanguage.menuCode(for: "nb") == "no")
         #expect(AppLanguage.menuCode(for: "pt-BR") == "pt-BR")
     }
 }

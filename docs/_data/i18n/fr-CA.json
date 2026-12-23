@@ -44,7 +44,7 @@
     "steps": [
       "Téléchargez le {download}DMG{/a}, ouvrez-le et faites glisser Gloaming dans le dossier Applications.",
       "Ouvrez l’application. Elle est signée et notarisée par Apple, et une lune apparaît dans la barre des menus.",
-      "Autorisez la <strong>Surveillance de l’entrée</strong> lorsque macOS vous le demande, pour que l’écran puisse rester noir pendant que les agents travaillent. Sans elle, la moindre action au clavier ou à la souris rallume l’écran."
+      "Autorisez la <strong>Surveillance des entrées</strong> lorsque macOS vous le demande, pour que l’écran puisse rester noir pendant que les agents travaillent. Sans elle, la moindre action au clavier ou à la souris rallume l’écran."
     ],
     "aside": "<strong>Quittée par erreur?</strong> Ouvrez Gloaming à partir du dossier Applications ou avec Spotlight, et la lune revient dans la barre des menus. L’application s’ouvre aussi d’elle-même à l’ouverture de votre session."
   },
@@ -52,8 +52,8 @@
     "title": "Désinstallation",
     "steps": [
       "Cliquez sur la lune dans la barre des menus et choisissez <strong>Quitter Gloaming</strong>. L’écran retrouve alors sa luminosité.",
-      "Faites glisser <strong>Gloaming</strong> du dossier Applications vers la corbeille. L’application disparaît du même coup des éléments ouverts avec votre session. Si elle figure encore dans Réglages Système › Général › Ouverture, retirez-la de la liste.",
-      "Si vous aviez autorisé la surveillance de l’entrée, retirez Gloaming dans Réglages Système › Confidentialité et sécurité › Surveillance de l’entrée.",
+      "Faites glisser <strong>Gloaming</strong> du dossier Applications vers la corbeille. L’application disparaît du même coup des éléments ouverts avec votre session. Si elle figure encore dans Réglages système › Général › Éléments d’ouverture, retirez-la de la liste.",
+      "Si vous aviez autorisé la surveillance des entrées, retirez Gloaming dans Réglages système › Confidentialité et sécurité › Surveillance des entrées.",
       "Facultatif : supprimez les réglages restants dans {path1}, {path2} et {path3}."
     ]
   },

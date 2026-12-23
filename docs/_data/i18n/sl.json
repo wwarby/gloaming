@@ -42,18 +42,18 @@
   "install": {
     "title": "Namestitev",
     "steps": [
-      "Prenesite {download}DMG{/a}, ga odprite in povlecite Gloaming v mapo »Aplikacije« (Applications).",
+      "Prenesite {download}DMG{/a}, ga odprite in povlecite Gloaming v mapo »Aplikacije«.",
       "Odprite aplikacijo. Podpisana je in overjena pri Applu, v menijski vrstici pa se prikaže luna.",
-      "Ob pozivu dovolite <strong>nadzor vnosa (Input Monitoring)</strong>, da lahko zaslon ostane temen, medtem ko agenti delajo. Brez tega dovoljenja zaslon prižge vsak vnos."
+      "Ob pozivu dovolite <strong>spremljanje vnosov</strong>, da lahko zaslon ostane temen, medtem ko agenti delajo. Brez tega dovoljenja zaslon prižge vsak vnos."
     ],
-    "aside": "<strong>Ste jo zaprli po pomoti?</strong> Odprite Gloaming iz mape »Aplikacije« (Applications) ali prek iskalnika Spotlight in luna se bo vrnila v menijsko vrstico. Ob prijavi se aplikacija zažene tudi sama."
+    "aside": "<strong>Ste jo zaprli po pomoti?</strong> Odprite Gloaming iz mape »Aplikacije« ali prek iskalnika Spotlight in luna se bo vrnila v menijsko vrstico. Ob prijavi se aplikacija zažene tudi sama."
   },
   "uninstall": {
     "title": "Odstranitev",
     "steps": [
       "Kliknite luno v menijski vrstici in izberite <strong>Zapri Gloaming</strong>. Ob zaprtju se povrne prejšnja svetlost zaslona.",
-      "Povlecite <strong>Gloaming</strong> iz mape »Aplikacije« (Applications) v koš. S tem aplikacija izgine tudi iz predmetov ob prijavi. Če je še vedno navedena v razdelku Sistemske nastavitve › Splošno › Predmeti ob prijavi (System Settings › General › Login Items), jo odstranite tam.",
-      "Če ste dovolili nadzor vnosa, odstranite Gloaming v razdelku Sistemske nastavitve › Zasebnost in varnost › Nadzor vnosa (System Settings › Privacy &amp; Security › Input Monitoring).",
+      "Povlecite <strong>Gloaming</strong> iz mape »Aplikacije« v koš. S tem aplikacija izgine tudi iz elementov prijave. Če je še vedno navedena v razdelku Nastavitve sistema › Splošno › Elementi prijave, jo odstranite tam.",
+      "Če ste dovolili spremljanje vnosov, odstranite Gloaming v razdelku Nastavitve sistema › Zasebnost in varnost › Spremljanje vnosov.",
       "Po želji: izbrišite preostale datoteke z nastavitvami {path1}, {path2} in {path3}."
     ]
   },

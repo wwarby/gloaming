@@ -52,7 +52,7 @@
     "title": "Kaldırma",
     "steps": [
       "Menü çubuğundaki aya tıklayın ve <strong>Gloaming’den Çık</strong> komutunu seçin. Uygulama kapanırken ekran parlaklığınız geri gelir.",
-      "<strong>Gloaming</strong> uygulamasını Uygulamalar klasöründen Çöp Sepeti’ne sürükleyin. Bu, onu giriş öğelerinizden de kaldırır. Sistem Ayarları › Genel › Giriş Öğeleri bölümünde hâlâ görünüyorsa oradan kaldırın.",
+      "<strong>Gloaming</strong> uygulamasını Uygulamalar klasöründen Çöp Sepeti’ne sürükleyin. Bu, onu oturum açma öğelerinizden de kaldırır. Sistem Ayarları › Genel › Oturum Açma Öğeleri bölümünde hâlâ görünüyorsa oradan kaldırın.",
       "Giriş İzleme izni verdiyseniz Gloaming’i Sistem Ayarları › Gizlilik ve Güvenlik › Giriş İzleme bölümünden kaldırın.",
       "İsteğe bağlı olarak geride kalan ayarları silin: {path1}, {path2} ve {path3}."
     ]

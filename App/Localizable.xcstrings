@@ -1898,19 +1898,19 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Permetre la monitorització d’entrada…"
+            "value" : "Permet el monitoratge d’entrada…"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Povolit sledování vstupu…"
+            "value" : "Povolit monitorování vstupu…"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tillad Inputovervågning…"
+            "value" : "Tillad Overvågning af tastatur…"
           }
         },
         "de" : {
@@ -1958,7 +1958,7 @@
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Permitir monitoreo de entrada…"
+            "value" : "Permitir monitorización de entrada…"
           }
         },
         "et" : {
@@ -1976,7 +1976,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Salli syötteen valvonta…"
+            "value" : "Salli syötteen tarkkailu…"
           }
         },
         "fr" : {
@@ -1988,7 +1988,7 @@
         "fr-CA" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autoriser la surveillance de l’entrée…"
+            "value" : "Autoriser la surveillance des entrées…"
           }
         },
         "gu" : {
@@ -2012,13 +2012,13 @@
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dopusti praćenje unosa…"
+            "value" : "Dopusti nadzor unosa…"
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bevitelfigyelés engedélyezése…"
+            "value" : "Bemenet figyelésének engedélyezése…"
           }
         },
         "id" : {
@@ -2102,13 +2102,13 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sta Invoercontrole toe…"
+            "value" : "Sta ‘Invoer vastleggen’ toe…"
           }
         },
         "no" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tillat Inndataovervåking…"
+            "value" : "Tillat Inndataovervåkning…"
           }
         },
         "pa" : {
@@ -2120,13 +2120,13 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zezwól na monitorowanie wejścia…"
+            "value" : "Zezwól na monitorowanie wprowadzania…"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Permitir Monitoramento de Entrada…"
+            "value" : "Permitir Monitoração de Entrada…"
           }
         },
         "pt-PT" : {
@@ -2156,7 +2156,7 @@
         "sl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dovoli Input Monitoring…"
+            "value" : "Dovoli spremljanje vnosov…"
           }
         },
         "sr" : {
@@ -2168,7 +2168,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tillåt Inmatningsövervakning…"
+            "value" : "Tillåt övervakning av inmatning…"
           }
         },
         "ta" : {
@@ -2186,7 +2186,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "อนุญาตการตรวจสอบการป้อนข้อมูล…"
+            "value" : "อนุญาตการตรวจสอบสัญญาณเข้า…"
           }
         },
         "tr" : {
@@ -2198,7 +2198,7 @@
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Дозволити моніторинг введення…"
+            "value" : "Дозволити контроль вводу…"
           }
         },
         "ur" : {
@@ -2216,7 +2216,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "允許輸入監控⋯"
+            "value" : "允許輸入監察⋯"
           }
         },
         "zh-Hans" : {
@@ -2270,7 +2270,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Buscar actualitzacions…"
+            "value" : "Busca actualitzacions…"
           }
         },
         "cs" : {
@@ -2642,7 +2642,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Atenuar després de"
+            "value" : "Atenua després de"
           }
         },
         "cs" : {
@@ -3014,7 +3014,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Atenuar ara"
+            "value" : "Atenua ara"
           }
         },
         "cs" : {
@@ -3386,7 +3386,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Atenuar al"
+            "value" : "Atenua al"
           }
         },
         "cs" : {
@@ -3758,7 +3758,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Atenuar per inactivitat"
+            "value" : "Atenua per inactivitat"
           }
         },
         "cs" : {
@@ -5612,7 +5612,7 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "১ ঘণ্টার জন্য"
+            "value" : "1 ঘণ্টার জন্য"
           }
         },
         "ca" : {
@@ -5810,7 +5810,7 @@
         "mr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "१ तासासाठी"
+            "value" : "1 तासासाठी"
           }
         },
         "ms" : {
@@ -5984,7 +5984,7 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "১৫ মিনিটের জন্য"
+            "value" : "15 মিনিটের জন্য"
           }
         },
         "ca" : {
@@ -6182,7 +6182,7 @@
         "mr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "१५ मिनिटांसाठी"
+            "value" : "15 मिनिटांसाठी"
           }
         },
         "ms" : {
@@ -6356,7 +6356,7 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "৩ ঘণ্টার জন্য"
+            "value" : "3 ঘণ্টার জন্য"
           }
         },
         "ca" : {
@@ -6554,7 +6554,7 @@
         "mr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "३ तासांसाठी"
+            "value" : "3 तासांसाठी"
           }
         },
         "ms" : {
@@ -7850,7 +7850,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mantenir el Mac actiu"
+            "value" : "Mantén el Mac actiu"
           }
         },
         "cs" : {
@@ -8594,7 +8594,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Obrir en iniciar sessió"
+            "value" : "Obre en iniciar sessió"
           }
         },
         "cs" : {
@@ -9338,7 +9338,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Posar en pausa l’atenuació"
+            "value" : "Posa en pausa l’atenuació"
           }
         },
         "cs" : {
@@ -10454,7 +10454,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sortir de Gloaming"
+            "value" : "Surt de Gloaming"
           }
         },
         "cs" : {
@@ -10580,7 +10580,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Keluar dari Gloaming"
+            "value" : "Tutup Gloaming"
           }
         },
         "is" : {
@@ -10694,7 +10694,7 @@
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ieși din Gloaming"
+            "value" : "Închide Gloaming"
           }
         },
         "ru" : {
@@ -10826,7 +10826,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Informar d’un problema…"
+            "value" : "Informa d’un problema…"
           }
         },
         "cs" : {
@@ -11198,7 +11198,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reprendre l’atenuació"
+            "value" : "Reprèn l’atenuació"
           }
         },
         "cs" : {
@@ -11942,7 +11942,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Continuar a les fosques mentre treballen els agents d’IA"
+            "value" : "Continua a les fosques mentre treballen els agents d’IA"
           }
         },
         "cs" : {
@@ -12686,7 +12686,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Passar a negre després de"
+            "value" : "Passa a negre després de"
           }
         },
         "cs" : {
