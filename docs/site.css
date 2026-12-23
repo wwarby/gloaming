@@ -100,7 +100,7 @@ h2 { font-family: var(--serif); font-weight: 350; font-variation-settings: "opsz
 /* Menu screenshot */
 .menu-shot { grid-template-columns: 1fr 1fr; padding-top: 0; }
 .menu-shot picture { justify-self: center; }
-.menu-shot img { display: block; width: min(437px, 100%); height: auto; }
+.menu-shot img { display: block; width: min(439px, 100%); height: auto; }
 
 /* Features */
 .cards { padding: 0 28px 110px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
