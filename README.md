@@ -67,7 +67,7 @@ Meanwhile, **Keep Mac Awake** stops the display and the system from idle-sleepin
 
 Gloaming lives in the menu bar as a small moon. It has no Dock icon and no windows: everything is in that one menu.
 
-<p align="center"><img src="docs/img/menu.png" width="437" alt="Gloaming's menu, open from the moon in the menu bar"></p>
+<p align="center"><img src="docs/img/menu.png" width="439" alt="Gloaming's menu, open from the moon in the menu bar"></p>
 
 | Item | What it does | Default |
 | --- | --- | --- |
