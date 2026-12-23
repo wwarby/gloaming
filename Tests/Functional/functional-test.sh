@@ -122,6 +122,7 @@ NEW=$(app_pid)
 
 print "waiting for dim before SIGTERM…"
 wait_bright "b < $B0 - 0.05" $PHASE_TIMEOUT
+[[ -n $(app_pid) ]] && pass "app is running before SIGTERM" || fail "app is running before SIGTERM"
 kill -TERM $(app_pid)
 wait_bright "abs(b-$B0) < 0.002" 3 && pass "SIGTERM restores brightness" || fail "SIGTERM restores brightness"
 sleep 4

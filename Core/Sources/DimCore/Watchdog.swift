@@ -29,6 +29,38 @@ public enum WatchdogPolicy {
     public static let relaunchWindow: TimeInterval = 600
 }
 
+/// Relaunches the app until it's really running.
+///
+/// For a moment after the app is killed, macOS still lists it as running, and
+/// a launch in that moment fails or only "activates" the dead copy. So each
+/// launch is checked, and tried again if no new copy has appeared.
+public struct Relauncher {
+    public static let maxAttempts = 10
+    public static let retryDelay: TimeInterval = 0.5
+
+    let isRunning: () -> Bool
+    let launch: () -> Void
+    let wait: (TimeInterval) -> Void
+
+    /// - Parameter isRunning: whether a copy other than the dead one is running.
+    public init(isRunning: @escaping () -> Bool, launch: @escaping () -> Void, wait: @escaping (TimeInterval) -> Void) {
+        self.isRunning = isRunning
+        self.launch = launch
+        self.wait = wait
+    }
+
+    /// - Returns: the number of launches it took (0 if someone else had
+    ///   already opened the app), or nil if it never came up.
+    public func run() -> Int? {
+        for attempt in 0..<Self.maxAttempts {
+            if isRunning() { return attempt }
+            launch()
+            wait(Self.retryDelay)
+        }
+        return isRunning() ? Self.maxAttempts : nil
+    }
+}
+
 /// Detects an app that is alive but stuck while the screen is dimmed.
 ///
 /// The app sends a heartbeat down the watchdog pipe from its main-thread tick
