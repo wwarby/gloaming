@@ -8,7 +8,7 @@ import ServiceManagement
 /// loop, power assertions, system notifications, signals and the watchdog.
 @MainActor
 final class AppController: ObservableObject {
-    static let bundleID = Bundle.main.bundleIdentifier ?? "com.wwarby.gloaming"
+    nonisolated static let bundleID = Bundle.main.bundleIdentifier ?? "com.wwarby.gloaming"
     static let repoURL = URL(string: "https://github.com/wwarby/gloaming")!
     /// Best-endeavours issue reports; there is no other support channel.
     static let issuesURL = repoURL.appending(path: "issues")
