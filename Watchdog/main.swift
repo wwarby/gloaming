@@ -170,9 +170,11 @@ final class Watchdog {
     }
 
     /// Asks the kernel rather than Launch Services, which can still list the
-    /// dead copy.
+    /// dead copy. The path is built by hand because this helper lives inside
+    /// the app's bundle, so Bundle's executablePath can be the helper itself.
     private func anotherCopyIsRunning() -> Bool {
-        guard let executable = Bundle(path: appPath)?.executablePath.flatMap(Self.realPath) else { return false }
+        guard let name = Bundle(path: appPath)?.object(forInfoDictionaryKey: "CFBundleExecutable") as? String,
+              let executable = Self.realPath("\(appPath)/Contents/MacOS/\(name)") else { return false }
         var pids = [pid_t](repeating: 0, count: Int(proc_listallpids(nil, 0)) + 64)
         let count = proc_listallpids(&pids, Int32(pids.count * MemoryLayout<pid_t>.stride))
         return pids.prefix(Int(max(0, count))).contains { pid in
