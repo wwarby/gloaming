@@ -62,6 +62,41 @@ struct RestorerTests {
     }
 }
 
+struct RelauncherTests {
+    /// Runs a relaunch where the app comes up on the given launch (nil: never).
+    func relaunch(comesUpOn success: Int?, alreadyRunning: Bool = false) -> (result: Int?, launches: Int, waited: TimeInterval) {
+        var launches = 0, waited = 0.0
+        let result = Relauncher(isRunning: { alreadyRunning || success.map { launches >= $0 } ?? false },
+                                launch: { launches += 1 }, wait: { waited += $0 }).run()
+        return (result, launches, waited)
+    }
+
+    @Test func launchesOnceWhenItWorks() {
+        let r = relaunch(comesUpOn: 1)
+        #expect(r.result == 1 && r.launches == 1)
+    }
+
+    @Test func triesAgainUntilTheAppIsRunning() {
+        let r = relaunch(comesUpOn: 3)
+        #expect(r.result == 3 && r.launches == 3)
+        #expect(r.waited == 3 * Relauncher.retryDelay)
+    }
+
+    @Test func countsALastAttemptThatWorks() {
+        #expect(relaunch(comesUpOn: Relauncher.maxAttempts).result == Relauncher.maxAttempts)
+    }
+
+    @Test func givesUpEventually() {
+        let r = relaunch(comesUpOn: nil)
+        #expect(r.result == nil && r.launches == Relauncher.maxAttempts)
+    }
+
+    @Test func leavesACopySomeoneElseOpened() {
+        let r = relaunch(comesUpOn: nil, alreadyRunning: true)
+        #expect(r.result == 0 && r.launches == 0)
+    }
+}
+
 struct WatchdogTests {
     @Test func exitPolicy() {
         #expect(WatchdogPolicy.onParentExit(cleanQuit: true, beingTerminated: false, recentRelaunches: 0) == .none)

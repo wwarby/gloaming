@@ -147,16 +147,48 @@ final class Watchdog {
 
     private func relaunchApp() {
         try? JSONEncoder().encode(recentRelaunches() + [Date()]).write(to: relaunchLog, options: .atomic)
+        let relauncher = Relauncher(isRunning: { self.anotherCopyIsRunning() }, launch: { self.openApp() },
+                                    wait: { Thread.sleep(forTimeInterval: $0) })
+        if let attempts = relauncher.run() {
+            log.log("relaunched app after \(attempts) attempt(s)")
+        } else {
+            log.log("relaunch failed: gave up after \(Relauncher.maxAttempts) attempts")
+        }
+    }
+
+    private func openApp() {
         let open = Process()
         open.executableURL = URL(fileURLWithPath: "/usr/bin/open")
         open.arguments = ["-g", appPath, "--args", "--relaunched-by-watchdog"]
         do {
             try open.run()
             open.waitUntilExit()
-            log.log("relaunched app (open exit \(open.terminationStatus))")
+            if open.terminationStatus != 0 { log.log("open exit \(open.terminationStatus)") }
         } catch {
-            log.log("relaunch failed: \(error)")
+            log.log("open failed: \(error)")
         }
+    }
+
+    /// Asks the kernel rather than Launch Services, which can still list the
+    /// dead copy. The path is built by hand because this helper lives inside
+    /// the app's bundle, so Bundle's executablePath can be the helper itself.
+    private func anotherCopyIsRunning() -> Bool {
+        guard let name = Bundle(path: appPath)?.object(forInfoDictionaryKey: "CFBundleExecutable") as? String,
+              let executable = Self.realPath("\(appPath)/Contents/MacOS/\(name)") else { return false }
+        var pids = [pid_t](repeating: 0, count: Int(proc_listallpids(nil, 0)) + 64)
+        let count = proc_listallpids(&pids, Int32(pids.count * MemoryLayout<pid_t>.stride))
+        return pids.prefix(Int(max(0, count))).contains { pid in
+            guard pid > 0, pid != parentPID else { return false }
+            var buffer = [CChar](repeating: 0, count: 4 * Int(MAXPATHLEN))
+            guard proc_pidpath(pid, &buffer, UInt32(buffer.count)) > 0 else { return false }
+            return Self.realPath(String(cString: buffer)) == executable
+        }
+    }
+
+    private static func realPath(_ path: String) -> String? {
+        guard let resolved = realpath(path, nil) else { return nil }
+        defer { free(resolved) }
+        return String(cString: resolved)
     }
 }
 
