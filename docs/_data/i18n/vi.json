@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Gloaming · Cứ để máy Mac làm việc trong bóng tối",
+    "description": "Ứng dụng thanh menu miễn phí, mã nguồn mở cho máy Mac: giữ máy thức và không khóa khi tác nhân AI làm việc, rồi đưa màn hình tối dần đến đen khi bạn đi vắng.",
+    "og_description": "Giữ máy Mac thức và không khóa khi tác nhân AI làm việc, rồi đưa màn hình tối dần đến đen khi bạn đi vắng. Miễn phí và mã nguồn mở.",
+    "image_alt": "Biểu tượng Gloaming: vầng trăng khuyết trên những ngọn đồi lúc chạng vạng"
+  },
+  "nav": {
+    "skip": "Chuyển đến nội dung",
+    "language": "Ngôn ngữ",
+    "footer": "Chân trang"
+  },
+  "hero": {
+    "eyebrow": "Ứng dụng thanh menu cho máy Mac",
+    "tagline": "Cứ để máy Mac làm việc trong bóng tối.",
+    "lede": "Giữ máy Mac thức và không khóa để các tác nhân AI của bạn làm tiếp công việc, rồi đưa màn hình tối dần đến đen khi bạn đi vắng.",
+    "download": "Tải về cho máy Mac",
+    "source": "Xem mã nguồn",
+    "note": "Miễn phí và mã nguồn mở, dành cho macOS 14 trở lên."
+  },
+  "demo": {
+    "still": "vẫn đang làm việc",
+    "title": "Bạn rời đi.<br>Công việc thì không.",
+    "body": "Những tác vụ dài của tác nhân AI sẽ đứng lại khi máy Mac ngủ hoặc khóa. Gloaming giữ máy của bạn thức và vẫn đăng nhập, rồi hạ độ sáng màn hình xuống tận cùng để khỏi chiếu sáng một căn phòng trống hay để hình ảnh tĩnh in hằn lên màn hình. Chạm vào bàn phím hoặc bàn di chuột là màn hình sáng lại ngay."
+  },
+  "features": {
+    "label": "Tính năng",
+    "awake_title": "Luôn thức, không khóa",
+    "awake_body": "Không ngủ, không khóa màn hình, không mất phiên làm việc. Các tác nhân giữ nguyên cửa sổ dòng lệnh, trình duyệt và trạng thái đăng nhập chừng nào còn cần.",
+    "dark_title": "Tối thật sự",
+    "dark_body": "Gloaming hạ đồng thời đèn nền và gamma của màn hình, nên màn hình đen hẳn chứ không phải một màu xám lờ mờ.",
+    "agents_title": "Vẫn tối khi tác nhân làm việc",
+    "agents_body": "Ứng dụng phân biệt được cú bấm và phím gõ của tác nhân với của bạn, nên màn hình vẫn tắt khi chúng làm việc và chỉ sáng lại khi bạn quay về.",
+    "screenshots_title": "Ảnh chụp màn hình vẫn bình thường",
+    "screenshots_body": "Không có cửa sổ nào phủ lên màn hình, nên những tác nhân cần nhìn màn hình vẫn thấy đúng những gì đang hiển thị."
+  },
+  "menu": {
+    "title": "Một vầng trăng nhỏ.<br>Một menu.",
+    "body": "Không có biểu tượng trên Dock, cũng không có cửa sổ nào. Hãy chọn chờ bao lâu, tối đến mức nào và khi nào thì đen hẳn, tạm dừng khi có cuộc họp, hoặc làm tối màn hình ngay lập tức. Mọi thay đổi được lưu ngay khi bạn chỉnh.",
+    "image_alt": "Menu của Gloaming: Giữ máy Mac thức, Làm tối khi không hoạt động, Làm tối sau, Làm tối xuống còn, Sau đó đen hẳn, Thời gian chuyển tối, Giữ tối khi tác nhân AI làm việc, Làm tối ngay, Tạm dừng làm tối, Khởi chạy khi đăng nhập, Kiểm tra bản cập nhật và Thoát Gloaming"
+  },
+  "install": {
+    "title": "Cài đặt",
+    "steps": [
+      "Tải về {download}tệp DMG{/a}, mở tệp rồi kéo Gloaming vào thư mục Ứng dụng.",
+      "Mở Gloaming. Ứng dụng đã được ký và được Apple công chứng, và một vầng trăng sẽ xuất hiện trên thanh menu.",
+      "Cho phép <strong>Giám sát đầu vào</strong> khi được hỏi để màn hình có thể giữ tối trong lúc tác nhân làm việc. Nếu không, bất kỳ thao tác nào cũng sẽ làm màn hình sáng lên."
+    ],
+    "aside": "<strong>Lỡ tay thoát mất rồi?</strong> Mở Gloaming từ thư mục Ứng dụng hoặc Spotlight, vầng trăng sẽ trở lại thanh menu. Ứng dụng cũng tự khởi chạy khi bạn đăng nhập."
+  },
+  "uninstall": {
+    "title": "Gỡ cài đặt",
+    "steps": [
+      "Bấm vào vầng trăng trên thanh menu rồi chọn <strong>Thoát Gloaming</strong>. Độ sáng màn hình sẽ trở lại như cũ khi ứng dụng thoát.",
+      "Kéo <strong>Gloaming</strong> từ thư mục Ứng dụng vào Thùng rác. Ứng dụng cũng sẽ được xóa khỏi các mục đăng nhập; nếu vẫn còn thấy trong Cài đặt hệ thống › Cài đặt chung › Mục đăng nhập, hãy xóa tại đó.",
+      "Nếu bạn đã cho phép Giám sát đầu vào, hãy xóa Gloaming khỏi Cài đặt hệ thống › Quyền riêng tư &amp; Bảo mật › Giám sát đầu vào.",
+      "Không bắt buộc: xóa các tệp cài đặt còn sót lại tại {path1}, {path2} và {path3}."
+    ]
+  },
+  "risk": {
+    "title": "Bạn tự chịu rủi ro khi sử dụng.",
+    "warranty": "Gloaming là công cụ tôi làm cho chính mình và chia sẻ nguyên trạng theo giấy phép MIT. Ứng dụng <strong>không có bảo hành và không cam kết hỗ trợ</strong>, đồng thời điều khiển đèn nền qua một framework riêng của Apple nên có thể ngừng hoạt động sau một bản cập nhật macOS.",
+    "issues": "Bạn gặp lỗi hay muốn đề xuất điều gì? {issues}Hãy tạo issue trên GitHub{/a}. Tôi sẽ cố gắng xem trong khả năng của mình, nhưng không hứa issue nào cũng được trả lời hay xử lý.",
+    "trust": "Một chiếc máy Mac đang thức và không khóa thì ai đến gần cũng dùng được. <strong>Chỉ chạy Gloaming ở nơi bạn tin tưởng.</strong>"
+  },
+  "footer": {
+    "made_by": "Tác giả: {author}",
+    "report": "Báo cáo sự cố",
+    "licence": "Giấy phép MIT",
+    "privacy": "Quyền riêng tư"
+  },
+  "notfound": {
+    "title": "Lạc trong bóng tối",
+    "body": "Không có gì ở địa chỉ này. Có thể trang đã chuyển đi nơi khác, hoặc liên kết bị sai.",
+    "back": "Quay lại Gloaming"
+  },
+  "privacy": {
+    "title": "Quyền riêng tư",
+    "description": "Ứng dụng và trang web Gloaming thu thập những gì: ứng dụng không thu thập gì cả, còn trang web đếm lượt truy cập ẩn danh và bạn có thể từ chối.",
+    "app_title": "Ứng dụng",
+    "app_body": "Gloaming không thu thập gì cả. Ứng dụng không gửi dữ liệu phân tích, báo cáo sự cố hay dữ liệu cá nhân đi bất cứ đâu. Thứ duy nhất ứng dụng tải từ internet là nguồn cấp bản cập nhật trên GitHub, khi kiểm tra phiên bản mới.",
+    "site_title": "Trang web này",
+    "site_what": "Để biết trang web được sử dụng thế nào và cải thiện nó, trang đếm lượt truy cập một cách ẩn danh bằng một đoạn mã nhỏ chạy trên tài khoản Cloudflare của riêng tôi. Đoạn mã ghi lại trang bạn xem, bạn ở lại bao lâu và cuộn đến đâu, những liên kết bạn bấm (chẳng hạn liên kết tải về), trang web đã đưa bạn đến đây, trình duyệt, hệ điều hành và nhóm kích thước màn hình của bạn, cùng khu vực gần đúng của bạn (quốc gia, vùng và thành phố, suy ra từ kết nối mạng).",
+    "site_storage": "Đoạn mã không lưu gì trên thiết bị của bạn: không cookie, không bộ nhớ cục bộ. Địa chỉ IP của bạn chỉ được dùng trong chốc lát để suy ra khu vực gần đúng nói trên và phân biệt các lượt truy cập trong cùng một ngày, và không bao giờ được lưu lại. Không thể liên kết các lượt truy cập giữa những ngày khác nhau hay với cá nhân bạn, và dữ liệu không được chia sẻ với bất kỳ ai hay dùng cho quảng cáo. Dữ liệu thô được giữ trong ba tháng; sau đó chỉ còn lại tổng số theo ngày.",
+    "site_optout": "Không có gì được gửi đi nếu trình duyệt của bạn đang bật Global Privacy Control. Bạn cũng có thể yêu cầu ngừng đếm trình duyệt này ngay tại đây: {opt_out}đừng đếm lượt truy cập của tôi{/a}. Bạn đổi ý? {opt_in}Đếm lại lượt truy cập của tôi{/a}. Nếu bạn từ chối, trang web chỉ lưu đúng lựa chọn đó trong trình duyệt của bạn để ghi nhớ.",
+    "site_language": "Nếu bạn chọn ngôn ngữ từ menu, trang web cũng ghi nhớ lựa chọn đó trong trình duyệt của bạn và không lưu ở nơi nào khác.",
+    "state_out": "Lượt truy cập của bạn vào trang web này hiện không được đếm.",
+    "state_in": "Lượt truy cập của bạn vào trang web này đang được đếm ẩn danh.",
+    "questions_title": "Câu hỏi",
+    "questions_body": "Hãy tạo issue trên {issues}GitHub{/a}.",
+    "updated": "Cập nhật ngày 23 tháng 12 năm 2026"
+  }
+}

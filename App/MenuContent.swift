@@ -8,62 +8,77 @@ struct MenuContent: View {
     @ObservedObject var controller: AppController
     let updater: SPUUpdater
 
+    private var text: Localizer { controller.text }
+
     var body: some View {
+        let format = Format(text)
+
         Text(controller.statusText)
 
         Divider()
 
-        Toggle("Keep Mac Awake", isOn: binding(\.keepAwake))
-        Toggle("Dim When Idle", isOn: binding(\.dimmingEnabled))
+        Toggle(text("Keep Mac Awake"), isOn: binding(\.keepAwake))
+        Toggle(text("Dim When Idle"), isOn: binding(\.dimmingEnabled))
 
-        Picker("Dim After", selection: binding(\.dimDelay)) {
-            ForEach(DimSettings.dimDelayChoices, id: \.self) { Text(Format.duration($0)).tag($0) }
+        Picker(text("Dim After"), selection: binding(\.dimDelay)) {
+            ForEach(DimSettings.dimDelayChoices, id: \.self) { Text(format.duration($0)).tag($0) }
         }
-        Picker("Dim To", selection: binding(\.dimLevel)) {
-            ForEach(DimSettings.dimLevelChoices, id: \.self) { Text(Format.percent($0)).tag($0) }
+        Picker(text("Dim To"), selection: binding(\.dimLevel)) {
+            ForEach(DimSettings.dimLevelChoices, id: \.self) { Text(format.percent($0)).tag($0) }
         }
-        Picker("Then Black After", selection: binding(\.blackDelay)) {
+        Picker(text("Then Black After"), selection: binding(\.blackDelay)) {
             ForEach(DimSettings.blackDelayChoices, id: \.self) { choice in
-                Text(choice.map { "\(Format.duration($0)) more" } ?? "Never").tag(choice)
+                Text(choice.map { text("%@ more", format.duration($0)) } ?? text("Never")).tag(choice)
             }
         }
-        Picker("Fade", selection: binding(\.fadeDuration)) {
-            ForEach(DimSettings.fadeChoices, id: \.self) { Text($0 == 0 ? "Instant" : Format.duration($0)).tag($0) }
+        Picker(text("Fade"), selection: binding(\.fadeDuration)) {
+            ForEach(DimSettings.fadeChoices, id: \.self) { Text($0 == 0 ? text("Instant") : format.duration($0)).tag($0) }
         }
-        Toggle("Stay Dark While Agents Work", isOn: binding(\.ignoreSyntheticInput))
+        Toggle(text("Stay Dark While Agents Work"), isOn: binding(\.ignoreSyntheticInput))
         if controller.needsInputMonitoringPermission {
-            Button("Allow Input Monitoring…") { controller.requestInputMonitoring() }
+            Button(text("Allow Input Monitoring…")) { controller.requestInputMonitoring() }
         }
 
         Divider()
 
-        Button("Dim Now") { controller.dimNow() }
+        Button(text("Dim Now")) { controller.dimNow() }
             .disabled(!controller.settings.dimmingEnabled)
         if controller.isPaused {
-            Button("Resume Dimming") { controller.resume() }
+            Button(text("Resume Dimming")) { controller.resume() }
         } else {
-            Menu("Pause Dimming") {
-                Button("For 15 Minutes") { controller.pause(for: 15 * 60) }
-                Button("For 1 Hour") { controller.pause(for: 3600) }
-                Button("For 3 Hours") { controller.pause(for: 3 * 3600) }
-                Button("Until Resumed") { controller.pause(for: nil) }
+            Menu(text("Pause Dimming")) {
+                Button(text("For 15 Minutes")) { controller.pause(for: 15 * 60) }
+                Button(text("For 1 Hour")) { controller.pause(for: 3600) }
+                Button(text("For 3 Hours")) { controller.pause(for: 3 * 3600) }
+                Button(text("Until Resumed")) { controller.pause(for: nil) }
             }
             .disabled(!controller.settings.dimmingEnabled)
         }
 
         Divider()
 
-        Toggle("Launch at Login", isOn: Binding(
+        Toggle(text("Launch at Login"), isOn: Binding(
             get: { controller.launchAtLogin },
             set: { controller.setLaunchAtLogin($0) }))
-        Button("Check for Updates…") { updater.checkForUpdates() }
-        Button("Gloaming \(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "?") on GitHub…") {
+        Picker(text("Language"), selection: Binding(
+            get: { controller.languageCode },
+            set: { controller.setLanguage($0) })) {
+            Text(text("System Default")).tag(String?.none)
+            Divider()
+            ForEach(AppLanguage.all) { Text($0.name).tag(Optional($0.code)) }
+        }
+        Button(text("Check for Updates…")) { updater.checkForUpdates() }
+        Button(text("Gloaming %@ on GitHub…", version)) {
             NSWorkspace.shared.open(AppController.repoURL)
         }
-        Button("Report an Issue…") { NSWorkspace.shared.open(AppController.issuesURL) }
-            .help("Gloaming comes with no support. Issues are read on a best-endeavours basis, with no guarantee they'll be fixed.")
-        Button("Quit Gloaming") { NSApp.terminate(nil) }
+        Button(text("Report an Issue…")) { NSWorkspace.shared.open(AppController.issuesURL) }
+            .help(text("Gloaming comes with no support. Issues are read on a best-endeavours basis, with no guarantee they'll be fixed."))
+        Button(text("Quit Gloaming")) { NSApp.terminate(nil) }
             .keyboardShortcut("q")
+    }
+
+    private var version: String {
+        Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "?"
     }
 
     private func binding<T>(_ keyPath: WritableKeyPath<DimSettings, T>) -> Binding<T> {

@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Gloaming · Biarkan Mac Anda bekerja dalam gelap",
+    "description": "App bar menu gratis dan sumber terbuka untuk Mac. Menjaga Mac tetap menyala dan tidak terkunci saat agen AI bekerja, lalu menghitamkan layar saat Anda pergi.",
+    "og_description": "Menjaga Mac tetap menyala dan tidak terkunci saat agen AI bekerja, lalu meredupkan layar hingga hitam selagi Anda pergi. Gratis dan sumber terbuka.",
+    "image_alt": "Ikon Gloaming, bulan sabit di atas perbukitan saat senja"
+  },
+  "nav": {
+    "skip": "Langsung ke konten",
+    "language": "Bahasa",
+    "footer": "Kaki halaman"
+  },
+  "hero": {
+    "eyebrow": "App bar menu untuk Mac",
+    "tagline": "Biarkan Mac Anda bekerja dalam gelap.",
+    "lede": "Menjaga Mac tetap menyala dan tidak terkunci agar agen AI Anda bisa terus bekerja, lalu meredupkan layar perlahan hingga hitam selagi Anda pergi.",
+    "download": "Unduh untuk Mac",
+    "source": "Lihat kode sumber",
+    "note": "Gratis dan sumber terbuka, untuk macOS 14 atau lebih baru."
+  },
+  "demo": {
+    "still": "masih bekerja",
+    "title": "Anda pergi.<br>Pekerjaan jalan terus.",
+    "body": "Tugas panjang agen AI terhenti saat Mac tidur atau terkunci. Gloaming menjaga Mac Anda tetap menyala dan masuk ke akun, lalu meredupkan layar sampai habis agar tidak menerangi ruangan kosong atau meninggalkan bekas gambar yang diam terlalu lama. Sentuh papan ketik atau trackpad, dan layar langsung kembali."
+  },
+  "features": {
+    "label": "Fitur",
+    "awake_title": "Tetap menyala, tidak terkunci",
+    "awake_body": "Tidak tidur, layar tidak terkunci, sesi tidak terputus. Terminal, browser, dan akun yang dipakai agen Anda tetap siap selama dibutuhkan.",
+    "dark_title": "Benar-benar gelap",
+    "dark_body": "Gloaming menurunkan lampu latar dan gamma layar sekaligus, sehingga panel menjadi hitam sungguhan, bukan abu-abu redup yang masih berpendar.",
+    "agents_title": "Tetap gelap saat agen bekerja",
+    "agents_body": "Gloaming bisa membedakan klik dan ketikan agen dari milik Anda. Layar tetap mati selama agen bekerja dan baru menyala ketika Anda kembali.",
+    "screenshots_title": "Jepretan layar tetap berfungsi",
+    "screenshots_body": "Tidak ada jendela yang menutupi layar, jadi agen yang perlu melihat layar Anda tetap melihat isinya apa adanya."
+  },
+  "menu": {
+    "title": "Bulan sabit mungil.<br>Cukup satu menu.",
+    "body": "Tanpa ikon di Dock, tanpa jendela. Pilih berapa lama menunggu, seredup apa, dan kapan layar menjadi hitam total. Jeda saat rapat, atau redupkan layar sekarang juga. Pengaturan langsung tersimpan begitu Anda mengubahnya.",
+    "image_alt": "Menu Gloaming: Jaga Mac Tetap Menyala, Redupkan Saat Tidak Digunakan, Redupkan Setelah, Redupkan Hingga, Lalu Hitam Total, Durasi Transisi, Tetap Gelap Saat Agen AI Bekerja, Redupkan Sekarang, Jeda Peredupan, Buka Saat Masuk, Periksa Pembaruan, dan Keluar dari Gloaming"
+  },
+  "install": {
+    "title": "Cara memasang",
+    "steps": [
+      "Unduh {download}DMG{/a}, buka, lalu seret Gloaming ke folder Aplikasi.",
+      "Buka Gloaming. App ini sudah ditandatangani dan dinotarisasi oleh Apple, dan ikon bulan akan muncul di bar menu.",
+      "Izinkan <strong>Pemantauan Input</strong> saat diminta agar layar bisa tetap gelap selagi agen bekerja. Tanpa izin ini, input apa pun akan menyalakan layar."
+    ],
+    "aside": "<strong>Tidak sengaja keluar?</strong> Buka Gloaming dari folder Aplikasi atau Spotlight, dan ikon bulan akan kembali ke bar menu. Gloaming juga terbuka sendiri saat Anda masuk ke Mac."
+  },
+  "uninstall": {
+    "title": "Cara menghapus",
+    "steps": [
+      "Klik ikon bulan di bar menu, lalu pilih <strong>Keluar dari Gloaming</strong>. Kecerahan layar akan kembali seperti semula.",
+      "Seret <strong>Gloaming</strong> dari folder Aplikasi ke Tong Sampah. Gloaming juga akan terhapus dari item masuk; jika masih tercantum di Pengaturan Sistem › Umum › Item Masuk, hapus dari sana.",
+      "Jika Anda pernah mengizinkan Pemantauan Input, hapus Gloaming dari Pengaturan Sistem › Privasi &amp; Keamanan › Pemantauan Input.",
+      "Opsional: hapus sisa file pengaturannya di {path1}, {path2}, dan {path3}."
+    ]
+  },
+  "risk": {
+    "title": "Risiko penggunaan ditanggung sendiri.",
+    "warranty": "Gloaming adalah alat yang saya buat untuk dipakai sendiri dan saya bagikan apa adanya dengan lisensi MIT. <strong>Tidak ada garansi dan tidak ada jaminan dukungan</strong>. App ini juga mengontrol lampu latar melalui kerangka kerja privat Apple yang bisa saja berhenti berfungsi setelah pembaruan macOS.",
+    "issues": "Menemukan bug atau punya permintaan? {issues}Buat issue di GitHub{/a}. Saya akan berusaha melihatnya sebisa saya, tetapi tidak bisa menjanjikan semuanya akan dijawab atau ditindaklanjuti.",
+    "trust": "Mac yang menyala dan tidak terkunci bisa dipakai siapa saja yang bisa menjangkaunya. <strong>Gunakan Gloaming hanya di tempat yang Anda percayai.</strong>"
+  },
+  "footer": {
+    "made_by": "Dibuat oleh {author}",
+    "report": "Laporkan masalah",
+    "licence": "Lisensi MIT",
+    "privacy": "Privasi"
+  },
+  "notfound": {
+    "title": "Tersesat dalam gelap",
+    "body": "Tidak ada apa-apa di alamat ini. Mungkin halamannya sudah pindah, atau tautannya salah.",
+    "back": "Kembali ke Gloaming"
+  },
+  "privacy": {
+    "title": "Privasi",
+    "description": "Data yang dikumpulkan app dan situs web Gloaming: app tidak mengumpulkan apa pun, dan situs web menghitung kunjungan secara anonim, yang bisa Anda tolak.",
+    "app_title": "App",
+    "app_body": "Gloaming tidak mengumpulkan apa pun. App ini tidak mengirim data analitik, laporan kerusakan, maupun data pribadi ke mana pun. Satu-satunya yang diambil dari internet adalah feed pembaruan di GitHub, saat memeriksa versi baru.",
+    "site_title": "Situs web ini",
+    "site_what": "Untuk mengetahui bagaimana situs ini digunakan dan memperbaikinya, kunjungan dihitung secara anonim dengan skrip kecil di akun Cloudflare milik saya sendiri. Skrip ini mencatat halaman yang Anda lihat, berapa lama Anda di sana dan sejauh mana Anda menggulir, tautan yang Anda klik (misalnya tautan unduhan), situs asal Anda, browser, sistem operasi, dan kelas ukuran layar Anda, serta perkiraan wilayah Anda (negara, wilayah, dan kota, yang disimpulkan dari koneksi Anda).",
+    "site_storage": "Skrip ini tidak menyimpan apa pun di perangkat Anda: tanpa cookie dan tanpa penyimpanan lokal. Alamat IP Anda hanya dipakai sesaat untuk memperkirakan wilayah tadi dan membedakan kunjungan dalam satu hari, dan tidak pernah disimpan. Kunjungan tidak bisa dihubungkan antarhari ataupun dengan diri Anda, dan datanya tidak dibagikan kepada siapa pun atau dipakai untuk iklan. Data mentah disimpan selama tiga bulan; setelah itu hanya total harian yang tersisa.",
+    "site_optout": "Tidak ada yang dikirim jika Global Privacy Control aktif di browser Anda. Anda juga bisa menghentikan penghitungan untuk browser ini di sini: {opt_out}jangan hitung kunjungan saya{/a}. Berubah pikiran? {opt_in}Hitung lagi kunjungan saya{/a}. Jika Anda menolak dihitung, situs ini hanya menyimpan satu pilihan itu di browser Anda agar bisa mengingatnya.",
+    "site_language": "Jika Anda memilih bahasa dari menu, situs ini juga mengingat pilihan itu di browser Anda, dan tidak di tempat lain.",
+    "state_out": "Kunjungan Anda ke situs ini tidak dihitung.",
+    "state_in": "Kunjungan Anda ke situs ini dihitung secara anonim.",
+    "questions_title": "Pertanyaan",
+    "questions_body": "Buat issue di {issues}GitHub{/a}.",
+    "updated": "Diperbarui 23 Desember 2026"
+  }
+}

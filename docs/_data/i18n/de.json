@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Gloaming · Lass deinen Mac im Dunkeln arbeiten",
+    "description": "Kostenlose Open-Source-App für die Mac-Menüleiste: hält den Mac wach und entsperrt, solange KI-Agenten arbeiten, und macht das Display schwarz, wenn du gehst.",
+    "og_description": "Hält deinen Mac wach und entsperrt, solange KI-Agenten arbeiten, und blendet den Bildschirm auf Schwarz, wenn du weg bist. Kostenlos und Open Source.",
+    "image_alt": "Das Symbol von Gloaming: eine Mondsichel über Hügeln in der Abenddämmerung"
+  },
+  "nav": {
+    "skip": "Zum Inhalt springen",
+    "language": "Sprache",
+    "footer": "Fußzeile"
+  },
+  "hero": {
+    "eyebrow": "Eine App für die Mac-Menüleiste",
+    "tagline": "Lass deinen Mac im Dunkeln arbeiten.",
+    "lede": "Hält deinen Mac wach und entsperrt, damit deine KI-Agenten weitermachen können, und blendet den Bildschirm langsam auf Schwarz, wenn du weg bist.",
+    "download": "Für den Mac laden",
+    "source": "Quellcode ansehen",
+    "note": "Kostenlos und Open Source, für macOS 14 oder neuer."
+  },
+  "demo": {
+    "still": "arbeitet noch",
+    "title": "Du gehst.<br>Die Arbeit läuft weiter.",
+    "body": "Lange Agentenläufe bleiben stecken, wenn ein Mac in den Ruhezustand geht oder sich sperrt. Gloaming hält deinen wach und angemeldet und dreht dann das Display ganz herunter, damit es kein leeres Zimmer beleuchtet und sich kein Standbild einbrennt. Sobald du Tastatur oder Trackpad berührst, ist alles wieder da."
+  },
+  "features": {
+    "label": "Funktionen",
+    "awake_title": "Wach und entsperrt",
+    "awake_body": "Kein Ruhezustand, keine Bildschirmsperre, keine verlorenen Sitzungen. Deine Agenten behalten ihre Terminals, Browser und Anmeldungen, solange sie sie brauchen.",
+    "dark_title": "Richtig dunkel",
+    "dark_body": "Gloaming regelt Hintergrundbeleuchtung und Display-Gamma gemeinsam herunter. So wird der Bildschirm wirklich schwarz und nicht bloß matt schimmernd grau.",
+    "agents_title": "Bleibt dunkel, während Agenten arbeiten",
+    "agents_body": "Gloaming kann die Klicks und Tastatureingaben eines Agenten von deinen unterscheiden. Der Bildschirm bleibt also aus, während die Agenten arbeiten, und geht erst wieder an, wenn du zurück bist.",
+    "screenshots_title": "Screenshots klappen weiterhin",
+    "screenshots_body": "Über dem Bildschirm liegt kein Overlay-Fenster. Agenten, die auf dein Display schauen, sehen also weiterhin genau das, was dort ist."
+  },
+  "menu": {
+    "title": "Ein kleiner Mond.<br>Ein Menü.",
+    "body": "Kein Symbol im Dock, keine Fenster. Leg fest, wie lange gewartet wird, wie dunkel es werden soll und wann der Bildschirm ganz schwarz wird. Mach für ein Meeting Pause oder dunkle sofort ab. Jede Änderung wird direkt gesichert.",
+    "image_alt": "Das Menü von Gloaming: Mac wach halten, Bei Inaktivität abdunkeln, Abdunkeln nach, Abdunkeln auf, Dann schwarz nach, Übergang, Dunkel bleiben, während KI-Agenten arbeiten, Jetzt abdunkeln, Abdunkeln pausieren, Bei der Anmeldung starten, Nach Updates suchen und Gloaming beenden"
+  },
+  "install": {
+    "title": "Installieren",
+    "steps": [
+      "Lade das {download}DMG{/a}, öffne es und zieh Gloaming in den Ordner „Programme“.",
+      "Öffne die App. Sie ist signiert und von Apple notarisiert, und in der Menüleiste erscheint ein Mond.",
+      "Erlaube die <strong>Eingabeüberwachung</strong>, wenn du danach gefragt wirst, damit der Bildschirm dunkel bleiben kann, während Agenten arbeiten. Ohne sie weckt jede Eingabe den Bildschirm."
+    ],
+    "aside": "<strong>Aus Versehen beendet?</strong> Öffne Gloaming über den Ordner „Programme“ oder mit Spotlight, und der Mond ist zurück in der Menüleiste. Beim Anmelden startet die App auch von selbst."
+  },
+  "uninstall": {
+    "title": "Deinstallieren",
+    "steps": [
+      "Klick auf den Mond in der Menüleiste und wähle <strong>Gloaming beenden</strong>. Dabei wird deine Bildschirmhelligkeit wiederhergestellt.",
+      "Zieh <strong>Gloaming</strong> aus dem Ordner „Programme“ in den Papierkorb. Damit verschwindet die App auch aus deinen Anmeldeobjekten. Falls sie unter Systemeinstellungen › Allgemein › Anmeldeobjekte noch aufgeführt ist, entferne sie dort.",
+      "Falls du die Eingabeüberwachung erlaubt hast, entferne Gloaming unter Systemeinstellungen › Datenschutz &amp; Sicherheit › Eingabeüberwachung.",
+      "Optional: Lösch die übrig gebliebenen Einstellungen unter {path1}, {path2} und {path3}."
+    ]
+  },
+  "risk": {
+    "title": "Benutzung auf eigene Gefahr.",
+    "warranty": "Gloaming ist ein Werkzeug, das ich für mich selbst gebaut habe und so, wie es ist, unter der MIT-Lizenz weitergebe. Es gibt <strong>keine Gewährleistung und keinen garantierten Support</strong>. Außerdem steuert die App die Hintergrundbeleuchtung über ein privates Apple-Framework, das nach einem macOS-Update nicht mehr funktionieren könnte.",
+    "issues": "Fehler gefunden oder einen Wunsch? {issues}Erstell ein Issue auf GitHub{/a}. Ich schaue mir Issues an, so gut ich es schaffe, kann aber nicht versprechen, dass ich jedes beantworte oder umsetze.",
+    "trust": "Einen wachen, entsperrten Mac kann jeder benutzen, der an ihn herankommt. <strong>Verwende Gloaming nur an einem Ort, dem du vertraust.</strong>"
+  },
+  "footer": {
+    "made_by": "Entwickelt von {author}",
+    "report": "Problem melden",
+    "licence": "MIT-Lizenz",
+    "privacy": "Datenschutz"
+  },
+  "notfound": {
+    "title": "Im Dunkeln verirrt",
+    "body": "Unter dieser Adresse gibt es nichts. Vielleicht ist die Seite umgezogen, oder der Link stimmt nicht.",
+    "back": "Zurück zu Gloaming"
+  },
+  "privacy": {
+    "title": "Datenschutz",
+    "description": "Was App und Website von Gloaming erfassen: die App gar nichts, die Website zählt Besuche anonym, und das kannst du abschalten.",
+    "app_title": "Die App",
+    "app_body": "Gloaming erfasst nichts. Die App sendet keine Analysedaten, keine Absturzberichte und keine persönlichen Daten, nirgendwohin. Aus dem Internet ruft sie nur den Update-Feed auf GitHub ab, wenn sie nach einer neuen Version sucht.",
+    "site_title": "Diese Website",
+    "site_what": "Um zu sehen, wie die Website genutzt wird, und um sie zu verbessern, zählt ein kleines Skript über mein eigenes Cloudflare-Konto anonym die Besuche. Es erfasst, welche Seite du ansiehst, wie lange du bleibst und wie weit du scrollst, welche Links du anklickst (zum Beispiel den Download), von welcher Website du kommst, deinen Browser, dein Betriebssystem und die Größenklasse deines Bildschirms sowie deinen ungefähren Standort (Land, Region und Stadt, abgeleitet aus deiner Verbindung).",
+    "site_storage": "Das Skript speichert nichts auf deinem Gerät: keine Cookies, kein Local Storage. Deine IP-Adresse wird nur für einen Moment verwendet, um den ungefähren Standort zu bestimmen und die Besuche eines Tages voneinander zu unterscheiden. Gespeichert wird sie nie. Besuche lassen sich weder über mehrere Tage hinweg noch mit dir verknüpfen, und die Daten werden weder weitergegeben noch für Werbung verwendet. Einzelne Ereignisse bleiben drei Monate gespeichert, danach nur noch Tagessummen.",
+    "site_optout": "Es wird nichts gesendet, wenn in deinem Browser Global Privacy Control aktiviert ist. Du kannst die Zählung für diesen Browser auch hier abschalten: {opt_out}Meine Besuche nicht zählen{/a}. Doch anders überlegt? {opt_in}Meine Besuche wieder zählen{/a}. Wenn du die Zählung abschaltest, speichert die Website nur diese eine Entscheidung in deinem Browser, um sie sich zu merken.",
+    "site_language": "Wenn du im Menü eine Sprache auswählst, merkt sich die Website auch das in deinem Browser und nirgendwo sonst.",
+    "state_out": "Deine Besuche auf dieser Website werden nicht gezählt.",
+    "state_in": "Deine Besuche auf dieser Website werden anonym gezählt.",
+    "questions_title": "Fragen",
+    "questions_body": "Erstell ein Issue auf {issues}GitHub{/a}.",
+    "updated": "Aktualisiert am 23. Dezember 2026"
+  }
+}

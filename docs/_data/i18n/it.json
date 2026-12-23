@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Gloaming · Lascia lavorare il tuo Mac al buio",
+    "description": "App gratuita e open source per la barra dei menu. Tiene il Mac attivo e sbloccato mentre gli agenti AI lavorano, e porta lo schermo al nero quando non ci sei.",
+    "og_description": "Tiene il Mac attivo e sbloccato mentre gli agenti AI lavorano, e sfuma lo schermo fino al nero quando non ci sei. Gratuita e open source.",
+    "image_alt": "L’icona di Gloaming: una falce di luna sopra le colline al crepuscolo"
+  },
+  "nav": {
+    "skip": "Vai al contenuto",
+    "language": "Lingua",
+    "footer": "Piè di pagina"
+  },
+  "hero": {
+    "eyebrow": "Un’app per la barra dei menu del Mac",
+    "tagline": "Lascia lavorare il tuo Mac al buio.",
+    "lede": "Tiene il Mac attivo e sbloccato, così i tuoi agenti AI possono andare avanti, e sfuma lo schermo fino al nero quando non ci sei.",
+    "download": "Scarica per Mac",
+    "source": "Vedi il codice sorgente",
+    "note": "Gratuita e open source, per macOS 14 o versioni successive."
+  },
+  "demo": {
+    "still": "ancora al lavoro",
+    "title": "Tu te ne vai.<br>Il lavoro no.",
+    "body": "Le attività lunghe degli agenti si interrompono quando il Mac va in stop o si blocca. Gloaming tiene il tuo attivo e con la sessione aperta, poi abbassa del tutto la luminosità, così lo schermo non illumina una stanza vuota e non rischia di restare segnato da un’immagine fissa. Sfiora la tastiera o il trackpad e torna subito tutto come prima."
+  },
+  "features": {
+    "label": "Funzioni",
+    "awake_title": "Attivo e sbloccato",
+    "awake_body": "Niente stop, niente blocco schermo, niente sessioni perse. I tuoi agenti mantengono terminali, browser e accessi per tutto il tempo che serve.",
+    "dark_title": "Buio per davvero",
+    "dark_body": "Gloaming abbassa insieme la retroilluminazione e il gamma del monitor, così il pannello diventa davvero nero e non di un grigio spento che continua a brillare.",
+    "agents_title": "Al buio mentre gli agenti lavorano",
+    "agents_body": "Gloaming distingue i clic e i tasti premuti da un agente dai tuoi: lo schermo resta spento mentre gli agenti lavorano e si riaccende solo quando torni tu.",
+    "screenshots_title": "Gli screenshot funzionano ancora",
+    "screenshots_body": "Nessuna finestra copre lo schermo, quindi gli agenti che lo guardano continuano a vedere esattamente quello che c’è."
+  },
+  "menu": {
+    "title": "Una piccola luna.<br>Un solo menu.",
+    "body": "Nessuna icona nel Dock e nessuna finestra. Scegli quanto aspettare, quanto abbassare la luminosità e quando passare al nero completo, metti in pausa durante una riunione oppure oscura subito lo schermo. Le impostazioni vengono salvate man mano che le modifichi.",
+    "image_alt": "Il menu di Gloaming: Tieni attivo il Mac, Oscura quando inattivo, Oscura dopo, Oscura al, Poi nero dopo, Dissolvenza, Resta al buio mentre gli agenti AI lavorano, Oscura adesso, Metti in pausa l’oscuramento, Apri al login, Verifica aggiornamenti ed Esci da Gloaming"
+  },
+  "install": {
+    "title": "Come si installa",
+    "steps": [
+      "Scarica il {download}DMG{/a}, aprilo e trascina Gloaming nella cartella Applicazioni.",
+      "Apri l’app. È firmata e autenticata da Apple, e nella barra dei menu compare una luna.",
+      "Quando ti viene chiesto, consenti il <strong>Monitoraggio input</strong>, così lo schermo può restare al buio mentre gli agenti lavorano. Senza, qualsiasi input riaccende lo schermo."
+    ],
+    "aside": "<strong>L’hai chiusa per sbaglio?</strong> Apri Gloaming da Applicazioni o con Spotlight e la luna torna nella barra dei menu. L’app si apre anche da sola quando effettui il login."
+  },
+  "uninstall": {
+    "title": "Come si disinstalla",
+    "steps": [
+      "Fai clic sulla luna nella barra dei menu e scegli <strong>Esci da Gloaming</strong>. All’uscita, lo schermo riprende la sua luminosità.",
+      "Trascina <strong>Gloaming</strong> da Applicazioni al Cestino. In questo modo sparisce anche dagli elementi login; se compare ancora in Impostazioni di Sistema › Generali › Elementi login, rimuovila da lì.",
+      "Se avevi consentito il monitoraggio input, rimuovi Gloaming da Impostazioni di Sistema › Privacy e sicurezza › Monitoraggio input.",
+      "Facoltativo: elimina le impostazioni rimaste in {path1}, {path2} e {path3}."
+    ]
+  },
+  "risk": {
+    "title": "Usala a tuo rischio.",
+    "warranty": "Gloaming è uno strumento che ho creato per uso personale e che condivido così com’è, con licenza MIT. <strong>Non ci sono garanzie né assistenza assicurata</strong>, e l’app controlla la retroilluminazione tramite un framework privato di Apple che un aggiornamento di macOS potrebbe rendere inutilizzabile.",
+    "issues": "Hai trovato un bug o hai una richiesta? {issues}Apri una segnalazione su GitHub{/a}. Le guardo compatibilmente con il tempo che ho, senza garantire che tutte ricevano una risposta o una soluzione.",
+    "trust": "Un Mac attivo e sbloccato può essere usato da chiunque riesca ad avvicinarsi. <strong>Usa Gloaming solo in un luogo di cui ti fidi.</strong>"
+  },
+  "footer": {
+    "made_by": "Creata da {author}",
+    "report": "Segnala un problema",
+    "licence": "Licenza MIT",
+    "privacy": "Privacy"
+  },
+  "notfound": {
+    "title": "Persi nel buio",
+    "body": "A questo indirizzo non c’è nulla. Forse la pagina è stata spostata, oppure il link è sbagliato.",
+    "back": "Torna a Gloaming"
+  },
+  "privacy": {
+    "title": "Privacy",
+    "description": "Cosa raccolgono l’app e il sito di Gloaming: l’app non raccoglie nulla, il sito conta le visite in forma anonima e puoi disattivare il conteggio.",
+    "app_title": "L’app",
+    "app_body": "Gloaming non raccoglie nulla. Non invia da nessuna parte statistiche di utilizzo, segnalazioni di crash o dati personali. L’unica cosa che recupera da internet è il feed degli aggiornamenti su GitHub, quando verifica se c’è una nuova versione.",
+    "site_title": "Questo sito",
+    "site_what": "Per capire come viene usato il sito e migliorarlo, un piccolo script conta le visite in forma anonima sul mio account Cloudflare. Registra la pagina che visualizzi, quanto tempo ci resti e fin dove scorri, i link su cui fai clic (come quello per il download), il sito da cui arrivi, il browser, il sistema operativo e la fascia di dimensioni dello schermo, oltre alla tua zona approssimativa (paese, regione e città, ricavati dalla connessione).",
+    "site_storage": "Lo script non salva nulla sul tuo dispositivo: niente cookie e niente archiviazione locale. Il tuo indirizzo IP viene usato solo per un istante, per ricavare quella zona approssimativa e distinguere tra loro le visite di una stessa giornata, e non viene mai conservato. Le visite non possono essere collegate da un giorno all’altro né a te, e i dati non vengono condivisi con nessuno né usati per la pubblicità. I singoli eventi vengono conservati per tre mesi; dopo restano solo i totali giornalieri.",
+    "site_optout": "Se nel tuo browser è attivo Global Privacy Control, non viene inviato nulla. Puoi anche escludere questo browser dal conteggio qui: {opt_out}non contare le mie visite{/a}. Hai cambiato idea? {opt_in}Conta di nuovo le mie visite{/a}. Se disattivi il conteggio, il sito conserva solo questa scelta nel tuo browser, per potersela ricordare.",
+    "site_language": "Se scegli una lingua dal menu, il sito ricorda anche questa scelta nel tuo browser e da nessun’altra parte.",
+    "state_out": "Le tue visite a questo sito non vengono contate.",
+    "state_in": "Le tue visite a questo sito vengono contate in forma anonima.",
+    "questions_title": "Domande",
+    "questions_body": "Apri una segnalazione su {issues}GitHub{/a}.",
+    "updated": "Aggiornamento: 23 dicembre 2026"
+  }
+}

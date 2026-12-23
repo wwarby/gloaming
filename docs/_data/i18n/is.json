@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Gloaming · Leyfðu Makkanum að vinna í myrkrinu",
+    "description": "Ókeypis forrit með opnum kóða í valmyndastiku Mac. Heldur tölvunni vakandi og ólæstri fyrir gervigreindarfulltrúa og myrkvar skjáinn þegar þú ert frá.",
+    "og_description": "Heldur Makkanum vakandi og ólæstum meðan gervigreindarfulltrúar vinna og myrkvar skjáinn mjúklega þegar þú ert frá. Ókeypis og með opnum kóða.",
+    "image_alt": "Táknmynd Gloaming: mánasigð yfir hæðum í ljósaskiptunum"
+  },
+  "nav": {
+    "skip": "Fara beint í efni",
+    "language": "Tungumál",
+    "footer": "Síðufótur"
+  },
+  "hero": {
+    "eyebrow": "Forrit í valmyndastikuna á Mac",
+    "tagline": "Leyfðu Makkanum að vinna í myrkrinu.",
+    "lede": "Heldur Makkanum vakandi og ólæstum svo gervigreindarfulltrúarnir þínir geti haldið áfram, og myrkvar skjáinn mjúklega þegar þú ert frá.",
+    "download": "Sækja fyrir Mac",
+    "source": "Skoða frumkóðann",
+    "note": "Ókeypis og með opnum kóða, fyrir macOS 14 eða nýrra."
+  },
+  "demo": {
+    "still": "enn að vinna",
+    "title": "Þú ferð.<br>Vinnan heldur áfram.",
+    "body": "Löng verk gervigreindarfulltrúa stöðvast þegar Makki sofnar eða læsist. Gloaming heldur þínum vakandi og innskráðum og dregur svo alveg niður í skjánum, svo hann lýsi ekki upp tómt herbergi eða kyrrstæð mynd brenni sig í hann. Snertu lyklaborðið eða snertiflötinn og allt kemur strax aftur."
+  },
+  "features": {
+    "label": "Eiginleikar",
+    "awake_title": "Vakandi og ólæstur",
+    "awake_body": "Enginn svefn, enginn skjálás, engar glataðar lotur. Fulltrúarnir þínir halda skipanalínum sínum, vöfrum og innskráningum eins lengi og þeir þurfa.",
+    "dark_title": "Almennilega dimmt",
+    "dark_body": "Gloaming lækkar baklýsinguna og gammagildi skjásins samtímis, svo skjárinn verður alveg svartur en ekki daufglóandi grár.",
+    "agents_title": "Helst dimmur meðan fulltrúar vinna",
+    "agents_body": "Gloaming þekkir smelli og áslátt fulltrúa frá þínum. Skjárinn helst því slökktur meðan þeir vinna og vaknar ekki fyrr en þú kemur aftur.",
+    "screenshots_title": "Skjámyndir virka áfram",
+    "screenshots_body": "Enginn gluggi liggur yfir skjánum, svo fulltrúar sem horfa á hann sjá áfram nákvæmlega það sem þar er."
+  },
+  "menu": {
+    "title": "Eitt lítið tungl.<br>Ein valmynd.",
+    "body": "Ekkert tákn í Dock og engir gluggar. Veldu hve lengi á að bíða, hve dimmt á að verða og hvenær skjárinn á að verða alveg svartur. Gerðu hlé fyrir fund eða dimmdu skjáinn strax. Stillingar vistast um leið og þú breytir þeim.",
+    "image_alt": "Valmynd Gloaming: Halda Mac vakandi, Dimma við aðgerðaleysi, Dimma eftir, Dimma niður í, Síðan svart eftir, Dimmingartími, Haldast dimmur meðan gervigreind vinnur, Dimma núna, Gera hlé á dimmingu, Ræsa við innskráningu, Leita að uppfærslum og Hætta í Gloaming"
+  },
+  "install": {
+    "title": "Uppsetning",
+    "steps": [
+      "Sæktu {download}DMG-skrána{/a}, opnaðu hana og dragðu Gloaming í forritamöppuna (Applications).",
+      "Opnaðu forritið. Það er undirritað og vottað af Apple, og tungl birtist í valmyndastikunni.",
+      "Leyfðu <strong>vöktun inntaks (Input Monitoring)</strong> þegar beðið er um það, svo skjárinn geti haldist dimmur meðan fulltrúar vinna. Án hennar vekur allt inntak skjáinn."
+    ],
+    "aside": "<strong>Hættirðu óvart í forritinu?</strong> Opnaðu Gloaming úr forritamöppunni (Applications) eða með Spotlight og tunglið birtist aftur í valmyndastikunni. Það ræsist líka sjálfkrafa þegar þú skráir þig inn."
+  },
+  "uninstall": {
+    "title": "Fjarlæging",
+    "steps": [
+      "Smelltu á tunglið í valmyndastikunni og veldu <strong>Hætta í Gloaming</strong>. Birtustig skjásins verður aftur eins og það var.",
+      "Dragðu <strong>Gloaming</strong> úr forritamöppunni (Applications) í ruslið (Bin). Þá hverfur það líka úr innskráningaratriðunum. Ef það er enn á listanum í Kerfisstillingar (System Settings) › Almennt (General) › Innskráningaratriði (Login Items) skaltu fjarlægja það þar.",
+      "Ef þú leyfðir vöktun inntaks skaltu fjarlægja Gloaming í Kerfisstillingar (System Settings) › Persónuvernd og öryggi (Privacy &amp; Security) › Vöktun inntaks (Input Monitoring).",
+      "Valfrjálst: eyddu stillingunum sem verða eftir í {path1}, {path2} og {path3}."
+    ]
+  },
+  "risk": {
+    "title": "Notist á eigin ábyrgð.",
+    "warranty": "Gloaming er verkfæri sem ég smíðaði til eigin nota og deili eins og það er, með MIT-leyfi. Því fylgir <strong>engin ábyrgð og engin trygging fyrir aðstoð</strong>, og það stýrir baklýsingunni gegnum lokað forritasafn frá Apple sem gæti hætt að virka við macOS-uppfærslu.",
+    "issues": "Fannstu villu eða ertu með ósk? {issues}Sendu inn ábendingu á GitHub{/a}. Ég skoða ábendingar eftir bestu getu, en lofa hvorki svörum við þeim öllum né að brugðist verði við þeim.",
+    "trust": "Hver sem kemst að vakandi og ólæstum Makka getur notað hann. <strong>Notaðu Gloaming aðeins á stað sem þú treystir.</strong>"
+  },
+  "footer": {
+    "made_by": "Höfundur: {author}",
+    "report": "Tilkynna vandamál",
+    "licence": "MIT-leyfi",
+    "privacy": "Persónuvernd"
+  },
+  "notfound": {
+    "title": "Villt í myrkrinu",
+    "body": "Hér er ekkert að finna. Síðan gæti hafa verið færð eða hlekkurinn er rangur.",
+    "back": "Aftur til Gloaming"
+  },
+  "privacy": {
+    "title": "Persónuvernd",
+    "description": "Það sem forritið og vefur Gloaming safna: forritið safnar engu, og vefurinn telur nafnlausar heimsóknir sem þú getur afþakkað.",
+    "app_title": "Forritið",
+    "app_body": "Gloaming safnar engu. Það sendir engin notkunargögn, engar hrunskýrslur og engar persónuupplýsingar neitt. Það eina sem það sækir á netið er uppfærslustraumurinn á GitHub, þegar það athugar hvort ný útgáfa sé komin.",
+    "site_title": "Þessi vefur",
+    "site_what": "Til að sjá hvernig vefurinn er notaður og bæta hann telur lítil skrifta á mínum eigin Cloudflare-reikningi heimsóknir nafnlaust. Hún skráir hvaða síðu þú skoðar, hve lengi þú staldrar við og hve langt þú flettir, á hvaða hlekki þú smellir (til dæmis niðurhalið), af hvaða vef þú komst, vafrann þinn, stýrikerfi og stærðarflokk skjásins, og hvar þú ert um það bil (land, landshluta og borg, út frá tengingunni þinni).",
+    "site_storage": "Skriftan geymir ekkert í tækinu þínu: engar vafrakökur og ekkert í staðbundinni geymslu. IP-talan þín er aðeins notuð í augnablik, til að áætla staðsetninguna og greina heimsóknir sama dags í sundur, og er aldrei geymd. Ekki er hægt að tengja heimsóknir milli daga eða við þig, og gögnunum er hvorki deilt með neinum né þau notuð í auglýsingaskyni. Óunnin gögn eru geymd í þrjá mánuði; eftir það standa aðeins daglegar heildartölur eftir.",
+    "site_optout": "Ekkert er sent ef kveikt er á Global Privacy Control í vafranum þínum. Þú getur líka afþakkað talningu í þessum vafra hér: {opt_out}ekki telja heimsóknir mínar{/a}. Snerist þér hugur? {opt_in}Telja heimsóknir mínar aftur{/a}. Ef þú afþakkar talningu geymir vefurinn aðeins það eina val í vafranum þínum, til að geta munað það.",
+    "site_language": "Ef þú velur tungumál í valmyndinni man vefurinn það val líka í vafranum þínum og hvergi annars staðar.",
+    "state_out": "Heimsóknir þínar á þennan vef eru ekki taldar.",
+    "state_in": "Heimsóknir þínar á þennan vef eru taldar nafnlaust.",
+    "questions_title": "Spurningar",
+    "questions_body": "Sendu inn ábendingu á {issues}GitHub{/a}.",
+    "updated": "Uppfært 23. desember 2026"
+  }
+}

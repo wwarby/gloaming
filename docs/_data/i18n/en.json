@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Gloaming · Let your Mac work in the dark",
+    "description": "Gloaming is a free, open-source menu bar app for Mac. It keeps your Mac awake and unlocked while AI agents work, and fades the screen to black while you're away.",
+    "og_description": "Keeps your Mac awake and unlocked while AI agents work, and fades the screen to black while you're away. Free and open source.",
+    "image_alt": "The Gloaming icon, a crescent moon over hills at dusk"
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "language": "Language",
+    "footer": "Footer"
+  },
+  "hero": {
+    "eyebrow": "A menu bar app for Mac",
+    "tagline": "Let your Mac work in the dark.",
+    "lede": "Keeps your Mac awake and unlocked so your AI agents can carry on, and fades the screen to black while you're away.",
+    "download": "Download for Mac",
+    "source": "View the source",
+    "note": "Free and open source, for macOS 14 or later."
+  },
+  "demo": {
+    "still": "still working",
+    "title": "You walk away.<br>The work doesn't.",
+    "body": "Long agent runs stall when a Mac sleeps or locks. Gloaming keeps yours awake and signed in, then turns the display all the way down so it isn't lighting up an empty room or burning in a static screen. Touch the keyboard or trackpad and it comes straight back."
+  },
+  "features": {
+    "label": "Features",
+    "awake_title": "Awake and unlocked",
+    "awake_body": "No sleep, no screen lock, no lost sessions. Your agents keep their terminals, browsers and sign-ins for as long as they need.",
+    "dark_title": "Properly dark",
+    "dark_body": "Gloaming lowers the backlight and the display gamma together, so the panel goes truly black rather than a dim, glowing grey.",
+    "agents_title": "Stays dark while agents work",
+    "agents_body": "It can tell an agent's clicks and keystrokes from yours, so the screen stays off while they work and wakes only when you come back.",
+    "screenshots_title": "Screenshots still work",
+    "screenshots_body": "There's no overlay window over the screen, so agents that look at your display still see exactly what's there."
+  },
+  "menu": {
+    "title": "One small moon.<br>One menu.",
+    "body": "No Dock icon and no windows. Choose how long to wait, how dim to go and when to go fully black, pause it for a meeting, or dim the screen right now. Settings are saved as you change them.",
+    "image_alt": "Gloaming's menu: Keep Mac Awake, Dim When Idle, Dim After, Dim To, Then Black After, Fade, Stay Dark While Agents Work, Dim Now, Pause Dimming, Launch at Login, Check for Updates and Quit"
+  },
+  "install": {
+    "title": "Install it",
+    "steps": [
+      "Download the {download}DMG{/a}, open it and drag Gloaming to Applications.",
+      "Open it. It's signed and notarised by Apple, and a moon appears in the menu bar.",
+      "Allow <strong>Input Monitoring</strong> when asked, so the screen can stay dark while agents work. Without it, any input wakes the screen."
+    ],
+    "aside": "<strong>Quit it by accident?</strong> Open Gloaming from Applications or Spotlight and the moon comes back to the menu bar. It also starts by itself when you log in."
+  },
+  "uninstall": {
+    "title": "Uninstall it",
+    "steps": [
+      "Click the moon in the menu bar and choose <strong>Quit Gloaming</strong>. Your screen brightness comes back as it quits.",
+      "Drag <strong>Gloaming</strong> from Applications to the Bin. That also removes it from your login items; if it's still listed in System Settings › General › Login Items, remove it there.",
+      "If you allowed Input Monitoring, remove Gloaming from System Settings › Privacy &amp; Security › Input Monitoring.",
+      "Optional: delete its leftover settings at {path1}, {path2} and {path3}."
+    ]
+  },
+  "risk": {
+    "title": "Use at your own risk.",
+    "warranty": "Gloaming is a tool I built for my own use and share as it is, under the MIT licence. There's <strong>no warranty and no guaranteed support</strong>, and it controls the backlight through a private Apple framework that a macOS update could break.",
+    "issues": "Found a bug or have a request? {issues}Raise an issue on GitHub{/a}. I'll look at issues on a best-endeavours basis, with no guarantee that any will be answered or acted on.",
+    "trust": "An awake, unlocked Mac can be used by anyone who can reach it. <strong>Only run it somewhere you trust.</strong>"
+  },
+  "footer": {
+    "made_by": "Made by {author}",
+    "report": "Report an issue",
+    "licence": "MIT licence",
+    "privacy": "Privacy"
+  },
+  "notfound": {
+    "title": "Lost in the dark",
+    "body": "There's nothing at this address. It may have moved, or the link may be wrong.",
+    "back": "Back to Gloaming"
+  },
+  "privacy": {
+    "title": "Privacy",
+    "description": "What the Gloaming app and website collect: the app collects nothing, and the website counts anonymous visits with an opt-out.",
+    "app_title": "The app",
+    "app_body": "Gloaming collects nothing. It sends no analytics, no crash reports and no personal data anywhere. The only thing it fetches from the internet is the update feed on GitHub, when it checks for a new version.",
+    "site_title": "This website",
+    "site_what": "To see how the site is used and improve it, it counts visits anonymously with a small script on my own Cloudflare account. It records the page you view, how long you stay and how far you scroll, which links you click (such as the download), the site that sent you, your browser, operating system and screen size class, and your approximate area (country, region and city, worked out from your connection).",
+    "site_storage": "The script stores nothing on your device: no cookies and no local storage. Your IP address is used only for a moment, to work out that approximate area and to tell one day's visits apart, and is never stored. Visits can't be linked across days or to you, and the data isn't shared with anyone or used for advertising. Raw events are kept for three months; after that only daily totals remain.",
+    "site_optout": "Nothing is sent if your browser has Global Privacy Control turned on. You can also stop this browser being counted here: {opt_out}don't count my visits{/a}. Changed your mind? {opt_in}Count my visits again{/a}. If you opt out, the site keeps that one choice in your browser so it can remember it.",
+    "site_language": "If you choose a language from the menu, the site remembers that choice in your browser too, and nowhere else.",
+    "state_out": "Your visits to this site aren't being counted.",
+    "state_in": "Your visits to this site are counted anonymously.",
+    "questions_title": "Questions",
+    "questions_body": "Raise an issue on {issues}GitHub{/a}.",
+    "updated": "Updated 23 December 2026"
+  }
+}

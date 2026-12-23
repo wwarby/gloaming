@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Gloaming · Hadd dolgozzon a Mac a sötétben",
+    "description": "Ingyenes, nyílt forráskódú app a Mac menüsorába. Ébren és feloldva tartja a gépet, amíg az AI-ügynökök dolgoznak, és elsötétíti a képernyőt, ha Ön nincs ott.",
+    "og_description": "Ébren és feloldva tartja a Macet, amíg az AI-ügynökök dolgoznak, és feketére sötétíti a képernyőt, amíg Ön távol van. Ingyenes és nyílt forráskódú.",
+    "image_alt": "A Gloaming ikonja: holdsarló a dombok felett alkonyatkor"
+  },
+  "nav": {
+    "skip": "Ugrás a tartalomra",
+    "language": "Nyelv",
+    "footer": "Lábléc"
+  },
+  "hero": {
+    "eyebrow": "App a Mac menüsorába",
+    "tagline": "Hadd dolgozzon a Mac a sötétben.",
+    "lede": "Ébren és feloldva tartja a Macet, hogy az AI-ügynökei folytathassák a munkát, és feketére sötétíti a képernyőt, amíg Ön távol van.",
+    "download": "Letöltés Macre",
+    "source": "A forráskód megtekintése",
+    "note": "Ingyenes és nyílt forráskódú, macOS 14 vagy újabb rendszerre."
+  },
+  "demo": {
+    "still": "még dolgozik",
+    "title": "Ön elmegy.<br>A munka megy tovább.",
+    "body": "Az ügynökök hosszú feladatai elakadnak, ha a Mac alvó állapotba kerül vagy zárolódik. A Gloaming ébren és bejelentkezve tartja a gépet, majd teljesen lesötétíti a kijelzőt, hogy ne világítson egy üres szobában, és ne égjen bele az állókép. Elég a billentyűzethez vagy a trackpadhez érni, és minden azonnal visszatér."
+  },
+  "features": {
+    "label": "Funkciók",
+    "awake_title": "Ébren és feloldva",
+    "awake_body": "Nincs alvás, nincs képernyőzár, nincsenek elveszett munkamenetek. Az ügynökök addig használhatják a termináljaikat, böngészőiket és bejelentkezéseiket, ameddig csak szükségük van rájuk.",
+    "dark_title": "Igazán sötét",
+    "dark_body": "A Gloaming egyszerre csökkenti a háttérvilágítást és a kijelző gammaértékét, így a képernyő valóban fekete lesz, nem pedig halványan derengő szürke.",
+    "agents_title": "Sötét marad, amíg az ügynökök dolgoznak",
+    "agents_body": "A Gloaming meg tudja különböztetni az ügynökök kattintásait és billentyűleütéseit az Önéitől, ezért a képernyő sötét marad, amíg ők dolgoznak, és csak akkor ébred fel, amikor Ön visszatér.",
+    "screenshots_title": "A képernyőképek továbbra is működnek",
+    "screenshots_body": "Semmilyen ablak nem takarja el a képernyőt, így a kijelzőt figyelő ügynökök továbbra is pontosan azt látják, ami rajta van."
+  },
+  "menu": {
+    "title": "Egy kis hold.<br>Egy menü.",
+    "body": "Nincs ikon a Dockban, és nincsenek ablakok. Beállítható, mennyi idő után és mennyire sötétedjen el a képernyő, és mikor váltson teljesen feketére. Egy megbeszélés idejére szüneteltethető, de akár azonnal is elsötétíthető a képernyő. A módosítások rögtön mentődnek.",
+    "image_alt": "A Gloaming menüje: Mac ébren tartása, Elsötétítés tétlenség esetén, Elsötétítés ennyi idő után, Elsötétítés mértéke, Utána fekete, Átmenet, Maradjon sötét, amíg az AI-ügynökök dolgoznak, Elsötétítés most, Elsötétítés szüneteltetése, Megnyitás bejelentkezéskor, Frissítések keresése és Kilépés a Gloamingból"
+  },
+  "install": {
+    "title": "Telepítés",
+    "steps": [
+      "Töltse le a {download}DMG-fájlt{/a}, nyissa meg, és húzza a Gloamingot az Alkalmazások mappába.",
+      "Nyissa meg az appot. Alá van írva, az Apple hitelesítette, és egy hold jelenik meg a menüsorban.",
+      "Engedélyezze a <strong>Bevitelfigyelés</strong> használatát, amikor a rendszer kéri, hogy a képernyő sötét maradhasson, amíg az ügynökök dolgoznak. Enélkül bármilyen bevitel felébreszti a képernyőt."
+    ],
+    "aside": "<strong>Véletlenül kilépett?</strong> Nyissa meg a Gloamingot az Alkalmazások mappából vagy a Spotlighttal, és a hold visszatér a menüsorba. Bejelentkezéskor magától is elindul."
+  },
+  "uninstall": {
+    "title": "Eltávolítás",
+    "steps": [
+      "Kattintson a holdra a menüsorban, és válassza a <strong>Kilépés a Gloamingból</strong> lehetőséget. Kilépéskor a képernyő fényereje visszaáll.",
+      "Húzza a <strong>Gloaming</strong> appot az Alkalmazások mappából a Kukába. Ezzel a bejelentkezési elemek közül is kikerül. Ha még szerepel a Rendszerbeállítások › Általános › Bejelentkezési elemek listájában, ott távolítsa el.",
+      "Ha engedélyezte a bevitelfigyelést, távolítsa el a Gloamingot itt: Rendszerbeállítások › Adatvédelem és biztonság › Bevitelfigyelés.",
+      "Nem kötelező: törölje a megmaradt beállításokat a következő helyekről: {path1}, {path2} és {path3}."
+    ]
+  },
+  "risk": {
+    "title": "Használat csak saját felelősségre.",
+    "warranty": "A Gloaming egy eszköz, amelyet saját használatra készítettem, és úgy osztok meg, ahogy van, az MIT-licenc alatt. <strong>Nincs rá garancia, és a támogatást sem tudom garantálni</strong>, a háttérvilágítást pedig az Apple egyik privát keretrendszerén keresztül vezérli, amelyet egy macOS-frissítés működésképtelenné tehet.",
+    "issues": "Hibát talált, vagy kérése van? {issues}Nyisson hibajegyet a GitHubon{/a}. Lehetőségeimhez mérten átnézem a hibajegyeket, de nem ígérem, hogy mindegyikre válaszolok, vagy hogy lesz folytatásuk.",
+    "trust": "Egy ébren lévő, feloldott Macet bárki használhat, aki hozzáfér. <strong>Csak olyan helyen használja a Gloamingot, amelyben megbízik.</strong>"
+  },
+  "footer": {
+    "made_by": "Készítette: {author}",
+    "report": "Hiba bejelentése",
+    "licence": "MIT-licenc",
+    "privacy": "Adatvédelem"
+  },
+  "notfound": {
+    "title": "Eltévedt a sötétben",
+    "body": "Ezen a címen nincs semmi. Lehet, hogy az oldal elköltözött, vagy hibás a link.",
+    "back": "Vissza a Gloaming oldalára"
+  },
+  "privacy": {
+    "title": "Adatvédelem",
+    "description": "Mit gyűjt a Gloaming app és webhely: az app semmit, a webhely pedig névtelenül számolja a látogatásokat, ami kikapcsolható.",
+    "app_title": "Az app",
+    "app_body": "A Gloaming semmit sem gyűjt. Nem küld sehová elemzési adatokat, összeomlási jelentéseket vagy személyes adatokat. Az internetről egyedül a GitHubon lévő frissítési hírcsatornát kéri le, amikor új verziót keres.",
+    "site_title": "Ez a webhely",
+    "site_what": "Hogy lássam, hogyan használják a webhelyet, és jobbá tehessem, egy kis szkript a saját Cloudflare-fiókomon névtelenül számolja a látogatásokat. Rögzíti, hogy melyik oldalt nézi meg, mennyi ideig marad és meddig görget, mely linkekre kattint (például a letöltésre), melyik webhelyről érkezett, milyen böngészőt, operációs rendszert és milyen méretkategóriájú képernyőt használ, valamint hogy körülbelül hol tartózkodik (ország, régió és város, a kapcsolata alapján).",
+    "site_storage": "A szkript semmit sem tárol az eszközén: sem sütiket, sem adatokat a helyi tárhelyen. Az IP-címét csak egy pillanatig használja, hogy megállapítsa a hozzávetőleges helyet, és megkülönböztesse egymástól az egy napon belüli látogatásokat; az IP-címet soha nem tárolja. A látogatások nem kapcsolhatók össze sem több napon át, sem Önnel, az adatokat pedig senkivel nem osztom meg, és hirdetésre sem használom. A nyers események három hónapig maradnak meg, utána már csak a napi összesítések.",
+    "site_optout": "Ha a böngészőjében be van kapcsolva a Global Privacy Control, a webhely semmit sem küld el. Ennek a böngészőnek a számlálását itt is leállíthatja: {opt_out}ne számolja a látogatásaimat{/a}. Meggondolta magát? {opt_in}Számolja újra a látogatásaimat{/a}. Ha leállítja a számlálást, a webhely csak ezt az egy döntést tárolja a böngészőjében, hogy emlékezzen rá.",
+    "site_language": "Ha a menüben nyelvet választ, a webhely azt is a böngészőjében jegyzi meg, és sehol máshol.",
+    "state_out": "Ez a webhely nem számolja az Ön látogatásait.",
+    "state_in": "Ez a webhely névtelenül számolja az Ön látogatásait.",
+    "questions_title": "Kérdések",
+    "questions_body": "Nyisson hibajegyet a {issues}GitHubon{/a}.",
+    "updated": "Frissítve: 2026. december 23."
+  }
+}

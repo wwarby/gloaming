@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Gloaming · Niech Twój Mac pracuje po ciemku",
+    "description": "Gloaming to darmowa aplikacja open source na pasek menu Maca. Nie daje mu zasnąć ani się zablokować, gdy pracują agenci AI, a pod Twoją nieobecność wygasza ekran.",
+    "og_description": "Nie daje Macowi zasnąć ani się zablokować, gdy pracują agenci AI, a pod Twoją nieobecność płynnie ściemnia ekran do czerni. Za darmo i open source.",
+    "image_alt": "Ikona Gloaming: sierp księżyca nad wzgórzami o zmierzchu"
+  },
+  "nav": {
+    "skip": "Przejdź do treści",
+    "language": "Język",
+    "footer": "Stopka"
+  },
+  "hero": {
+    "eyebrow": "Aplikacja na pasek menu Maca",
+    "tagline": "Niech Twój Mac pracuje po ciemku.",
+    "lede": "Nie daje Macowi zasnąć ani się zablokować, żeby Twoi agenci AI mogli dalej działać, a gdy Cię nie ma, płynnie ściemnia ekran do czerni.",
+    "download": "Pobierz na Maca",
+    "source": "Zobacz kod źródłowy",
+    "note": "Za darmo i open source, na macOS 14 lub nowszy."
+  },
+  "demo": {
+    "still": "praca trwa",
+    "title": "Ty odchodzisz.<br>Praca trwa.",
+    "body": "Długie zadania agentów stają w miejscu, gdy Mac zaśnie albo się zablokuje. Gloaming pilnuje, żeby Twój Mac nie spał i pozostał zalogowany, a potem całkiem wygasza ekran, żeby nie oświetlał pustego pokoju i żeby nie wypalił się na nim nieruchomy obraz. Wystarczy dotknąć klawiatury lub gładzika, a wszystko od razu wraca."
+  },
+  "features": {
+    "label": "Funkcje",
+    "awake_title": "Nie śpi i się nie blokuje",
+    "awake_body": "Bez usypiania, bez blokady ekranu, bez utraconych sesji. Twoi agenci zachowują swoje terminale, przeglądarki i zalogowane konta tak długo, jak ich potrzebują.",
+    "dark_title": "Naprawdę ciemno",
+    "dark_body": "Gloaming obniża jednocześnie podświetlenie i gammę ekranu, dzięki czemu panel robi się naprawdę czarny, a nie tylko szary i lekko świecący.",
+    "agents_title": "Ciemno, gdy pracują agenci",
+    "agents_body": "Gloaming odróżnia kliknięcia i klawisze agenta od Twoich. Ekran pozostaje więc wygaszony, gdy agenci pracują, i budzi się dopiero po Twoim powrocie.",
+    "screenshots_title": "Zrzuty ekranu nadal działają",
+    "screenshots_body": "Ekranu nie zasłania żadne okno, więc agenci, którzy na niego patrzą, wciąż widzą dokładnie to, co się na nim znajduje."
+  },
+  "menu": {
+    "title": "Jeden mały księżyc.<br>Jedno menu.",
+    "body": "Bez ikony w Docku i bez okien. Wybierz, ile czekać, jak mocno przyciemnić ekran i kiedy przejść w pełną czerń. Wstrzymaj przyciemnianie na czas spotkania albo włącz je od razu. Każda zmiana zapisuje się sama.",
+    "image_alt": "Menu Gloaming: Nie usypiaj Maca, Przyciemniaj przy bezczynności, Przyciemniaj po, Przyciemniaj do, Potem czerń po, Czas przejścia, Nie rozjaśniaj, gdy pracują agenci AI, Przyciemnij teraz, Wstrzymaj przyciemnianie, Otwieraj podczas logowania, Sprawdź uaktualnienia i Zakończ Gloaming"
+  },
+  "install": {
+    "title": "Instalacja",
+    "steps": [
+      "Pobierz {download}plik DMG{/a}, otwórz go i przeciągnij Gloaming do folderu Aplikacje.",
+      "Otwórz aplikację. Jest podpisana i poświadczona przez Apple, a na pasku menu pojawi się księżyc.",
+      "Gdy pojawi się prośba, zezwól na <strong>Monitorowanie wejścia</strong>, żeby ekran mógł pozostać ciemny, gdy pracują agenci. Bez tej zgody budzi go każde kliknięcie i każdy klawisz."
+    ],
+    "aside": "<strong>Aplikacja zamknięta przez przypadek?</strong> Otwórz Gloaming z folderu Aplikacje lub przez Spotlight, a księżyc wróci na pasek menu. Aplikacja uruchamia się też sama po zalogowaniu."
+  },
+  "uninstall": {
+    "title": "Odinstalowanie",
+    "steps": [
+      "Kliknij księżyc na pasku menu i wybierz <strong>Zakończ Gloaming</strong>. Ekran odzyska wtedy swoją jasność.",
+      "Przeciągnij <strong>Gloaming</strong> z folderu Aplikacje do Kosza. Aplikacja zniknie też z listy rzeczy otwieranych podczas logowania. Jeśli nadal widnieje w Ustawieniach systemowych › Ogólne › Rzeczy otwierane podczas logowania, usuń ją stamtąd.",
+      "Jeśli aplikacja ma zgodę na monitorowanie wejścia, usuń Gloaming z listy w Ustawieniach systemowych › Prywatność i ochrona › Monitorowanie wejścia.",
+      "Opcjonalnie: usuń pozostałe po niej ustawienia: {path1}, {path2} i {path3}."
+    ]
+  },
+  "risk": {
+    "title": "Używasz na własne ryzyko.",
+    "warranty": "Gloaming to narzędzie, które powstało na mój własny użytek i które udostępniam takie, jakie jest, na licencji MIT. <strong>Nie ma gwarancji ani zapewnionej pomocy technicznej</strong>, a podświetleniem aplikacja steruje przez prywatny framework Apple, który może przestać działać po uaktualnieniu macOS.",
+    "issues": "Coś nie działa albo masz pomysł? {issues}Załóż zgłoszenie na GitHubie{/a}. Przeglądam je w miarę możliwości, ale nie obiecuję, że na każde odpowiem lub coś z nim zrobię.",
+    "trust": "Z włączonego, odblokowanego Maca może skorzystać każdy, kto ma do niego dostęp. <strong>Używaj Gloaming tylko w miejscu, któremu ufasz.</strong>"
+  },
+  "footer": {
+    "made_by": "Autor: {author}",
+    "report": "Zgłoś problem",
+    "licence": "Licencja MIT",
+    "privacy": "Prywatność"
+  },
+  "notfound": {
+    "title": "Zgubieni w ciemności",
+    "body": "Pod tym adresem nic nie ma. Strona mogła zostać przeniesiona albo link jest błędny.",
+    "back": "Wróć do Gloaming"
+  },
+  "privacy": {
+    "title": "Prywatność",
+    "description": "Co zbierają aplikacja i strona Gloaming: aplikacja nic, a strona anonimowo liczy odwiedziny, co można wyłączyć.",
+    "app_title": "Aplikacja",
+    "app_body": "Gloaming niczego nie zbiera. Nie wysyła nigdzie statystyk, raportów o awariach ani danych osobowych. Z internetu pobiera wyłącznie listę wydań z GitHuba, gdy sprawdza, czy jest nowa wersja.",
+    "site_title": "Ta strona",
+    "site_what": "Aby wiedzieć, jak strona jest używana, i móc ją ulepszać, mały skrypt na moim własnym koncie Cloudflare anonimowo liczy odwiedziny. Zapisuje, którą stronę oglądasz, jak długo na niej jesteś i jak daleko ją przewijasz, które linki klikasz (na przykład pobieranie), z jakiej witryny przychodzisz, Twoją przeglądarkę, system operacyjny i klasę wielkości ekranu, a także przybliżoną lokalizację (kraj, region i miasto, ustalone na podstawie połączenia).",
+    "site_storage": "Skrypt niczego nie zapisuje na Twoim urządzeniu: ani plików cookie, ani danych w pamięci lokalnej. Twój adres IP jest używany tylko przez chwilę, żeby ustalić tę przybliżoną lokalizację i odróżnić od siebie odwiedziny z jednego dnia, i nigdy nie jest zapisywany. Odwiedzin nie da się powiązać między dniami ani z Tobą, a dane nie są nikomu przekazywane ani używane w reklamie. Pojedyncze zdarzenia są przechowywane przez trzy miesiące, potem zostają tylko sumy dzienne.",
+    "site_optout": "Nic nie jest wysyłane, jeśli w przeglądarce masz włączone Global Privacy Control. Możesz też wyłączyć liczenie dla tej przeglądarki tutaj: {opt_out}nie licz moich odwiedzin{/a}. Zmiana zdania? {opt_in}Licz znowu moje odwiedziny{/a}. Jeśli zrezygnujesz, strona zapisze w przeglądarce tylko ten jeden wybór, żeby o nim pamiętać.",
+    "site_language": "Jeśli wybierzesz język z menu, strona zapamięta ten wybór również w Twojej przeglądarce i nigdzie indziej.",
+    "state_out": "Twoje odwiedziny na tej stronie nie są liczone.",
+    "state_in": "Twoje odwiedziny na tej stronie są liczone anonimowo.",
+    "questions_title": "Pytania",
+    "questions_body": "Załóż zgłoszenie na {issues}GitHubie{/a}.",
+    "updated": "Zaktualizowano 23 grudnia 2026"
+  }
+}

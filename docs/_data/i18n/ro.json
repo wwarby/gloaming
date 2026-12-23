@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Gloaming · Lasă-ți Mac-ul să lucreze pe întuneric",
+    "description": "Aplicație gratuită, open source, pentru bara de meniu. Ține Mac-ul activ și deblocat cât lucrează agenții AI și stinge treptat ecranul când nu ești acolo.",
+    "og_description": "Îți ține Mac-ul activ și deblocat cât timp lucrează agenții AI și stinge treptat ecranul, până la negru, când nu ești acolo. Gratuită și open source.",
+    "image_alt": "Pictograma Gloaming: o semilună deasupra unor dealuri, în amurg"
+  },
+  "nav": {
+    "skip": "Mergi la conținut",
+    "language": "Limbă",
+    "footer": "Subsol"
+  },
+  "hero": {
+    "eyebrow": "O aplicație pentru bara de meniu a Mac-ului",
+    "tagline": "Lasă-ți Mac-ul să lucreze pe întuneric.",
+    "lede": "Îți ține Mac-ul activ și deblocat, ca agenții tăi AI să-și vadă de treabă, și stinge treptat ecranul, până la negru, când nu ești acolo.",
+    "download": "Descarcă pentru Mac",
+    "source": "Vezi codul sursă",
+    "note": "Gratuită și open source, pentru macOS 14 sau o versiune ulterioară."
+  },
+  "demo": {
+    "still": "încă lucrează",
+    "title": "Tu pleci.<br>Treaba merge înainte.",
+    "body": "Sarcinile lungi ale agenților se opresc la jumătate când un Mac intră în repaus sau se blochează. Gloaming îl ține pe al tău activ și cu sesiunea deschisă, apoi reduce luminozitatea până la capăt, ca ecranul să nu lumineze o cameră goală și să nu rămână marcat de o imagine statică. Atinge tastatura sau trackpadul și totul revine pe loc."
+  },
+  "features": {
+    "label": "Funcționalități",
+    "awake_title": "Activ și deblocat",
+    "awake_body": "Fără repaus, fără blocarea ecranului, fără sesiuni pierdute. Agenții tăi își păstrează terminalele, browserele și conturile conectate cât timp au nevoie.",
+    "dark_title": "Întuneric adevărat",
+    "dark_body": "Gloaming reduce împreună iluminarea de fundal și gama ecranului, așa că panoul devine cu adevărat negru, nu de un cenușiu stins care încă luminează.",
+    "agents_title": "Pe întuneric cât timp lucrează agenții",
+    "agents_body": "Gloaming deosebește clicurile și tastele apăsate de un agent de ale tale. Ecranul rămâne stins cât timp lucrează agenții și se aprinde abia când te întorci tu.",
+    "screenshots_title": "Capturile de ecran funcționează în continuare",
+    "screenshots_body": "Nicio fereastră nu acoperă ecranul, așa că agenții care se uită la el văd în continuare exact ce se află acolo."
+  },
+  "menu": {
+    "title": "O lună mică.<br>Un singur meniu.",
+    "body": "Fără pictogramă în Dock și fără ferestre. Alege cât să aștepte, cât de mult să întunece și când să treacă la negru complet, pune totul pe pauză în timpul unei ședințe sau întunecă ecranul chiar acum. Configurările se salvează pe măsură ce le modifici.",
+    "image_alt": "Meniul Gloaming: Ține Mac-ul activ, Întunecă la inactivitate, Întunecă după, Întunecă până la, Apoi negru după, Estompare, Rămâi pe întuneric cât lucrează agenții AI, Întunecă acum, Suspendă întunecarea, Deschide la login, Caută actualizări și Ieși din Gloaming"
+  },
+  "install": {
+    "title": "Instalare",
+    "steps": [
+      "Descarcă {download}fișierul DMG{/a}, deschide-l și trage Gloaming în dosarul Aplicații.",
+      "Deschide aplicația. Este semnată și notarizată de Apple, iar în bara de meniu apare o lună.",
+      "Permite <strong>Monitorizare intrare</strong> când ți se cere, pentru ca ecranul să poată rămâne stins cât timp lucrează agenții. Fără această permisiune, orice tastă sau clic aprinde ecranul."
+    ],
+    "aside": "<strong>Ai ieșit din greșeală?</strong> Deschide Gloaming din Aplicații sau cu Spotlight, iar luna revine în bara de meniu. Aplicația pornește și singură când te autentifici."
+  },
+  "uninstall": {
+    "title": "Dezinstalare",
+    "steps": [
+      "Fă clic pe luna din bara de meniu și alege <strong>Ieși din Gloaming</strong>. La ieșire, ecranul își recapătă luminozitatea.",
+      "Trage <strong>Gloaming</strong> din Aplicații în Coș. Astfel dispare și din articolele de login; dacă apare în continuare în Configurări sistem › General › Articole login, elimină-l de acolo.",
+      "Dacă ai permis monitorizarea intrării, elimină Gloaming din Configurări sistem › Intimitate și securitate › Monitorizare intrare.",
+      "Opțional: șterge configurările rămase în {path1}, {path2} și {path3}."
+    ]
+  },
+  "risk": {
+    "title": "Folosești aplicația pe propriul risc.",
+    "warranty": "Gloaming este un instrument pe care l-am creat pentru mine și pe care îl ofer așa cum este, sub licența MIT. <strong>Nu există nicio garanție și niciun suport asigurat</strong>, iar aplicația controlează iluminarea de fundal printr-un framework privat Apple, care ar putea să nu mai funcționeze după o actualizare macOS.",
+    "issues": "Ai găsit o eroare sau ai o cerere? {issues}Deschide un tichet pe GitHub{/a}. Mă uit la tichete în măsura în care pot, dar nu garantez că fiecare va primi un răspuns sau o rezolvare.",
+    "trust": "Un Mac activ și deblocat poate fi folosit de oricine ajunge la el. <strong>Folosește Gloaming doar într-un loc în care ai încredere.</strong>"
+  },
+  "footer": {
+    "made_by": "Creată de {author}",
+    "report": "Raportează o problemă",
+    "licence": "Licența MIT",
+    "privacy": "Confidențialitate"
+  },
+  "notfound": {
+    "title": "Pierdut în întuneric",
+    "body": "Nu există nimic la această adresă. Poate că pagina a fost mutată sau linkul este greșit.",
+    "back": "Înapoi la Gloaming"
+  },
+  "privacy": {
+    "title": "Confidențialitate",
+    "description": "Ce colectează aplicația și site-ul Gloaming: aplicația nu colectează nimic, iar site-ul numără vizitele anonim, cu posibilitatea de a refuza.",
+    "app_title": "Aplicația",
+    "app_body": "Gloaming nu colectează nimic. Nu trimite nicăieri statistici de utilizare, rapoarte de eroare sau date personale. Singurul lucru pe care îl preia de pe internet este fluxul de actualizări de pe GitHub, atunci când caută o versiune nouă.",
+    "site_title": "Acest site",
+    "site_what": "Ca să văd cum este folosit site-ul și să îl îmbunătățesc, un mic script numără vizitele anonim, în propriul meu cont Cloudflare. Înregistrează pagina pe care o vezi, cât timp rămâi și cât de departe derulezi, linkurile pe care faci clic (cum ar fi cel de descărcare), site-ul de pe care ai venit, browserul, sistemul de operare și categoria de dimensiune a ecranului, precum și zona ta aproximativă (țara, regiunea și orașul, deduse din conexiune).",
+    "site_storage": "Scriptul nu stochează nimic pe dispozitivul tău: nici cookie-uri, nici stocare locală. Adresa ta IP este folosită doar o clipă, pentru a deduce zona aproximativă și pentru a deosebi între ele vizitele din aceeași zi, și nu este stocată niciodată. Vizitele nu pot fi asociate de la o zi la alta și nici cu tine, iar datele nu sunt partajate cu nimeni și nu sunt folosite pentru publicitate. Evenimentele brute sunt păstrate trei luni; după aceea rămân doar totalurile zilnice.",
+    "site_optout": "Nu se trimite nimic dacă browserul tău are activat Global Privacy Control. Poți opri numărarea acestui browser și aici: {opt_out}nu-mi număra vizitele{/a}. Te-ai răzgândit? {opt_in}Numără-mi din nou vizitele{/a}. Dacă refuzi, site-ul păstrează în browser doar această alegere, ca să o poată ține minte.",
+    "site_language": "Dacă alegi o limbă din meniu, site-ul ține minte și această alegere în browserul tău, și nicăieri altundeva.",
+    "state_out": "Vizitele tale pe acest site nu sunt numărate.",
+    "state_in": "Vizitele tale pe acest site sunt numărate anonim.",
+    "questions_title": "Întrebări",
+    "questions_body": "Deschide un tichet pe {issues}GitHub{/a}.",
+    "updated": "Actualizat la 23 decembrie 2026"
+  }
+}

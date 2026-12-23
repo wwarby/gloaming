@@ -20,6 +20,9 @@ final class AppController: ObservableObject {
     @Published private(set) var keepAwakeActive = false
     @Published private(set) var launchAtLogin = false
     @Published private(set) var hardwareMonitorRunning = false
+    /// The language chosen for Gloaming, nil when it follows the Mac.
+    @Published private(set) var languageCode: String?
+    @Published private(set) var text: Localizer
     @Published var settings: DimSettings {
         didSet {
             guard settings != oldValue else { return }
@@ -48,6 +51,8 @@ final class AppController: ObservableObject {
         let journalURL = FileJournal.defaultURL(bundleID: Self.bundleID)
         let settings = Self.loadSettings()
         self.settings = settings
+        languageCode = LanguageChoice.current
+        text = LanguageChoice.localizer()
         journal = FileJournal(url: journalURL, log: log)
         displays = SystemDisplays(log: log)
         hardwareMonitor = HardwareInputMonitor(log: log)
@@ -121,6 +126,12 @@ final class AppController: ObservableObject {
         settings.ignoreSyntheticInput && !hardwareMonitorRunning
     }
 
+    func setLanguage(_ code: String?) {
+        LanguageChoice.current = code
+        languageCode = LanguageChoice.current
+        text = LanguageChoice.localizer()
+    }
+
     // MARK: - Status
 
     var iconName: String {
@@ -131,7 +142,7 @@ final class AppController: ObservableObject {
 
     var statusText: String {
         let remaining = engine.pausedUntil.map { $0 - ProcessInfo.processInfo.systemUptime }
-        return StatusText.describe(phase: phase, settings: settings, pauseRemaining: isPaused ? remaining : nil)
+        return StatusText.describe(phase: phase, settings: settings, pauseRemaining: isPaused ? remaining : nil, text: text)
     }
 
     // MARK: - Internals

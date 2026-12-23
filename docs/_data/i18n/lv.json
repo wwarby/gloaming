@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Gloaming · Ļaujiet savam Mac strādāt tumsā",
+    "description": "Gloaming ir bezmaksas atvērtā koda lietotne Mac izvēlņu joslai. Tā neļauj datoram iemigt un bloķēties, kamēr strādā MI aģenti, un satumsina ekrānu, kad esat prom.",
+    "og_description": "Neļauj Mac datoram iemigt un bloķēties, kamēr strādā MI aģenti, un lēnām satumsina ekrānu līdz melnam, kad esat prom. Bez maksas un ar atvērtu kodu.",
+    "image_alt": "Gloaming ikona: mēness sirpis virs pakalniem krēslā"
+  },
+  "nav": {
+    "skip": "Pāriet uz saturu",
+    "language": "Valoda",
+    "footer": "Kājene"
+  },
+  "hero": {
+    "eyebrow": "Lietotne Mac izvēlņu joslai",
+    "tagline": "Ļaujiet savam Mac strādāt tumsā.",
+    "lede": "Neļauj Mac datoram iemigt un bloķēties, lai jūsu MI aģenti varētu turpināt darbu, un lēnām satumsina ekrānu līdz melnam, kad esat prom.",
+    "download": "Lejupielādēt Mac datoram",
+    "source": "Skatīt pirmkodu",
+    "note": "Bez maksas un ar atvērtu kodu, macOS 14 vai jaunākai versijai."
+  },
+  "demo": {
+    "still": "joprojām strādā",
+    "title": "Jūs aizejat.<br>Darbs turpinās.",
+    "body": "Gari aģentu darbi apstājas, ja Mac iemieg vai bloķējas. Gloaming notur jūsu datoru nomodā un neizraksta jūs no konta, bet pēc tam pilnībā satumsina ekrānu, lai tas neapgaismotu tukšu istabu un tajā neiededzinātos nekustīgs attēls. Pieskarieties tastatūrai vai skārienpaliktnim, un viss uzreiz ir atpakaļ."
+  },
+  "features": {
+    "label": "Funkcijas",
+    "awake_title": "Nomodā un atbloķēts",
+    "awake_body": "Nekāda miega režīma, nekādas ekrāna bloķēšanas, nekādu zaudētu sesiju. Aģenti saglabā savus termināļus, pārlūkus un pieteikšanās sesijas tik ilgi, cik vajag.",
+    "dark_title": "Patiešām tumšs",
+    "dark_body": "Gloaming vienlaikus samazina ekrāna fona apgaismojumu un gammu, tāpēc ekrāns kļūst pavisam melns, nevis blāvi pelēks.",
+    "agents_title": "Tumšs, kamēr strādā aģenti",
+    "agents_body": "Lietotne atšķir aģenta klikšķus un taustiņsitienus no jūsējiem. Ekrāns paliek tumšs, kamēr aģenti strādā, un iedegas tikai tad, kad atgriežaties jūs.",
+    "screenshots_title": "Ekrānuzņēmumi joprojām darbojas",
+    "screenshots_body": "Ekrānu neaizsedz neviens logs, tāpēc aģenti, kas uz to skatās, joprojām redz tieši to, kas tajā ir."
+  },
+  "menu": {
+    "title": "Viens mazs mēness.<br>Viena izvēlne.",
+    "body": "Ne ikonas Dock joslā, ne logu. Izvēlieties, cik ilgi gaidīt, cik tumšu padarīt ekrānu un kad tam kļūt pavisam melnam, ieslēdziet pauzi sapulces laikā vai aptumšojiet ekrānu tūlīt. Izmaiņas tiek saglabātas uzreiz.",
+    "image_alt": "Gloaming izvēlne: Neļaut Mac iemigt, Aptumšot dīkstāvē, Aptumšot pēc, Aptumšot līdz, Pilnīgi melns pēc, Pārejas ilgums, Palikt tumsā, kamēr strādā MI aģenti, Aptumšot tūlīt, Pauzēt aptumšošanu, Atvērt, piesakoties sistēmā, Meklēt atjauninājumus un Iziet no Gloaming"
+  },
+  "install": {
+    "title": "Instalēšana",
+    "steps": [
+      "Lejupielādējiet {download}DMG failu{/a}, atveriet to un ievelciet Gloaming lietotņu mapē (Applications).",
+      "Atveriet lietotni. Tā ir parakstīta un Apple apstiprināta (notarized), un izvēlņu joslā parādās mēness.",
+      "Kad tiek prasīts, atļaujiet <strong>ievades uzraudzību (Input Monitoring)</strong>, lai ekrāns varētu palikt tumšs, kamēr strādā aģenti. Bez šīs atļaujas ekrānu pamodina jebkurš klikšķis vai taustiņš."
+    ],
+    "aside": "<strong>Nejauši aizvērāt?</strong> Atveriet Gloaming no lietotņu mapes (Applications) vai ar Spotlight, un mēness atgriezīsies izvēlņu joslā. Kad piesakāties sistēmā, lietotne ieslēdzas arī pati."
+  },
+  "uninstall": {
+    "title": "Atinstalēšana",
+    "steps": [
+      "Noklikšķiniet uz mēness izvēlņu joslā un izvēlieties <strong>Iziet no Gloaming</strong>. Aizveroties lietotne atjauno ekrāna spilgtumu.",
+      "Ievelciet <strong>Gloaming</strong> no lietotņu mapes (Applications) atkritnē (Trash). Tā lietotne pazūd arī no pieteikšanās vienumiem. Ja tā joprojām ir redzama sadaļā Sistēmas iestatījumi (System Settings) › Vispārīgi (General) › Pieteikšanās vienumi (Login Items), noņemiet to tur.",
+      "Ja atļāvāt ievades uzraudzību, noņemiet Gloaming sadaļā Sistēmas iestatījumi (System Settings) › Privātums un drošība (Privacy &amp; Security) › Ievades uzraudzība (Input Monitoring).",
+      "Ja vēlaties, izdzēsiet arī atlikušos iestatījumus: {path1}, {path2} un {path3}."
+    ]
+  },
+  "risk": {
+    "title": "Lietojiet uz savu atbildību.",
+    "warranty": "Gloaming ir rīks, ko izveidoju savām vajadzībām un ar ko dalos tādu, kāds tas ir, saskaņā ar MIT licenci. <strong>Nav ne garantijas, ne garantēta atbalsta</strong>, un ekrāna apgaismojumu tas vada ar privātu Apple ietvaru, kas pēc macOS atjauninājuma var pārstāt darboties.",
+    "issues": "Atradāt kļūdu, vai ir kāds ierosinājums? {issues}Ziņojiet par to GitHub vietnē{/a}. Ziņojumus skatos, cik spēju, bet nevaru apsolīt, ka uz katru atbildēšu vai kaut ko darīšu lietas labā.",
+    "trust": "Nomodā esošu, atbloķētu Mac var izmantot ikviens, kas tam tiek klāt. <strong>Lietojiet Gloaming tikai tur, kur jūtaties droši.</strong>"
+  },
+  "footer": {
+    "made_by": "Autors: {author}",
+    "report": "Ziņot par problēmu",
+    "licence": "MIT licence",
+    "privacy": "Privātums"
+  },
+  "notfound": {
+    "title": "Apmaldījāties tumsā",
+    "body": "Šajā adresē nekā nav. Iespējams, lapa ir pārvietota vai saite ir nepareiza.",
+    "back": "Atpakaļ uz Gloaming"
+  },
+  "privacy": {
+    "title": "Privātums",
+    "description": "Ko vāc Gloaming lietotne un vietne: lietotne nevāc neko, bet vietne anonīmi skaita apmeklējumus, un no tā varat atteikties.",
+    "app_title": "Lietotne",
+    "app_body": "Gloaming nevāc neko. Tā nekur nesūta ne analītikas datus, ne avāriju pārskatus, ne personas datus. No interneta tā ielādē tikai atjauninājumu sarakstu GitHub vietnē, kad pārbauda, vai ir jauna versija.",
+    "site_title": "Šī vietne",
+    "site_what": "Lai saprastu, kā vietne tiek lietota, un varētu to uzlabot, neliels skripts manā Cloudflare kontā anonīmi skaita apmeklējumus. Tas reģistrē, kuru lapu skatāt, cik ilgi tajā esat un cik tālu ritināt, uz kurām saitēm noklikšķināt (piemēram, lejupielādes), no kuras vietnes atnācāt, jūsu pārlūku, operētājsistēmu un ekrāna izmēra klasi, kā arī aptuveno atrašanās vietu (valsti, reģionu un pilsētu, kas noteikta pēc savienojuma).",
+    "site_storage": "Skripts jūsu ierīcē neko nesaglabā: ne sīkdatnes, ne datus lokālajā krātuvē. Jūsu IP adrese tiek izmantota tikai uz mirkli, lai noteiktu šo aptuveno atrašanās vietu un atšķirtu vienas dienas apmeklējumus, un nekad netiek saglabāta. Dažādu dienu apmeklējumus nevar sasaistīt ne savā starpā, ne ar jums, un dati netiek nevienam nodoti vai izmantoti reklāmai. Neapstrādāti notikumi tiek glabāti trīs mēnešus, pēc tam paliek tikai dienas kopsummas.",
+    "site_optout": "Nekas netiek sūtīts, ja jūsu pārlūkā ir ieslēgts Global Privacy Control. Skaitīšanu šim pārlūkam varat izslēgt arī šeit: {opt_out}neskaitīt manus apmeklējumus{/a}. Pārdomājāt? {opt_in}Atkal skaitīt manus apmeklējumus{/a}. Ja atteiksieties, vietne pārlūkā saglabās tikai šo vienu izvēli, lai to atcerētos.",
+    "site_language": "Ja izvēlnē izvēlaties valodu, vietne arī šo izvēli atceras jūsu pārlūkā un nekur citur.",
+    "state_out": "Jūsu apmeklējumi šajā vietnē netiek skaitīti.",
+    "state_in": "Jūsu apmeklējumi šajā vietnē tiek skaitīti anonīmi.",
+    "questions_title": "Jautājumi",
+    "questions_body": "Uzdodiet tos {issues}GitHub vietnē{/a}.",
+    "updated": "Atjaunināts 2026. gada 23. decembrī"
+  }
+}

@@ -3,19 +3,21 @@ import Testing
 @testable import DimCore
 
 struct FormatTests {
+    let format = Format(Localizer())
+
     @Test(arguments: [
         (0.0, "0 s"), (-5, "0 s"), (45, "45 s"), (59.6, "1 min"), (60, "1 min"), (125, "2 min"),
         (3600, "1 h"), (5400, "1 h 30 min"), (86400, "24 h"),
     ])
     func duration(seconds: Double, text: String) {
-        #expect(Format.duration(seconds) == text)
+        #expect(format.duration(seconds) == text)
     }
 
     @Test func percent() {
-        #expect(Format.percent(0) == "0%")
-        #expect(Format.percent(0.1) == "10%")
-        #expect(Format.percent(0.055) == "6%")
-        #expect(Format.percent(1) == "100%")
+        #expect(format.percent(0) == "0%")
+        #expect(format.percent(0.1) == "10%")
+        #expect(format.percent(0.055) == "6%")
+        #expect(format.percent(1) == "100%")
     }
 }
 
@@ -23,21 +25,53 @@ struct StatusTextTests {
     let s = DimSettings()
 
     @Test func phases() {
-        #expect(StatusText.describe(phase: .watching, settings: s, pauseRemaining: nil) == "Dims after 2 min idle")
-        #expect(StatusText.describe(phase: .dimming, settings: s, pauseRemaining: nil) == "Dimmed")
-        #expect(StatusText.describe(phase: .dimmed, settings: s, pauseRemaining: nil) == "Dimmed")
-        #expect(StatusText.describe(phase: .blacking, settings: s, pauseRemaining: nil) == "Screen black")
-        #expect(StatusText.describe(phase: .black, settings: s, pauseRemaining: nil) == "Screen black")
+        #expect(StatusText.describe(phase: .watching, settings: s, pauseRemaining: nil, text: Localizer()) == "Dims after 2 min idle")
+        #expect(StatusText.describe(phase: .dimming, settings: s, pauseRemaining: nil, text: Localizer()) == "Dimmed")
+        #expect(StatusText.describe(phase: .dimmed, settings: s, pauseRemaining: nil, text: Localizer()) == "Dimmed")
+        #expect(StatusText.describe(phase: .blacking, settings: s, pauseRemaining: nil, text: Localizer()) == "Screen black")
+        #expect(StatusText.describe(phase: .black, settings: s, pauseRemaining: nil, text: Localizer()) == "Screen black")
     }
 
     @Test func offStates() {
         var off = s
         off.dimmingEnabled = false
-        #expect(StatusText.describe(phase: .off, settings: off, pauseRemaining: 100) == "Dimming is off")
-        #expect(StatusText.describe(phase: .off, settings: s, pauseRemaining: nil) == "Dimming is off")
-        #expect(StatusText.describe(phase: .off, settings: s, pauseRemaining: .infinity) == "Paused until resumed")
-        #expect(StatusText.describe(phase: .off, settings: s, pauseRemaining: 899) == "Paused for 15 min")
-        #expect(StatusText.describe(phase: .off, settings: s, pauseRemaining: 3) == "Paused for 1 min")
+        #expect(StatusText.describe(phase: .off, settings: off, pauseRemaining: 100, text: Localizer()) == "Dimming is off")
+        #expect(StatusText.describe(phase: .off, settings: s, pauseRemaining: nil, text: Localizer()) == "Dimming is off")
+        #expect(StatusText.describe(phase: .off, settings: s, pauseRemaining: .infinity, text: Localizer()) == "Paused until resumed")
+        #expect(StatusText.describe(phase: .off, settings: s, pauseRemaining: 899, text: Localizer()) == "Paused for 15 min")
+        #expect(StatusText.describe(phase: .off, settings: s, pauseRemaining: 3, text: Localizer()) == "Paused for 1 min")
+    }
+}
+
+struct LocalizerTests {
+    /// A bundle holding a German .lproj, made on the spot.
+    func germanBundle() throws -> Bundle {
+        let root = FileManager.default.temporaryDirectory.appending(path: "Localizer-\(UUID().uuidString)")
+        let lproj = root.appending(path: "de.lproj")
+        try FileManager.default.createDirectory(at: lproj, withIntermediateDirectories: true)
+        let strings = ["Paused for %@": "Pausiert für %@", "%1$lld h %2$lld min": "%2$lld Min. nach %1$lld Std."]
+        try PropertyListEncoder().encode(strings).write(to: lproj.appending(path: "Localizable.strings"))
+        return try #require(Bundle(path: root.path))
+    }
+
+    @Test func usesTheChosenLanguage() throws {
+        let text = Localizer(code: "de", in: try germanBundle())
+        #expect(text("Paused for %@", "x") == "Pausiert für x")
+        #expect(Format(text).duration(5400) == "30 Min. nach 1 Std.", "placeholders can change order")
+        #expect(StatusText.describe(phase: .off, settings: DimSettings(), pauseRemaining: 5400, text: text)
+            == "Pausiert für 30 Min. nach 1 Std.")
+        #expect(Format(text).percent(0.1) == "10\u{a0}%")
+    }
+
+    @Test func missingTextFallsBackToEnglish() throws {
+        #expect(Localizer(code: "de", in: try germanBundle())("Dimmed") == "Dimmed")
+        #expect(Localizer(code: "fr", in: try germanBundle())("Paused for %@", "x") == "Paused for x")
+    }
+
+    @Test func menuLanguages() {
+        #expect(Set(AppLanguage.all.map(\.code)).count == AppLanguage.all.count)
+        #expect(AppLanguage.menuCode(for: "en-GB") == "en")
+        #expect(AppLanguage.menuCode(for: "pt-BR") == "pt-BR")
     }
 }
 

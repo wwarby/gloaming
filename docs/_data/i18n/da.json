@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Gloaming · Lad din Mac arbejde i mørket",
+    "description": "Gratis open source-app til menulinjen på din Mac. Holder din Mac vågen og låst op, mens AI-agenter arbejder, og toner skærmen ud til sort, når du er væk.",
+    "og_description": "Holder din Mac vågen og låst op, mens AI-agenter arbejder, og toner skærmen ud til sort, når du er væk. Gratis og open source.",
+    "image_alt": "Symbolet for Gloaming: en halvmåne over bakker i skumringen"
+  },
+  "nav": {
+    "skip": "Gå til indhold",
+    "language": "Sprog",
+    "footer": "Sidefod"
+  },
+  "hero": {
+    "eyebrow": "En app til menulinjen på din Mac",
+    "tagline": "Lad din Mac arbejde i mørket.",
+    "lede": "Holder din Mac vågen og låst op, så dine AI-agenter kan arbejde videre, og toner skærmen ud til sort, når du er væk.",
+    "download": "Hent til Mac",
+    "source": "Se kildekoden",
+    "note": "Gratis og open source, til macOS 14 eller nyere."
+  },
+  "demo": {
+    "still": "arbejder stadig",
+    "title": "Du går.<br>Arbejdet går videre.",
+    "body": "Agenter, der arbejder længe, går i stå, når en Mac går på vågeblus eller låser. Gloaming holder din vågen og logget ind og skruer så helt ned for skærmen, så den ikke lyser et tomt rum op eller får et stillestående billede brændt fast. Rør ved tastaturet eller pegefeltet, og alt er tilbage med det samme."
+  },
+  "features": {
+    "label": "Funktioner",
+    "awake_title": "Vågen og låst op",
+    "awake_body": "Ingen vågeblus, ingen skærmlås, ingen tabte sessioner. Dine agenter beholder deres terminaler, browsere og logins, så længe de har brug for dem.",
+    "dark_title": "Rigtig mørk",
+    "dark_body": "Gloaming skruer ned for baggrundslyset og skærmens gamma på samme tid, så skærmen bliver helt sort og ikke bare svagt lysende grå.",
+    "agents_title": "Forbliver mørk, mens agenter arbejder",
+    "agents_body": "Gloaming kan kende forskel på en agents klik og tastetryk og dine. Skærmen forbliver derfor slukket, mens agenterne arbejder, og vågner først, når du kommer tilbage.",
+    "screenshots_title": "Skærmbilleder virker stadig",
+    "screenshots_body": "Der ligger ikke noget vindue hen over skærmen, så agenter, der kigger på den, ser stadig præcis det, der er."
+  },
+  "menu": {
+    "title": "Én lille måne.<br>Én menu.",
+    "body": "Intet symbol i Dock og ingen vinduer. Vælg, hvor længe der skal ventes, hvor mørkt det skal være, og hvornår skærmen skal blive helt sort. Sæt den på pause under et møde, eller dæmp skærmen lige nu. Dine indstillinger gemmes, efterhånden som du ændrer dem.",
+    "image_alt": "Menuen i Gloaming: Hold Mac vågen, Dæmp ved inaktivitet, Dæmp efter, Dæmp til, Derefter sort efter, Overgang, Forbliv mørk, mens AI-agenter arbejder, Dæmp nu, Sæt dæmpning på pause, Start ved login, Søg efter opdateringer og Slut Gloaming"
+  },
+  "install": {
+    "title": "Installer",
+    "steps": [
+      "Hent {download}DMG-filen{/a}, åbn den, og træk Gloaming til mappen Programmer.",
+      "Åbn appen. Den er signeret og notariseret af Apple, og der dukker en måne op i menulinjen.",
+      "Tillad <strong>Inputovervågning</strong>, når du bliver spurgt, så skærmen kan forblive mørk, mens agenter arbejder. Uden den vækker ethvert input skærmen."
+    ],
+    "aside": "<strong>Kom du til at slutte den?</strong> Åbn Gloaming fra mappen Programmer eller med Spotlight, så er månen tilbage i menulinjen. Den starter også af sig selv, når du logger ind."
+  },
+  "uninstall": {
+    "title": "Afinstaller",
+    "steps": [
+      "Klik på månen i menulinjen, og vælg <strong>Slut Gloaming</strong>. Skærmens lysstyrke vender tilbage, når appen slutter.",
+      "Træk <strong>Gloaming</strong> fra mappen Programmer til papirkurven. Så forsvinder appen også fra dine loginemner. Hvis den stadig står i Systemindstillinger › Generelt › Loginemner, kan du fjerne den der.",
+      "Hvis du har tilladt Inputovervågning, skal du fjerne Gloaming i Systemindstillinger › Anonymitet &amp; sikkerhed › Inputovervågning.",
+      "Valgfrit: Slet de efterladte indstillinger i {path1}, {path2} og {path3}."
+    ]
+  },
+  "risk": {
+    "title": "Brug på eget ansvar.",
+    "warranty": "Gloaming er et værktøj, jeg har bygget til mig selv og deler, som det er, under MIT-licensen. Der er <strong>ingen garanti og ingen garanteret support</strong>, og appen styrer baggrundslyset via et privat Apple-framework, som en macOS-opdatering kan ødelægge.",
+    "issues": "Har du fundet en fejl eller har et ønske? {issues}Opret et issue på GitHub{/a}. Jeg kigger på dem, så godt jeg kan nå det, men lover ikke, at alle bliver besvaret eller ført ud i livet.",
+    "trust": "En Mac, der er vågen og låst op, kan bruges af alle, der kan komme til den. <strong>Brug kun Gloaming et sted, du er tryg ved.</strong>"
+  },
+  "footer": {
+    "made_by": "Lavet af {author}",
+    "report": "Rapporter et problem",
+    "licence": "MIT-licens",
+    "privacy": "Privatliv"
+  },
+  "notfound": {
+    "title": "Faret vild i mørket",
+    "body": "Der er ikke noget på denne adresse. Måske er siden flyttet, eller måske er linket forkert.",
+    "back": "Tilbage til Gloaming"
+  },
+  "privacy": {
+    "title": "Privatliv",
+    "description": "Hvad Gloamings app og websted indsamler: Appen indsamler intet, og webstedet tæller anonyme besøg, hvilket du kan slå fra.",
+    "app_title": "Appen",
+    "app_body": "Gloaming indsamler intet. Appen sender ingen brugsdata, ingen nedbrudsrapporter og ingen personlige oplysninger nogen steder hen. Det eneste, den henter fra internettet, er opdateringsfeedet på GitHub, når den ser efter en ny version.",
+    "site_title": "Dette websted",
+    "site_what": "For at se, hvordan webstedet bruges, og gøre det bedre tæller et lille script på min egen Cloudflare-konto besøg anonymt. Det registrerer, hvilken side du ser, hvor længe du bliver, og hvor langt du ruller, hvilke links du klikker på (f.eks. download), hvilket websted du kom fra, din browser, dit operativsystem og din skærms størrelsesklasse samt dit omtrentlige område (land, region og by, udledt af din forbindelse).",
+    "site_storage": "Scriptet gemmer intet på din enhed: ingen cookies og ingen lokal lagring. Din IP-adresse bruges kun et øjeblik til at finde det omtrentlige område og skelne én dags besøg fra hinanden, og den gemmes aldrig. Besøg kan ikke kædes sammen fra dag til dag eller med dig, og dataene deles ikke med nogen og bruges ikke til reklamer. De rå hændelser gemmes i tre måneder. Derefter er der kun daglige totaler tilbage.",
+    "site_optout": "Der sendes intet, hvis Global Privacy Control er slået til i din browser. Du kan også stoppe tællingen af denne browser her: {opt_out}Tæl ikke mine besøg{/a}. Har du skiftet mening? {opt_in}Tæl mine besøg igen{/a}. Hvis du fravælger tællingen, gemmer webstedet kun det ene valg i din browser, så det kan huske det.",
+    "site_language": "Hvis du vælger et sprog i menuen, husker webstedet også det valg i din browser og ingen andre steder.",
+    "state_out": "Dine besøg på dette websted tælles ikke.",
+    "state_in": "Dine besøg på dette websted tælles anonymt.",
+    "questions_title": "Spørgsmål",
+    "questions_body": "Opret et issue på {issues}GitHub{/a}.",
+    "updated": "Opdateret 23. december 2026"
+  }
+}

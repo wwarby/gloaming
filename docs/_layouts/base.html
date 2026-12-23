@@ -1,0 +1,63 @@
+{%- include i18n.html -%}
+{%- if page.key == "privacy" -%}{%- capture title -%}{{ t.privacy.title }} · Gloaming{%- endcapture -%}{%- assign desc = t.privacy.description -%}{%- assign og_desc = desc -%}
+{%- elsif page.key == "notfound" -%}{%- capture title -%}{{ t.notfound.title }} · Gloaming{%- endcapture -%}{%- assign desc = t.notfound.body -%}
+{%- else -%}{%- assign title = t.meta.title -%}{%- assign desc = t.meta.description -%}{%- assign og_desc = t.meta.og_description -%}{%- endif -%}
+<!doctype html>
+<html lang="{% if page.lang == 'en' %}en-GB{% else %}{{ lang.hreflang }}{% endif %}" dir="{{ lang.dir }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ desc | escape }}">
+  <meta name="theme-color" content="#0b0a14">
+  {%- if page.key == "notfound" %}
+  <meta name="robots" content="noindex">
+  <meta name="analytics-page" content="not_found">
+  {%- else %}
+  {% include lang-detect.html %}
+  <link rel="canonical" href="{{ site.url }}{{ base }}/{{ page.path_suffix }}">
+  {%- for l in site.data.languages %}
+  <link rel="alternate" hreflang="{{ l.hreflang }}" href="{{ site.url }}{% if l.slug != '' %}/{{ l.slug }}{% endif %}/{{ page.path_suffix }}">
+  {%- endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}/{{ page.path_suffix }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Gloaming">
+  <meta property="og:locale" content="{{ lang.og }}">
+  <meta property="og:title" content="{{ title | escape }}">
+  <meta property="og:description" content="{{ og_desc | escape }}">
+  <meta property="og:image" content="{{ site.url }}/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ t.meta.image_alt | escape }}">
+  <meta property="og:url" content="{{ site.url }}{{ base }}/{{ page.path_suffix }}">
+  <meta name="twitter:card" content="summary_large_image">
+  {%- endif %}
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" href="/img/icon.png" sizes="256x256">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  {%- if page.key == "home" %}
+  {% include structured-data.html %}
+  {%- endif %}
+  <link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site.css?v={{ site.asset_version }}">
+</head>
+<body>
+  {%- if page.key == "home" %}
+  <a class="skip" href="#how">{{ t.nav.skip }}</a>
+  {%- endif %}
+  {%- unless page.key == "notfound" %}
+  <header class="top">{% include lang-menu.html %}</header>
+  {%- endunless %}
+
+{{ content }}
+
+  <footer>
+    <div class="wrap footer-inner">
+      <p data-t="made_by">{{ t.footer.made_by | replace: p_author, a_author }}</p>
+      <nav aria-label="{{ t.nav.footer | escape }}"><a href="{{ site.repo_url }}">GitHub</a><a href="{{ site.repo_url }}/issues" data-t="report">{{ t.footer.report }}</a><a href="{{ site.repo_url }}/blob/main/LICENSE" data-t="licence">{{ t.footer.licence }}</a><a href="{{ base }}/privacy.html" data-t="privacy">{{ t.footer.privacy }}</a></nav>
+    </div>
+  </footer>
+  <script src="/site.js?v={{ site.asset_version }}" defer></script>
+  <script defer src="https://i.wwarby.com/s.js" data-site="gloaming-site"></script>
+</body>
+</html>

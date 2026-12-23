@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Gloaming · Laissez votre Mac travailler dans le noir",
+    "description": "App gratuite et open source pour la barre des menus : elle garde votre Mac éveillé et déverrouillé pour vos agents IA, et éteint l’écran quand vous partez.",
+    "og_description": "Garde votre Mac éveillé et déverrouillé pendant que les agents IA travaillent, et fait passer l’écran au noir en fondu quand vous n’êtes pas là. Gratuit et open source.",
+    "image_alt": "L’icône de Gloaming : un croissant de lune au-dessus de collines au crépuscule"
+  },
+  "nav": {
+    "skip": "Aller au contenu",
+    "language": "Langue",
+    "footer": "Pied de page"
+  },
+  "hero": {
+    "eyebrow": "Une app pour la barre des menus du Mac",
+    "tagline": "Laissez votre Mac travailler dans le noir.",
+    "lede": "Garde votre Mac éveillé et déverrouillé pour que vos agents IA poursuivent leur travail, et fait passer l’écran au noir en fondu quand vous n’êtes pas là.",
+    "download": "Télécharger pour Mac",
+    "source": "Voir le code source",
+    "note": "Gratuit et open source, pour macOS 14 ou version ultérieure."
+  },
+  "demo": {
+    "still": "toujours au travail",
+    "title": "Vous partez.<br>Pas le travail.",
+    "body": "Les longues tâches confiées aux agents s’interrompent dès qu’un Mac se met en veille ou se verrouille. Gloaming garde le vôtre éveillé, session ouverte, puis baisse complètement la luminosité : plus d’écran qui éclaire une pièce vide, plus d’image fixe qui finit par marquer la dalle. Effleurez le clavier ou le trackpad, et tout réapparaît aussitôt."
+  },
+  "features": {
+    "label": "Fonctionnalités",
+    "awake_title": "Éveillé et déverrouillé",
+    "awake_body": "Pas de mise en veille, pas de verrouillage, pas de session perdue. Vos agents conservent leurs terminaux, leurs navigateurs et leurs connexions aussi longtemps qu’il le faut.",
+    "dark_title": "Vraiment noir",
+    "dark_body": "Gloaming baisse à la fois le rétroéclairage et le gamma de l’écran. La dalle devient donc réellement noire, et non d’un gris terne et luisant.",
+    "agents_title": "Dans le noir pendant que les agents travaillent",
+    "agents_body": "Gloaming distingue les clics et les frappes d’un agent des vôtres. L’écran reste donc éteint pendant qu’ils travaillent, et ne se rallume qu’à votre retour.",
+    "screenshots_title": "Les captures d’écran fonctionnent toujours",
+    "screenshots_body": "Aucune fenêtre ne vient recouvrir l’écran : les agents qui le regardent voient toujours exactement ce qui s’y trouve."
+  },
+  "menu": {
+    "title": "Une petite lune.<br>Un seul menu.",
+    "body": "Pas d’icône dans le Dock, pas de fenêtre. Choisissez le délai d’attente, le niveau d’assombrissement et le moment du passage au noir complet, faites une pause le temps d’une réunion ou assombrissez l’écran tout de suite. Chaque réglage est enregistré dès que vous le modifiez.",
+    "image_alt": "Le menu de Gloaming : Garder le Mac éveillé, Assombrir en cas d’inactivité, Assombrir après, Assombrir à, Puis noir après, Fondu, Rester sombre quand les agents IA travaillent, Assombrir maintenant, Suspendre l’assombrissement, Ouvrir avec la session, Rechercher les mises à jour et Quitter Gloaming"
+  },
+  "install": {
+    "title": "Installation",
+    "steps": [
+      "Téléchargez le {download}DMG{/a}, ouvrez-le et faites glisser Gloaming dans le dossier Applications.",
+      "Ouvrez l’app. Elle est signée et notarisée par Apple, et une lune apparaît dans la barre des menus.",
+      "Autorisez la <strong>Surveillance de l’entrée</strong> lorsque macOS vous le demande, pour que l’écran puisse rester noir pendant que les agents travaillent. Sans elle, la moindre action au clavier ou à la souris rallume l’écran."
+    ],
+    "aside": "<strong>Vous avez quitté l’app par erreur ?</strong> Ouvrez Gloaming depuis le dossier Applications ou avec Spotlight, et la lune retrouve sa place dans la barre des menus. L’app s’ouvre aussi toute seule au démarrage de votre session."
+  },
+  "uninstall": {
+    "title": "Désinstallation",
+    "steps": [
+      "Cliquez sur la lune dans la barre des menus et choisissez <strong>Quitter Gloaming</strong>. L’écran retrouve alors sa luminosité.",
+      "Faites glisser <strong>Gloaming</strong> du dossier Applications vers la corbeille. L’app disparaît ainsi des éléments ouverts avec votre session. Si elle figure encore dans Réglages Système › Général › Ouverture, supprimez-la de la liste.",
+      "Si vous aviez autorisé la surveillance de l’entrée, supprimez Gloaming dans Réglages Système › Confidentialité et sécurité › Surveillance de l’entrée.",
+      "Facultatif : supprimez les réglages restants dans {path1}, {path2} et {path3}."
+    ]
+  },
+  "risk": {
+    "title": "À utiliser à vos risques et périls.",
+    "warranty": "Gloaming est un outil que j’ai créé pour mon propre usage et que je partage tel quel, sous licence MIT. Il est fourni <strong>sans garantie ni assistance assurée</strong>, et il contrôle le rétroéclairage par l’intermédiaire d’un framework privé d’Apple qu’une mise à jour de macOS pourrait rendre inutilisable.",
+    "issues": "Un bug à signaler, une idée à proposer ? {issues}Ouvrez un ticket sur GitHub{/a}. Je lis les tickets dans la mesure du possible, sans pouvoir promettre une réponse ou une suite à chacun.",
+    "trust": "Un Mac éveillé et déverrouillé est à la portée de quiconque peut s’en approcher. <strong>N’utilisez Gloaming que dans un lieu de confiance.</strong>"
+  },
+  "footer": {
+    "made_by": "Créé par {author}",
+    "report": "Signaler un problème",
+    "licence": "Licence MIT",
+    "privacy": "Confidentialité"
+  },
+  "notfound": {
+    "title": "Perdu dans le noir",
+    "body": "Il n’y a rien à cette adresse. La page a peut-être été déplacée, ou le lien est incorrect.",
+    "back": "Revenir à Gloaming"
+  },
+  "privacy": {
+    "title": "Confidentialité",
+    "description": "Ce que recueillent l’app et le site de Gloaming : l’app, rien du tout ; le site compte les visites de façon anonyme, et vous pouvez refuser.",
+    "app_title": "L’app",
+    "app_body": "Gloaming ne recueille rien. L’app n’envoie nulle part ni statistiques, ni rapports de plantage, ni données personnelles. La seule chose qu’elle récupère sur Internet est le flux des mises à jour sur GitHub, lorsqu’elle recherche une nouvelle version.",
+    "site_title": "Ce site",
+    "site_what": "Pour comprendre comment le site est utilisé et l’améliorer, un petit script compte les visites de façon anonyme sur mon propre compte Cloudflare. Il enregistre la page consultée, le temps que vous y passez et jusqu’où vous la faites défiler, les liens sur lesquels vous cliquez (comme le téléchargement), le site d’où vous venez, votre navigateur, votre système d’exploitation et la catégorie de taille de votre écran, ainsi que votre zone approximative (pays, région et ville, déduits de votre connexion).",
+    "site_storage": "Le script ne stocke rien sur votre appareil : ni cookies, ni stockage local. Votre adresse IP ne sert qu’un instant, pour déterminer cette zone approximative et distinguer les visites d’une même journée ; elle n’est jamais conservée. Les visites ne peuvent être reliées ni d’un jour à l’autre, ni à vous, et les données ne sont ni partagées, ni utilisées à des fins publicitaires. Les événements bruts sont conservés trois mois ; il ne reste ensuite que des totaux quotidiens.",
+    "site_optout": "Rien n’est envoyé si Global Privacy Control est activé dans votre navigateur. Vous pouvez aussi demander ici que ce navigateur ne soit plus compté : {opt_out}ne pas compter mes visites{/a}. Vous avez changé d’avis ? {opt_in}Compter à nouveau mes visites{/a}. Si vous refusez, le site conserve ce seul choix dans votre navigateur, pour s’en souvenir.",
+    "site_language": "Si vous choisissez une langue dans le menu, le site retient aussi ce choix dans votre navigateur, et nulle part ailleurs.",
+    "state_out": "Vos visites sur ce site ne sont pas comptées.",
+    "state_in": "Vos visites sur ce site sont comptées de façon anonyme.",
+    "questions_title": "Questions",
+    "questions_body": "Ouvrez un ticket sur {issues}GitHub{/a}.",
+    "updated": "Mis à jour le 23 décembre 2026"
+  }
+}

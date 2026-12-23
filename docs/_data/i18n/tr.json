@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Gloaming · Bırakın Mac’iniz karanlıkta çalışsın",
+    "description": "Gloaming, Mac için ücretsiz ve açık kaynaklı bir menü çubuğu uygulaması. Yapay zeka ajanları çalışırken Mac’inizi uyanık tutar, siz yokken ekranı karartır.",
+    "og_description": "Yapay zeka ajanları çalışırken Mac’inizi uyanık ve kilitsiz tutar, siz yokken ekranı yavaşça tamamen karartır. Ücretsiz ve açık kaynaklı.",
+    "image_alt": "Gloaming simgesi: alacakaranlıkta tepelerin üzerinde bir hilal"
+  },
+  "nav": {
+    "skip": "İçeriğe geç",
+    "language": "Dil",
+    "footer": "Alt bilgi"
+  },
+  "hero": {
+    "eyebrow": "Mac için bir menü çubuğu uygulaması",
+    "tagline": "Bırakın Mac’iniz karanlıkta çalışsın.",
+    "lede": "Yapay zeka ajanlarınız işine devam edebilsin diye Mac’inizi uyanık ve kilitsiz tutar, siz yokken ekranı yavaşça tamamen karartır.",
+    "download": "Mac için indir",
+    "source": "Kaynak kodunu gör",
+    "note": "Ücretsiz ve açık kaynaklı. macOS 14 veya sonrası için."
+  },
+  "demo": {
+    "still": "hâlâ çalışıyor",
+    "title": "Siz gidersiniz.<br>İş devam eder.",
+    "body": "Mac uykuya daldığında veya kilitlendiğinde ajanların uzun süren işleri yarıda kalır. Gloaming, Mac’inizi uyanık ve oturumunuzu açık tutar, ardından ekranı tamamen kısar. Böylece ekran boş bir odayı aydınlatmaz, sabit bir görüntü de panelde iz bırakmaz. Klavyeye veya izleme dörtgenine dokunduğunuz anda her şey geri gelir."
+  },
+  "features": {
+    "label": "Özellikler",
+    "awake_title": "Uyanık ve kilitsiz",
+    "awake_body": "Uyku yok, ekran kilidi yok, kaybolan oturum yok. Ajanlarınız terminallerini, tarayıcılarını ve açık oturumlarını ihtiyaç duydukları sürece korur.",
+    "dark_title": "Gerçekten karanlık",
+    "dark_body": "Gloaming, arka ışığı ve ekran gamasını birlikte düşürür. Ekran soluk, ışıldayan bir griye değil, gerçek siyaha döner.",
+    "agents_title": "Ajanlar çalışırken karanlık kalır",
+    "agents_body": "Bir ajanın tıklamalarını ve tuş vuruşlarını sizinkilerden ayırt eder. Ekran onlar çalışırken kapalı kalır, yalnızca siz döndüğünüzde açılır.",
+    "screenshots_title": "Ekran görüntüleri çalışmaya devam eder",
+    "screenshots_body": "Ekranın üzerini örten bir pencere yoktur. Ekranınıza bakan ajanlar orada ne varsa aynen görmeye devam eder."
+  },
+  "menu": {
+    "title": "Minik bir ay.<br>Tek bir menü.",
+    "body": "Dock’ta simge yok, pencere yok. Ne kadar bekleneceğini, ekranın ne kadar kararacağını ve ne zaman tamamen siyah olacağını seçin. Toplantı için duraklatın veya ekranı hemen karartın. Ayarlar siz değiştirdikçe kaydedilir.",
+    "image_alt": "Gloaming menüsü: Mac’i Uyanık Tut, Boştayken Karart, Karartma Gecikmesi, Karartma Parlaklığı, Tam Siyaha Geçiş, Geçiş Süresi, Ajanlar Çalışırken Karanlık Kal, Şimdi Karart, Karartmayı Duraklat, Oturum Açılınca Başlat, Güncellemeleri Denetle ve Gloaming’den Çık"
+  },
+  "install": {
+    "title": "Yükleme",
+    "steps": [
+      "{download}DMG dosyasını{/a} indirin, açın ve Gloaming’i Uygulamalar klasörüne sürükleyin.",
+      "Uygulamayı açın. İmzalıdır ve Apple’ın noter onayından geçmiştir. Menü çubuğunda bir ay belirir.",
+      "Sorulduğunda <strong>Giriş İzleme</strong> izni verin ki ekran ajanlar çalışırken karanlık kalabilsin. Bu izin olmazsa her tıklama veya tuş ekranı uyandırır."
+    ],
+    "aside": "<strong>Yanlışlıkla mı çıktınız?</strong> Gloaming’i Uygulamalar klasöründen veya Spotlight’tan açın, ay menü çubuğuna geri döner. Oturum açtığınızda kendiliğinden de başlar."
+  },
+  "uninstall": {
+    "title": "Kaldırma",
+    "steps": [
+      "Menü çubuğundaki aya tıklayın ve <strong>Gloaming’den Çık</strong> komutunu seçin. Uygulama kapanırken ekran parlaklığınız geri gelir.",
+      "<strong>Gloaming</strong> uygulamasını Uygulamalar klasöründen Çöp Sepeti’ne sürükleyin. Bu, onu giriş öğelerinizden de kaldırır. Sistem Ayarları › Genel › Giriş Öğeleri bölümünde hâlâ görünüyorsa oradan kaldırın.",
+      "Giriş İzleme izni verdiyseniz Gloaming’i Sistem Ayarları › Gizlilik ve Güvenlik › Giriş İzleme bölümünden kaldırın.",
+      "İsteğe bağlı olarak geride kalan ayarları silin: {path1}, {path2} ve {path3}."
+    ]
+  },
+  "risk": {
+    "title": "Kullanım riski size aittir.",
+    "warranty": "Gloaming, kendi kullanımım için yaptığım ve MIT lisansıyla olduğu gibi paylaştığım bir araç. <strong>Garantisi yok, destek sözü de yok.</strong> Ayrıca arka ışığı Apple’ın özel bir framework’ü üzerinden denetliyor. Bir macOS güncellemesi bunu bozabilir.",
+    "issues": "Hata mı buldunuz, bir isteğiniz mi var? {issues}GitHub’da issue açın{/a}. Elimden geldiğince bakarım ama hepsini yanıtlayacağıma veya gereğini yapacağıma söz veremem.",
+    "trust": "Uyanık ve kilitsiz bir Mac’i, ona ulaşabilen herkes kullanabilir. <strong>Gloaming’i yalnızca güvendiğiniz bir yerde çalıştırın.</strong>"
+  },
+  "footer": {
+    "made_by": "Geliştiren: {author}",
+    "report": "Sorun bildir",
+    "licence": "MIT lisansı",
+    "privacy": "Gizlilik"
+  },
+  "notfound": {
+    "title": "Karanlıkta kayboldunuz",
+    "body": "Bu adreste bir şey yok. Sayfa taşınmış veya bağlantı yanlış olabilir.",
+    "back": "Gloaming’e dön"
+  },
+  "privacy": {
+    "title": "Gizlilik",
+    "description": "Gloaming uygulaması ve web sitesi neleri toplar: Uygulama hiçbir şey toplamaz, site ise ziyaretleri anonim olarak sayar ve bunu kapatabilirsiniz.",
+    "app_title": "Uygulama",
+    "app_body": "Gloaming hiçbir şey toplamaz. Hiçbir yere analiz verisi, çökme raporu veya kişisel veri göndermez. İnternetten aldığı tek şey, yeni sürüm olup olmadığını denetlerken GitHub’dan okuduğu güncelleme akışıdır.",
+    "site_title": "Bu web sitesi",
+    "site_what": "Sitenin nasıl kullanıldığını görmek ve onu geliştirmek için, kendi Cloudflare hesabımdaki küçük bir betik ziyaretleri anonim olarak sayar. Baktığınız sayfayı, ne kadar kaldığınızı ve ne kadar aşağı kaydırdığınızı, tıkladığınız bağlantıları (örneğin indirme), sizi yönlendiren siteyi, tarayıcınızı, işletim sisteminizi ve ekran boyutu sınıfınızı, bir de yaklaşık konumunuzu (bağlantınızdan çıkarılan ülke, bölge ve şehir) kaydeder.",
+    "site_storage": "Betik cihazınızda hiçbir şey saklamaz: Çerez de yoktur, yerel depolama da. IP adresiniz yalnızca bir anlığına, bu yaklaşık konumu bulmak ve aynı günün ziyaretlerini birbirinden ayırmak için kullanılır, asla saklanmaz. Ziyaretler günler arasında birbiriyle veya sizinle ilişkilendirilemez. Veriler kimseyle paylaşılmaz, reklam için kullanılmaz. Ham olaylar üç ay tutulur, sonrasında yalnızca günlük toplamlar kalır.",
+    "site_optout": "Tarayıcınızda Global Privacy Control açıksa hiçbir şey gönderilmez. Bu tarayıcının sayılmasını buradan da durdurabilirsiniz: {opt_out}ziyaretlerimi sayma{/a}. Fikrinizi mi değiştirdiniz? {opt_in}Ziyaretlerimi yeniden say{/a}. Sayımdan çıkarsanız site, hatırlayabilmek için tarayıcınızda yalnızca bu tercihi saklar.",
+    "site_language": "Menüden bir dil seçerseniz site bu tercihi de tarayıcınızda hatırlar, başka hiçbir yerde saklamaz.",
+    "state_out": "Bu siteye yaptığınız ziyaretler sayılmıyor.",
+    "state_in": "Bu siteye yaptığınız ziyaretler anonim olarak sayılıyor.",
+    "questions_title": "Sorular",
+    "questions_body": "{issues}GitHub{/a}’da issue açın.",
+    "updated": "Güncelleme: 23 Aralık 2026"
+  }
+}

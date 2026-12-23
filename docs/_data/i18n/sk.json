@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Gloaming · Nechajte Mac pracovať potme",
+    "description": "Bezplatná open-source aplikácia do lišty na Macu. Nenechá Mac zaspať ani sa zamknúť, kým pracujú AI agenti, a keď ste preč, plynule stmaví obrazovku do čierna.",
+    "og_description": "Nenechá Mac zaspať ani sa zamknúť, kým pracujú AI agenti, a keď ste preč, plynule stmaví obrazovku do čierna. Bezplatná a open source.",
+    "image_alt": "Ikona aplikácie Gloaming: kosáčik mesiaca nad kopcami za súmraku"
+  },
+  "nav": {
+    "skip": "Prejsť na obsah",
+    "language": "Jazyk",
+    "footer": "Päta stránky"
+  },
+  "hero": {
+    "eyebrow": "Aplikácia do lišty na Macu",
+    "tagline": "Nechajte Mac pracovať potme.",
+    "lede": "Nenechá váš Mac zaspať ani sa zamknúť, aby AI agenti mohli pokračovať v práci, a keď ste preč, plynule stmaví obrazovku do čierna.",
+    "download": "Stiahnuť pre Mac",
+    "source": "Pozrieť zdrojový kód",
+    "note": "Bezplatná a open source, pre macOS 14 alebo novší."
+  },
+  "demo": {
+    "still": "práca beží",
+    "title": "Vy odídete.<br>Práca ide ďalej.",
+    "body": "Dlhé úlohy agentov sa zastavia, keď Mac zaspí alebo sa zamkne. Gloaming nenechá ten váš zaspať ani sa odhlásiť a potom displej úplne zhasne, aby neosvetľoval prázdnu izbu a nevypálil sa doň statický obraz. Dotknite sa klávesnice alebo trackpadu a všetko je hneď späť."
+  },
+  "features": {
+    "label": "Funkcie",
+    "awake_title": "Nespí a nezamkne sa",
+    "awake_body": "Žiadny spánok, žiadne zamykanie obrazovky, žiadne stratené relácie. Agentom zostanú ich terminály, prehliadače aj prihlásenia tak dlho, ako ich potrebujú.",
+    "dark_title": "Naozajstná tma",
+    "dark_body": "Gloaming znižuje podsvietenie aj gamu displeja súčasne, takže obrazovka je skutočne čierna, a nie iba matne žiariaca sivá.",
+    "agents_title": "Tma, kým agenti pracujú",
+    "agents_body": "Gloaming rozozná kliknutia a stlačenia klávesov agenta od vašich. Kým agenti pracujú, obrazovka zostáva tmavá a rozsvieti sa, až keď sa vrátite vy.",
+    "screenshots_title": "Snímky obrazovky fungujú ďalej",
+    "screenshots_body": "Obrazovku neprekrýva žiadne okno, takže agenti, ktorí sa pozerajú na váš displej, stále vidia presne to, čo na ňom je."
+  },
+  "menu": {
+    "title": "Jeden malý mesiac.<br>Jedno menu.",
+    "body": "Žiadna ikona v Docku, žiadne okná. Vyberte, ako dlho sa má čakať, ako veľmi sa má obrazovka stmaviť a kedy má úplne sčernieť. Počas porady stmavovanie pozastavte alebo obrazovku stmavte hneď. Nastavenia sa ukladajú, len čo ich zmeníte.",
+    "image_alt": "Menu aplikácie Gloaming: „Nenechať Mac zaspať“, „Stmaviť pri nečinnosti“, „Stmaviť po“, „Jas po stmavení“, „Potom čierna obrazovka“, „Plynulý prechod“, „Zostať v tme, kým agenti pracujú“, „Stmaviť teraz“, „Pozastaviť stmavovanie“, „Spustiť pri prihlásení“, „Vyhľadať aktualizácie“ a „Ukončiť Gloaming“"
+  },
+  "install": {
+    "title": "Inštalácia",
+    "steps": [
+      "Stiahnite si {download}DMG{/a}, otvorte ho a presuňte Gloaming do priečinka Aplikácie.",
+      "Otvorte aplikáciu. Je podpísaná a notársky overená spoločnosťou Apple a v lište sa objaví mesiac.",
+      "Keď sa zobrazí výzva, povoľte <strong>monitorovanie vstupu</strong>, aby obrazovka mohla zostať tmavá, kým agenti pracujú. Bez tohto povolenia ju rozsvieti akýkoľvek vstup."
+    ],
+    "aside": "<strong>Ukončili ste ju omylom?</strong> Otvorte Gloaming z priečinka Aplikácie alebo cez Spotlight a mesiac sa vráti do lišty. Po prihlásení sa aplikácia spustí aj sama."
+  },
+  "uninstall": {
+    "title": "Odinštalovanie",
+    "steps": [
+      "Kliknite na mesiac v lište a vyberte <strong>Ukončiť Gloaming</strong>. Pri ukončení sa obnoví pôvodný jas obrazovky.",
+      "Presuňte <strong>Gloaming</strong> z priečinka Aplikácie do koša. Tým aplikácia zmizne aj z položiek prihlásenia. Ak je stále uvedená v časti Systémové nastavenia › Všeobecné › Položky prihlásenia, odstráňte ju tam.",
+      "Ak ste povolili monitorovanie vstupu, odstráňte Gloaming v časti Systémové nastavenia › Súkromie a bezpečnosť › Monitorovanie vstupu.",
+      "Voliteľne: vymažte zvyšné súbory s nastaveniami {path1}, {path2} a {path3}."
+    ]
+  },
+  "risk": {
+    "title": "Používajte na vlastné riziko.",
+    "warranty": "Gloaming je nástroj, ktorý vyvíjam pre vlastnú potrebu a zdieľam taký, aký je, pod licenciou MIT. <strong>Neposkytuje sa žiadna záruka ani zaručená podpora</strong> a podsvietenie ovláda cez súkromný framework spoločnosti Apple, ktorý môže po aktualizácii systému macOS prestať fungovať.",
+    "issues": "Našli ste chybu alebo máte návrh? {issues}Založte issue na GitHube{/a}. Hlásenia si prezerám podľa možností, ale nesľubujem, že na každé odpoviem alebo podľa neho niečo urobím.",
+    "trust": "Mac, ktorý nespí a nie je zamknutý, môže použiť každý, kto sa k nemu dostane. <strong>Používajte Gloaming iba na mieste, ktorému dôverujete.</strong>"
+  },
+  "footer": {
+    "made_by": "Autor: {author}",
+    "report": "Nahlásiť problém",
+    "licence": "Licencia MIT",
+    "privacy": "Súkromie"
+  },
+  "notfound": {
+    "title": "Stratení v tme",
+    "body": "Na tejto adrese nič nie je. Stránka sa mohla presunúť alebo je odkaz nesprávny.",
+    "back": "Späť na Gloaming"
+  },
+  "privacy": {
+    "title": "Súkromie",
+    "description": "Čo zhromažďujú aplikácia a web Gloaming: aplikácia vôbec nič a web anonymne počíta návštevy, čo môžete vypnúť.",
+    "app_title": "Aplikácia",
+    "app_body": "Gloaming nezhromažďuje nič. Nikam neposiela analytické údaje, hlásenia o páde ani osobné údaje. Z internetu sťahuje iba zoznam aktualizácií z GitHubu, keď zisťuje, či je k dispozícii nová verzia.",
+    "site_title": "Tento web",
+    "site_what": "Aby bolo vidieť, ako sa web používa, a dal sa zlepšovať, malý skript v mojom vlastnom účte Cloudflare anonymne počíta návštevy. Zaznamenáva, ktorú stránku si prezeráte, ako dlho na nej zostanete a ako ďaleko posuniete, na ktoré odkazy kliknete (napríklad na stiahnutie), z ktorého webu prichádzate, váš prehliadač, operačný systém a veľkostnú kategóriu obrazovky, ako aj približnú polohu (krajinu, región a mesto odvodené z vášho pripojenia).",
+    "site_storage": "Skript na vašom zariadení nič neukladá: žiadne súbory cookie ani údaje v lokálnom úložisku. Vaša IP adresa sa použije iba na okamih, aby sa určila približná poloha a odlíšili sa od seba návštevy v rámci jedného dňa, a nikdy sa neukladá. Návštevy sa nedajú prepojiť medzi rôznymi dňami ani s vami a údaje sa s nikým nezdieľajú ani sa nepoužívajú na reklamu. Jednotlivé udalosti sa uchovávajú tri mesiace, potom zostanú iba denné súčty.",
+    "site_optout": "Ak máte v prehliadači zapnutú funkciu Global Privacy Control, nič sa neodosiela. Počítanie pre tento prehliadač môžete vypnúť aj tu: {opt_out}nepočítať moje návštevy{/a}. Rozmysleli ste si to? {opt_in}Znova počítať moje návštevy{/a}. Ak počítanie vypnete, web si v prehliadači uloží iba túto jednu voľbu, aby si ju zapamätal.",
+    "site_language": "Ak si v menu vyberiete jazyk, web si aj túto voľbu zapamätá vo vašom prehliadači a nikde inde.",
+    "state_out": "Vaše návštevy tohto webu sa nepočítajú.",
+    "state_in": "Vaše návštevy tohto webu sa počítajú anonymne.",
+    "questions_title": "Otázky",
+    "questions_body": "Založte issue na {issues}GitHube{/a}.",
+    "updated": "Aktualizované 23. decembra 2026"
+  }
+}

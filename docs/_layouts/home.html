@@ -1,0 +1,117 @@
+---
+layout: base
+---
+{%- include i18n.html -%}
+  <main>
+    <div class="sky">
+      <div class="stars" id="stars" aria-hidden="true"></div>
+      <section class="hero">
+        <img class="icon" src="/img/icon.webp" alt="" width="148" height="148">
+        <p class="eyebrow">{{ t.hero.eyebrow }}</p>
+        <h1>Gloaming</h1>
+        <p class="tag">{{ t.hero.tagline }}</p>
+        <p class="lede">{{ t.hero.lede }}</p>
+        <div class="cta">
+          <a class="btn btn-main" href="{{ site.download_url }}" data-event="download" data-prop-placement="hero">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>
+            {{ t.hero.download }}
+          </a>
+          <a class="btn btn-ghost" href="{{ site.repo_url }}">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+            {{ t.hero.source }}
+          </a>
+        </div>
+        <p class="note">{{ t.hero.note }}</p>
+        <div class="hills" aria-hidden="true">
+          <svg viewBox="0 0 1440 170" preserveAspectRatio="none">
+            <path d="M0 96C240 44 420 64 640 98s440 58 800-26v98H0Z" fill="#14122a" opacity=".75"/>
+            <path d="M0 128c300-50 560-30 820-2s380 32 620-8v52H0Z" fill="#0b0a14"/>
+          </svg>
+        </div>
+      </section>
+    </div>
+
+    <section class="wrap demo" id="how">
+      <div class="screen" aria-hidden="true" dir="ltr">
+        <div class="menubar">
+          <div class="l"><span></span><span>Terminal</span><span>Shell</span><span>View</span></div>
+          <div class="r">
+            <svg viewBox="0 0 24 24" fill="#fff1d0"><path d="M14.5 2.5a9.5 9.5 0 1 0 7 15.9 8 8 0 0 1-7-15.9z"/></svg>
+            <span>Mon 23:41</span>
+          </div>
+        </div>
+        <div class="term">
+          <p class="dim">$ agent "migrate the test suite"</p>
+          <p style="--t:.8s">Planning 14 steps…</p>
+          <p class="ok" style="--t:1.8s">✓ read 212 files</p>
+          <p class="ok" style="--t:2.8s">✓ updated fixtures</p>
+          <p class="ok" style="--t:3.8s">✓ rewrote 38 tests</p>
+          <p class="acc" style="--t:4.6s">● running the full suite…</p>
+        </div>
+        <div class="shade"></div>
+        <div class="still">{{ t.demo.still }}</div>
+      </div>
+      <div>
+        <h2>{{ t.demo.title }}</h2>
+        <p class="body">{{ t.demo.body }}</p>
+      </div>
+    </section>
+
+    <section class="wrap cards" aria-label="{{ t.features.label | escape }}">
+      <article>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div>
+        <h3>{{ t.features.awake_title }}</h3>
+        <p>{{ t.features.awake_body }}</p>
+      </article>
+      <article>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.5 2.5a9.5 9.5 0 1 0 7 15.9 8 8 0 0 1-7-15.9z"/></svg></div>
+        <h3>{{ t.features.dark_title }}</h3>
+        <p>{{ t.features.dark_body }}</p>
+      </article>
+      <article>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l7 17 2.5-7.5L21 11z"/></svg></div>
+        <h3>{{ t.features.agents_title }}</h3>
+        <p>{{ t.features.agents_body }}</p>
+      </article>
+      <article>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3"/><path d="M8 6l1.5-2h5L16 6"/></svg></div>
+        <h3>{{ t.features.screenshots_title }}</h3>
+        <p>{{ t.features.screenshots_body }}</p>
+      </article>
+    </section>
+
+    <section class="wrap demo menu-shot" id="menu" aria-labelledby="menu-h">
+      <div>
+        <h2 id="menu-h">{{ t.menu.title }}</h2>
+        <p class="body">{{ t.menu.body }}</p>
+      </div>
+      <picture>
+        <source srcset="/img/menu.webp" type="image/webp">
+        <img src="/img/menu.png" width="437" height="529" loading="lazy" decoding="async" alt="{{ t.menu.image_alt | escape }}">
+      </picture>
+    </section>
+
+    <section class="wrap install" id="install">
+      <div>
+        <h2>{{ t.install.title }}</h2>
+        <ol class="steps">
+          {%- for step in t.install.steps %}
+          <li>{{ step | replace: p_download, a_download | replace: a_end, "</a>" }}</li>
+          {%- endfor %}
+        </ol>
+        <p class="aside">{{ t.install.aside }}</p>
+        <h3 class="sub" id="uninstall">{{ t.uninstall.title }}</h3>
+        <ol class="steps">
+          {%- for step in t.uninstall.steps %}
+          <li>{{ step | replace: p_path1, "<code>~/Library/Preferences/com.wwarby.gloaming.plist</code>" | replace: p_path2, "<code>~/Library/Application Support/com.wwarby.gloaming</code>" | replace: p_path3, "<code>~/Library/Caches/com.wwarby.gloaming</code>" }}</li>
+          {%- endfor %}
+        </ol>
+      </div>
+      <div class="caveat">
+        <h2>{{ t.risk.title }}</h2>
+        <p>{{ t.risk.warranty }}</p>
+        <p>{{ t.risk.issues | replace: p_issues, a_issues | replace: a_end, "</a>" }}</p>
+        <p>{{ t.risk.trust }}</p>
+      </div>
+    </section>
+  </main>

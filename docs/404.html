@@ -1,34 +1,42 @@
-<!doctype html>
-<html lang="en-GB">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Not found · Gloaming</title>
-  <meta name="description" content="This page doesn’t exist.">
-  <meta name="theme-color" content="#0b0a14">
-  <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="icon" type="image/png" href="/img/icon.png" sizes="256x256">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <meta name="robots" content="noindex">
-  <meta name="analytics-page" content="not_found">
-  <link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css?v=5">
-</head>
-<body>
+---
+layout: base
+key: notfound
+permalink: /404.html
+---
+{%- include i18n.html -%}
   <main>
     <section class="hero hero-small">
       <img class="icon" src="/img/icon.webp" alt="" width="112" height="112">
-      <h1>Lost in the dark</h1>
-      <p class="lede">There's nothing at this address. It may have moved, or the link may be wrong.</p>
-      <div class="cta"><a class="btn btn-main" href="/">Back to Gloaming</a></div>
+      <h1 data-t="title">{{ t.notfound.title }}</h1>
+      <p class="lede" data-t="body">{{ t.notfound.body }}</p>
+      <div class="cta"><a class="btn btn-main" href="/" data-t="back">{{ t.notfound.back }}</a></div>
     </section>
   </main>
-  <footer>
-    <div class="wrap footer-inner">
-      <p>Made by <a href="https://wwarby.com">William Warby</a></p>
-      <nav aria-label="Footer"><a href="https://github.com/wwarby/gloaming">GitHub</a><a href="https://github.com/wwarby/gloaming/issues">Report an issue</a><a href="https://github.com/wwarby/gloaming/blob/main/LICENSE">MIT licence</a><a href="/privacy.html">Privacy</a></nav>
-    </div>
-  </footer>
-  <script defer src="https://i.wwarby.com/s.js" data-site="gloaming-site"></script>
-</body>
-</html>
+  <script type="application/json" id="i18n">{
+    {%- for l in site.data.languages %}{% assign x = site.data.i18n[l.code] %}
+    {{ l.code | jsonify }}: { "slug": {{ l.slug | jsonify }}, "lang": {{ l.hreflang | jsonify }}, "dir": {{ l.dir | jsonify }}, "title": {{ x.notfound.title | jsonify }}, "body": {{ x.notfound.body | jsonify }}, "back": {{ x.notfound.back | jsonify }}, "made_by": {{ x.footer.made_by | replace: p_author, a_author | jsonify }}, "report": {{ x.footer.report | jsonify }}, "licence": {{ x.footer.licence | jsonify }}, "privacy": {{ x.footer.privacy | jsonify }} }{% unless forloop.last %},{% endunless %}
+    {%- endfor %}
+  }</script>
+  <script>
+  // One 404 page serves every address: show it in the language of the address,
+  // else the one chosen from the menu, else the browser's.
+  (function () {
+    try {
+{% include lang-pick.js %}
+      var code = langs[slugs.indexOf(location.pathname.split('/')[1] || '-')] || saved() || preferred();
+      if (!code || code === 'en') return;
+      var all = JSON.parse(document.getElementById('i18n').textContent), x = all[code], root = document.documentElement;
+      root.lang = x.lang; root.dir = x.dir;
+      document.title = x.title + ' · Gloaming';
+      function apply() {
+        document.querySelectorAll('[data-t]').forEach(function (el) {
+          el.innerHTML = x[el.dataset.t];
+          if (el.dataset.t === 'back') el.href = '/' + x.slug + '/';
+          if (el.dataset.t === 'privacy') el.href = '/' + x.slug + '/privacy.html';
+        });
+      }
+      apply();
+      document.addEventListener('DOMContentLoaded', apply);
+    } catch (e) { /* stay in English */ }
+  })();
+  </script>

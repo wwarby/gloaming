@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Gloaming · Neka vaš Mac radi u mraku",
+    "description": "Besplatna aplikacija otvorenog koda za traku s izbornicima na Macu. Drži Mac budnim i otključanim dok AI agenti rade i zatamnjuje zaslon do crnog kad vas nema.",
+    "og_description": "Drži vaš Mac budnim i otključanim dok AI agenti rade te postupno gasi zaslon kad vas nema. Besplatno i otvorenog koda.",
+    "image_alt": "Ikona aplikacije Gloaming: mladi mjesec iznad brežuljaka u sumrak"
+  },
+  "nav": {
+    "skip": "Prijeđi na sadržaj",
+    "language": "Jezik",
+    "footer": "Podnožje"
+  },
+  "hero": {
+    "eyebrow": "Aplikacija za traku s izbornicima na Macu",
+    "tagline": "Neka vaš Mac radi u mraku.",
+    "lede": "Drži vaš Mac budnim i otključanim kako bi AI agenti mogli nastaviti s poslom, a zaslon postupno zatamnjuje do crnog kad vas nema.",
+    "download": "Preuzmi za Mac",
+    "source": "Pogledaj izvorni kod",
+    "note": "Besplatno i otvorenog koda, za macOS 14 ili noviji."
+  },
+  "demo": {
+    "still": "posao traje",
+    "title": "Vi odete.<br>Posao ide dalje.",
+    "body": "Dugi zadaci agenata zapnu kad Mac prijeđe u mirovanje ili se zaključa. Gloaming vaš drži budnim i prijavljenim, a zatim potpuno gasi zaslon da ne osvjetljava praznu sobu i da se u njega ne utisne nepomična slika. Dodirnite tipkovnicu ili trackpad i sve se odmah vraća."
+  },
+  "features": {
+    "label": "Značajke",
+    "awake_title": "Budan i otključan",
+    "awake_body": "Bez mirovanja, bez zaključavanja zaslona, bez izgubljenih sesija. Agenti zadržavaju svoje terminale, preglednike i prijave dokle god su im potrebni.",
+    "dark_title": "Doista mračno",
+    "dark_body": "Gloaming istodobno smanjuje pozadinsko osvjetljenje i gamu zaslona, pa zaslon postaje stvarno crn, a ne tamnosiv zaslon koji i dalje svijetli.",
+    "agents_title": "Mrak dok agenti rade",
+    "agents_body": "Gloaming razlikuje agentove klikove i pritiske tipki od vaših. Zaslon ostaje ugašen dok agenti rade i pali se tek kad se vi vratite.",
+    "screenshots_title": "Snimke zaslona i dalje rade",
+    "screenshots_body": "Preko zaslona ne stoji nikakav prozor, pa agenti koji gledaju vaš zaslon i dalje vide točno ono što je na njemu."
+  },
+  "menu": {
+    "title": "Jedan mali mjesec.<br>Jedan izbornik.",
+    "body": "Bez ikone u Docku i bez prozora. Odaberite koliko treba čekati, koliko zatamniti zaslon i kad ga potpuno zacrniti. Pauzirajte zatamnjivanje tijekom sastanka ili odmah zatamnite zaslon. Postavke se spremaju čim ih promijenite.",
+    "image_alt": "Izbornik aplikacije Gloaming: „Drži Mac budnim”, „Zatamni pri neaktivnosti”, „Zatamni nakon”, „Svjetlina pri zatamnjenju”, „Zatim crni zaslon”, „Postupni prijelaz”, „Ostani u mraku dok agenti rade”, „Zatamni odmah”, „Pauziraj zatamnjivanje”, „Pokreni pri prijavi”, „Potraži ažuriranja” i „Zatvori Gloaming”"
+  },
+  "install": {
+    "title": "Instalacija",
+    "steps": [
+      "Preuzmite {download}DMG{/a}, otvorite ga i povucite Gloaming u mapu Aplikacije.",
+      "Otvorite aplikaciju. Potpisana je i Apple ju je ovjerio, a u traci s izbornicima pojavljuje se mjesec.",
+      "Kad se pojavi upit, dopustite <strong>praćenje unosa</strong> kako bi zaslon ostao taman dok agenti rade. Bez tog dopuštenja svaki unos pali zaslon."
+    ],
+    "aside": "<strong>Slučajno ste je zatvorili?</strong> Otvorite Gloaming iz mape Aplikacije ili putem Spotlighta i mjesec će se vratiti u traku s izbornicima. Aplikacija se i sama pokreće kad se prijavite."
+  },
+  "uninstall": {
+    "title": "Deinstalacija",
+    "steps": [
+      "Kliknite mjesec u traci s izbornicima i odaberite <strong>Zatvori Gloaming</strong>. Pri zatvaranju se vraća prijašnja svjetlina zaslona.",
+      "Povucite <strong>Gloaming</strong> iz mape Aplikacije u Smeće. Time se aplikacija uklanja i iz stavki prijave. Ako je i dalje navedena u Postavke sustava › Općenito › Stavke prijave, uklonite je ondje.",
+      "Ako ste dopustili praćenje unosa, uklonite Gloaming iz Postavke sustava › Privatnost i sigurnost › Praćenje unosa.",
+      "Po želji: izbrišite preostale datoteke s postavkama {path1}, {path2} i {path3}."
+    ]
+  },
+  "risk": {
+    "title": "Koristite na vlastitu odgovornost.",
+    "warranty": "Gloaming je alat koji izrađujem za vlastite potrebe i dijelim takav kakav jest, pod licencom MIT. <strong>Nema jamstva ni zajamčene podrške</strong>, a pozadinskim osvjetljenjem upravlja putem privatnog Appleova okvira koji bi neko ažuriranje sustava macOS moglo pokvariti.",
+    "issues": "Pronašli ste grešku ili imate prijedlog? {issues}Otvorite issue na GitHubu{/a}. Prijave pregledavam koliko stignem, ali ne obećavam da ću na svaku odgovoriti ili nešto poduzeti.",
+    "trust": "Budnim i otključanim Macom može se poslužiti svatko tko do njega dođe. <strong>Koristite Gloaming samo na mjestu kojem vjerujete.</strong>"
+  },
+  "footer": {
+    "made_by": "Autor: {author}",
+    "report": "Prijavi problem",
+    "licence": "Licenca MIT",
+    "privacy": "Privatnost"
+  },
+  "notfound": {
+    "title": "Izgubljeni u mraku",
+    "body": "Na ovoj adresi nema ničega. Možda je stranica premještena ili poveznica nije ispravna.",
+    "back": "Natrag na Gloaming"
+  },
+  "privacy": {
+    "title": "Privatnost",
+    "description": "Što prikupljaju aplikacija i web-stranica Gloaming: aplikacija ništa, a stranica anonimno broji posjete, što možete isključiti.",
+    "app_title": "Aplikacija",
+    "app_body": "Gloaming ne prikuplja ništa. Nikamo ne šalje ni analitiku, ni izvješća o rušenju, ni osobne podatke. S interneta preuzima samo popis ažuriranja s GitHuba, kad provjerava postoji li nova verzija.",
+    "site_title": "Ova web-stranica",
+    "site_what": "Da bi se vidjelo kako se stranica koristi i da bi se mogla poboljšati, mala skripta na mojem Cloudflare računu anonimno broji posjete. Bilježi koju stranicu gledate, koliko se zadržavate i dokle pomičete prikaz, koje poveznice klikate (primjerice za preuzimanje), s koje stranice dolazite, vaš preglednik, operativni sustav i kategoriju veličine zaslona te približnu lokaciju (državu, regiju i grad, utvrđene na temelju vaše veze).",
+    "site_storage": "Skripta ništa ne pohranjuje na vaš uređaj: ni kolačiće, ni podatke u lokalnu pohranu. Vaša IP adresa koristi se samo na trenutak, kako bi se utvrdila približna lokacija i razlikovali posjeti u istom danu, i nikad se ne pohranjuje. Posjeti se ne mogu povezati između različitih dana ni s vama, a podaci se ni s kim ne dijele i ne koriste za oglašavanje. Pojedinačni događaji čuvaju se tri mjeseca, a nakon toga ostaju samo dnevni zbrojevi.",
+    "site_optout": "Ako je u vašem pregledniku uključen Global Privacy Control, ništa se ne šalje. Brojanje za ovaj preglednik možete isključiti i ovdje: {opt_out}ne broji moje posjete{/a}. Predomislili ste se? {opt_in}Ponovno broji moje posjete{/a}. Ako isključite brojanje, stranica u pregledniku čuva samo taj jedan odabir kako bi ga zapamtila.",
+    "site_language": "Ako u izborniku odaberete jezik, stranica i taj odabir pamti u vašem pregledniku i nigdje drugdje.",
+    "state_out": "Vaši posjeti ovoj stranici ne broje se.",
+    "state_in": "Vaši posjeti ovoj stranici broje se anonimno.",
+    "questions_title": "Pitanja",
+    "questions_body": "Otvorite issue na {issues}GitHubu{/a}.",
+    "updated": "Ažurirano 23. prosinca 2026."
+  }
+}

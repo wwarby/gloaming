@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Gloaming · Tegul jūsų „Mac“ dirba tamsoje",
+    "description": "Nemokama atvirojo kodo „Mac“ meniu juostos programa: neleidžia kompiuteriui užmigti ar užsirakinti, kol dirba DI agentai, ir užtemdo ekraną, kai jūsų nėra.",
+    "og_description": "Neleidžia „Mac“ užmigti ar užsirakinti, kol dirba DI agentai, ir palengva užtemdo ekraną iki juodumos, kai jūsų nėra. Nemokama ir atvirojo kodo.",
+    "image_alt": "„Gloaming“ piktograma: mėnulio pjautuvas virš kalvų sutemose"
+  },
+  "nav": {
+    "skip": "Pereiti prie turinio",
+    "language": "Kalba",
+    "footer": "Poraštė"
+  },
+  "hero": {
+    "eyebrow": "„Mac“ meniu juostos programa",
+    "tagline": "Tegul jūsų „Mac“ dirba tamsoje.",
+    "lede": "Neleidžia „Mac“ užmigti ar užsirakinti, kad jūsų DI agentai galėtų dirbti toliau, ir palengva užtemdo ekraną iki juodumos, kai jūsų nėra.",
+    "download": "Atsisiųsti „Mac“ versiją",
+    "source": "Žiūrėti pirminį kodą",
+    "note": "Nemokama ir atvirojo kodo, skirta „macOS“ 14 ar naujesnei versijai."
+  },
+  "demo": {
+    "still": "vis dar dirba",
+    "title": "Jūs išeinate.<br>Darbas tęsiasi.",
+    "body": "Ilgos agentų užduotys sustoja, kai „Mac“ užmiega arba užsirakina. „Gloaming“ neleidžia jam užmigti ir palieka jus prisijungusius, o tada visiškai užtemdo ekraną, kad jis neapšviestų tuščio kambario ir jame neįsidegtų nejudantis vaizdas. Palieskite klaviatūrą ar jutiklinį kilimėlį, ir viskas iškart sugrįžta."
+  },
+  "features": {
+    "label": "Funkcijos",
+    "awake_title": "Nemiega ir neužsirakina",
+    "awake_body": "Jokio miego režimo, jokio ekrano užrakto, jokių nutrūkusių seansų. Jūsų agentai išlaiko terminalus, naršykles ir prisijungimus tiek, kiek jiems reikia.",
+    "dark_title": "Tikrai tamsu",
+    "dark_body": "„Gloaming“ kartu mažina ekrano foninį apšvietimą ir gamą, todėl ekranas tampa iš tiesų juodas, o ne blankiai švytintis pilkas.",
+    "agents_title": "Tamsu, kol dirba agentai",
+    "agents_body": "Programa atskiria agento spustelėjimus ir klavišų paspaudimus nuo jūsų, todėl jiems dirbant ekranas lieka tamsus ir nušvinta tik jums grįžus.",
+    "screenshots_title": "Ekrano kopijos vis tiek veikia",
+    "screenshots_body": "Ekrano neuždengia joks langas, todėl į jį žiūrintys agentai ir toliau mato tiksliai tai, kas jame yra."
+  },
+  "menu": {
+    "title": "Vienas mažas mėnulis.<br>Vienas meniu.",
+    "body": "Jokios piktogramos „Dock“ juostoje ir jokių langų. Pasirinkite, kiek laukti, kiek pritemdyti ir kada ekranui visai pajuoduoti, pristabdykite pritemdymą per susitikimą arba pritemdykite ekraną iš karto. Pakeitimai įrašomi iškart.",
+    "image_alt": "„Gloaming“ meniu: Neleisti „Mac“ užmigti, Pritemdyti, kai nenaudojama, Pritemdyti po, Pritemdyti iki, Tada juodas ekranas po, Perėjimo trukmė, Likti tamsoje, kol dirba DI agentai, Pritemdyti dabar, Pristabdyti pritemdymą, Paleisti prisijungus, Tikrinti, ar yra naujinių, ir Baigti „Gloaming“ darbą"
+  },
+  "install": {
+    "title": "Įdiegimas",
+    "steps": [
+      "Atsisiųskite {download}DMG failą{/a}, atidarykite jį ir nutempkite „Gloaming“ į programų aplanką (Applications).",
+      "Atidarykite programą. Ji pasirašyta ir „Apple“ patvirtinta (notarized), o meniu juostoje pasirodys mėnulis.",
+      "Paprašyti leiskite <strong>įvesties stebėjimą (Input Monitoring)</strong>, kad ekranas galėtų likti tamsus, kol dirba agentai. Be šio leidimo ekraną pažadins bet koks spustelėjimas ar klavišas."
+    ],
+    "aside": "<strong>Netyčia išjungėte?</strong> Atidarykite „Gloaming“ iš programų aplanko (Applications) arba per „Spotlight“, ir mėnulis grįš į meniu juostą. Prisijungus programa pasileidžia ir pati."
+  },
+  "uninstall": {
+    "title": "Pašalinimas",
+    "steps": [
+      "Spustelėkite mėnulį meniu juostoje ir pasirinkite <strong>Baigti „Gloaming“ darbą</strong>. Išsijungdama programa atkuria ekrano ryškumą.",
+      "Nutempkite <strong>„Gloaming“</strong> iš programų aplanko (Applications) į šiukšlinę (Trash). Taip ji dingsta ir iš prisijungus atidaromų programų sąrašo. Jei vis tiek matote ją skiltyje „Sistemos nustatymai“ (System Settings) › „Bendra“ (General) › „Prisijungimo elementai“ (Login Items), pašalinkite ją ten.",
+      "Jei leidote įvesties stebėjimą, pašalinkite „Gloaming“ iš skilties „Sistemos nustatymai“ (System Settings) › „Privatumas ir sauga“ (Privacy &amp; Security) › „Įvesties stebėjimas“ (Input Monitoring).",
+      "Jei norite, ištrinkite ir likusius nustatymus: {path1}, {path2} ir {path3}."
+    ]
+  },
+  "risk": {
+    "title": "Naudokite savo rizika.",
+    "warranty": "„Gloaming“ – tai įrankis, kurį sukūriau sau ir dalijuosi tokiu, koks jis yra, pagal MIT licenciją. <strong>Nėra jokios garantijos ir jokio garantuoto palaikymo</strong>, o ekrano apšvietimas valdomas per privačią „Apple“ sistemos biblioteką, kuri po „macOS“ naujinimo gali nustoti veikti.",
+    "issues": "Radote klaidą ar turite pageidavimą? {issues}Praneškite „GitHub“ platformoje{/a}. Pranešimus peržiūriu, kiek spėju, bet nepažadu, kad į kiekvieną atsakysiu ar ko nors imsiuosi.",
+    "trust": "Nemiegančiu ir neužrakintu „Mac“ gali pasinaudoti bet kas, kas prie jo prieina. <strong>Naudokite programą tik ten, kur jaučiatės saugūs.</strong>"
+  },
+  "footer": {
+    "made_by": "Sukūrė {author}",
+    "report": "Pranešti apie problemą",
+    "licence": "MIT licencija",
+    "privacy": "Privatumas"
+  },
+  "notfound": {
+    "title": "Pasiklydote tamsoje",
+    "body": "Šiuo adresu nieko nėra. Galbūt puslapis perkeltas arba nuoroda klaidinga.",
+    "back": "Grįžti į „Gloaming“"
+  },
+  "privacy": {
+    "title": "Privatumas",
+    "description": "Ką renka „Gloaming“ programa ir svetainė: programa nerenka nieko, o svetainė anonimiškai skaičiuoja apsilankymus, ir to galite atsisakyti.",
+    "app_title": "Programa",
+    "app_body": "„Gloaming“ nieko nerenka. Ji niekur nesiunčia nei analizės duomenų, nei strigčių ataskaitų, nei asmens duomenų. Iš interneto ji gauna tik naujinių sąrašą iš „GitHub“, kai tikrina, ar yra nauja versija.",
+    "site_title": "Ši svetainė",
+    "site_what": "Kad žinočiau, kaip svetainė naudojama, ir galėčiau ją tobulinti, nedidelis scenarijus mano asmeninėje „Cloudflare“ paskyroje anonimiškai skaičiuoja apsilankymus. Jis įrašo, kurį puslapį žiūrite, kiek laiko jame būnate ir kiek slenkate žemyn, kurias nuorodas spustelite (pvz., atsisiuntimo), iš kurios svetainės atėjote, jūsų naršyklę, operacinę sistemą ir ekrano dydžio klasę bei apytikslę vietą (šalį, regioną ir miestą, nustatytus pagal ryšį).",
+    "site_storage": "Scenarijus jūsų įrenginyje nieko nesaugo: nei slapukų, nei duomenų vietinėje saugykloje. Jūsų IP adresas panaudojamas tik akimirkai, kad būtų nustatyta ta apytikslė vieta ir atskirti vienos dienos apsilankymai, ir niekada neįrašomas. Skirtingų dienų apsilankymų negalima susieti nei tarpusavyje, nei su jumis, o duomenys niekam neperduodami ir nenaudojami reklamai. Neapdoroti įvykiai saugomi tris mėnesius, vėliau lieka tik dienos sumos.",
+    "site_optout": "Niekas nesiunčiama, jei naršyklėje įjungta „Global Privacy Control“. Skaičiavimą šioje naršyklėje galite išjungti ir čia: {opt_out}neskaičiuoti mano apsilankymų{/a}. Persigalvojote? {opt_in}Vėl skaičiuoti mano apsilankymus{/a}. Jei skaičiavimo atsisakysite, svetainė naršyklėje įrašys tik šį vieną pasirinkimą, kad jį prisimintų.",
+    "site_language": "Jei meniu pasirinksite kalbą, svetainė šį pasirinkimą taip pat įsimins jūsų naršyklėje ir niekur kitur.",
+    "state_out": "Jūsų apsilankymai šioje svetainėje neskaičiuojami.",
+    "state_in": "Jūsų apsilankymai šioje svetainėje skaičiuojami anonimiškai.",
+    "questions_title": "Klausimai",
+    "questions_body": "Parašykite {issues}„GitHub“ platformoje{/a}.",
+    "updated": "Atnaujinta 2026 m. gruodžio 23 d."
+  }
+}
