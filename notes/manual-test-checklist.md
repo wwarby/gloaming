@@ -27,7 +27,10 @@ more, Fade 3 s.
 - [ ] Dim Now dims immediately; moving the pointer undoes it.
 - [ ] Pause Dimming › For 15 Minutes: no dimming; menu says "Paused for …";
       Resume Dimming works.
-- [ ] External display (if available): dims by gamma, goes black, restores. (manual)
+- [ ] External display (if available): dims by gamma, goes black, its light goes
+      out within about 25 s, and input brings it back within a few seconds. (manual)
+- [ ] Wake it within 5 s of going black: it stays on for the next minute. (manual)
+- [ ] Quit, and separately `kill -9`, while it's in standby: it wakes. (manual)
 - [ ] Connect or disconnect a display while dimmed: everything restores,
       then dims again if still idle. (manual)
 

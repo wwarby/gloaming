@@ -149,7 +149,7 @@ These paths are covered by unit tests and by an end-to-end functional test that 
 
 - **Closing the lid** still puts a MacBook to sleep unless an external display, keyboard and power are connected (clamshell mode). Preventing that needs admin rights, and Gloaming doesn't ask for them.
 - **Private API.** The backlight control uses a private Apple framework. A future macOS release could change or remove it. If it does, Gloaming falls back to gamma-only dimming, which still goes dark but may leave the backlight on.
-- **External displays** are dimmed with gamma only, because their backlight can't be controlled through DisplayServices. The picture goes black but the monitor's own backlight stays at its setting.
+- **External displays** dim with gamma. Once the picture is black, Gloaming puts the monitor into standby over its video cable (DDC/CI), so its light goes out too, and wakes it on input, which takes a couple of seconds. This needs an Apple silicon Mac and a monitor that reports a standby mode, with DDC/CI switched on in the monitor's own menu. Otherwise the picture goes black but the light stays on. A monitor that twice fails to wake, or disconnects in standby, is left on from then on. If one ever stays dark, press its power button.
 - **Secure input.** While a password field has focus, macOS hides keystrokes from event taps, so a key press might not wake the screen. Moving the pointer or touching the trackpad always does.
 - **Virtual input devices.** An agent that drives the Mac through a virtual HID device, rather than posting events, looks like real hardware and wakes the screen. None of the common tools work that way.
 - **Security.** Keeping the Mac awake and unlocked is the whole point, and it also means anyone at the keyboard can use it. Only run Gloaming somewhere you trust.
@@ -162,7 +162,7 @@ These paths are covered by unit tests and by an end-to-end functional test that 
 
 **Does it save power?** Some: the backlight is one of the biggest power draws on a laptop, and it's off. The Mac itself stays awake, because that's what the agents need.
 
-**Does it work on desktop Macs?** Yes. Displays without a built-in, controllable backlight are dimmed with gamma.
+**Does it work on desktop Macs?** Yes. Displays without a built-in, controllable backlight are dimmed with gamma, then put into standby if they support it.
 
 **Can I use it just to keep the Mac awake?** Yes. Turn off **Dim When Idle** and leave **Keep Mac Awake** on.
 
@@ -230,7 +230,7 @@ It runs the unit tests, archives the app, signs it with the Developer ID certifi
 | --- | --- |
 | `App/` | The menu bar app (SwiftUI `MenuBarExtra`): settings, the tick loop, sleep, wake and display observers, launch at login and updates. |
 | `Core/Sources/DimCore/` | Pure logic, fully unit-tested: the idle and dimming state machine, brightness maths, settings, the restore journal and the watchdog's decisions. |
-| `Core/Sources/DimSystem/` | The macOS side: DisplayServices backlight, gamma tables, idle timers, the input monitor, power assertions and logging. |
+| `Core/Sources/DimSystem/` | The macOS side: DisplayServices backlight, gamma tables, monitor standby over DDC/CI, idle timers, the input monitor, power assertions and logging. |
 | `Watchdog/` | `gloaming-watchdog`, the helper that restores the screen and relaunches the app if it dies or hangs. |
 | `Tests/Functional/` | The end-to-end test and a small probe tool for the display APIs. |
 | `notes/` | Measurements and the manual test checklist. |

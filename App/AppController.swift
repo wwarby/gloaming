@@ -12,6 +12,8 @@ final class AppController: ObservableObject {
     static let repoURL = URL(string: "https://github.com/wwarby/gloaming")!
     /// Best-endeavours issue reports; there is no other support channel.
     static let issuesURL = repoURL.appending(path: "issues")
+    /// Below the watchdog's hang timeout.
+    private static let monitorWakeWait: TimeInterval = 3
     private static let settingsKey = "settings.v1"
     private static let loginItemSetupKey = "loginItemSetUp"
 
@@ -38,6 +40,7 @@ final class AppController: ObservableObject {
     let journal: FileJournal
     let engine: DimEngine
     private let displays: SystemDisplays
+    private let monitorPower: MonitorPowerRunner
     private let hardwareMonitor: HardwareInputMonitor
     private let keepAwake: KeepAwake
     private let watchdog: WatchdogSupervisor
@@ -55,6 +58,11 @@ final class AppController: ObservableObject {
         text = LanguageChoice.localizer()
         journal = FileJournal(url: journalURL, log: log)
         displays = SystemDisplays(log: log)
+        monitorPower = MonitorPowerRunner(
+            power: MonitorPower(bus: DDCBus(log: log),
+                                store: FileMonitorStore(url: FileMonitorStore.url(besideJournal: journalURL), log: log),
+                                log: log),
+            clock: SystemClock())
         hardwareMonitor = HardwareInputMonitor(log: log)
         keepAwake = KeepAwake(reason: "Gloaming keeps the Mac awake for unattended work", log: log)
         watchdog = WatchdogSupervisor(journalURL: journalURL, log: log)
@@ -73,6 +81,7 @@ final class AppController: ObservableObject {
         log.log("launch \(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "?") displayServices=\(displays.hasDisplayServices)")
 
         engine.recoverFromPreviousRun()
+        monitorPower.refresh()
         installSignalHandlers()
         installObservers()
         setUpLoginItemOnFirstLaunch()
@@ -88,6 +97,8 @@ final class AppController: ObservableObject {
         stopped = true
         tickTask?.cancel()
         engine.restoreNow(reason: reason)
+        // The watchdog finishes the job if a monitor needs longer.
+        monitorPower.wakeAndWait(timeout: Self.monitorWakeWait)
         hardwareMonitor.stop()
         keepAwake.set(false)
         watchdog.signalCleanQuit()
@@ -152,6 +163,7 @@ final class AppController: ObservableObject {
             while !Task.isCancelled {
                 guard let self else { return }
                 self.engine.tick()
+                self.syncMonitorPower()
                 self.watchdog.heartbeat()
                 self.retryHardwareMonitorIfNeeded()
                 if self.engine.phase != self.phase || self.engine.isPaused != self.isPaused { self.refresh() }
@@ -181,7 +193,13 @@ final class AppController: ObservableObject {
         }
     }
 
+    /// Monitors go into standby only once the picture is fully black.
+    private func syncMonitorPower() {
+        monitorPower.setStandby(engine.phase == .black)
+    }
+
     private func refresh() {
+        syncMonitorPower()
         phase = engine.phase
         isPaused = engine.isPaused
         keepAwakeActive = keepAwake.isActive
@@ -217,10 +235,18 @@ final class AppController: ObservableObject {
     private func installObservers() {
         let ws = NSWorkspace.shared.notificationCenter
         observers.append(ws.addObserver(forName: NSWorkspace.willSleepNotification, object: nil, queue: .main) { [weak self] _ in
-            MainActor.assumeIsolated { self?.engine.systemWillSleep(); self?.refresh() }
+            MainActor.assumeIsolated {
+                self?.engine.systemWillSleep()
+                self?.monitorPower.wakeAndWait(timeout: Self.monitorWakeWait)
+                self?.refresh()
+            }
         })
         observers.append(ws.addObserver(forName: NSWorkspace.didWakeNotification, object: nil, queue: .main) { [weak self] _ in
-            MainActor.assumeIsolated { self?.engine.systemDidWake(); self?.refresh() }
+            MainActor.assumeIsolated {
+                self?.engine.systemDidWake()
+                self?.monitorPower.refresh()
+                self?.refresh()
+            }
         })
         // Switching user or logging out: put the screen back for the next session.
         observers.append(ws.addObserver(forName: NSWorkspace.sessionDidResignActiveNotification, object: nil, queue: .main) { [weak self] _ in
@@ -230,7 +256,11 @@ final class AppController: ObservableObject {
             MainActor.assumeIsolated { self?.engine.systemDidWake() }
         })
         observers.append(NotificationCenter.default.addObserver(forName: NSApplication.didChangeScreenParametersNotification, object: nil, queue: .main) { [weak self] _ in
-            MainActor.assumeIsolated { self?.engine.displaysChanged() }
+            MainActor.assumeIsolated {
+                self?.engine.displaysChanged()
+                self?.syncMonitorPower()
+                self?.monitorPower.refresh()
+            }
         })
     }
 
