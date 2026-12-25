@@ -122,8 +122,11 @@ final class Watchdog {
         switch action {
         case .none:
             log.log("app quit cleanly")
+            wakeMonitors(timeout: MonitorPowerRunner.unhurriedWake)
         case .restore(let relaunch):
             restoreBrightness(reason: "app exited unexpectedly")
+            // A relaunched app carries on waking them, so don't hold it up.
+            wakeMonitors(timeout: relaunch ? 3 : MonitorPowerRunner.unhurriedWake)
             if relaunch { relaunchApp() } else { log.log("not relaunching") }
         }
         exit(0)
@@ -137,6 +140,14 @@ final class Watchdog {
         let n = Restorer.restore(record, using: SystemDisplays(log: log), log: log)
         journal.clear()
         log.log("\(reason): restored brightness on \(n) display(s)")
+    }
+
+    /// Wakes monitors the app left in standby. Instant when there are none.
+    private func wakeMonitors(timeout: TimeInterval) {
+        let store = FileMonitorStore(url: FileMonitorStore.url(besideJournal: journal.url), log: log)
+        guard !store.load().asleep.isEmpty else { return }
+        MonitorPowerRunner(power: MonitorPower(bus: DDCBus(log: log), store: store, log: log), clock: SystemClock())
+            .wakeAndWait(timeout: timeout, untilSettled: true)
     }
 
     private func recentRelaunches() -> [Date] {
