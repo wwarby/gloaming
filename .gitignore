@@ -15,3 +15,4 @@ Core/.swiftpm/
 credentials/
 private_keys/
 Gloaming.xcodeproj/
+_site/
