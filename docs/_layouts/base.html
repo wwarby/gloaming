@@ -54,7 +54,7 @@
   <footer>
     <div class="wrap footer-inner">
       <p data-t="made_by">{{ t.footer.made_by | replace: p_author, a_author }}</p>
-      <nav aria-label="{{ t.nav.footer | escape }}"><a href="{{ site.repo_url }}">GitHub</a><a href="{{ site.repo_url }}/issues" data-t="report">{{ t.footer.report }}</a><a href="{{ site.repo_url }}/blob/main/LICENSE" data-t="licence">{{ t.footer.licence }}</a><a href="{{ base }}/privacy.html" data-t="privacy">{{ t.footer.privacy }}</a></nav>
+      <nav aria-label="{{ t.nav.footer | escape }}"><a href="{{ site.repo_url }}">GitHub</a><a href="{{ site.repo_url }}/issues" data-t="report">{{ t.footer.report }}</a><a href="{{ site.repo_url }}/blob/main/LICENSE" data-t="licence">{{ t.footer.licence }}</a><a href="{{ base }}/privacy.html" data-t="privacy">{{ t.footer.privacy }}</a><a href="https://unreasonablypopular.com{{ base }}/?utm_source=gloaming&amp;utm_medium=website&amp;utm_campaign=footer" data-t="more_apps">{{ t.footer.more_apps }}</a></nav>
     </div>
   </footer>
   <script src="/site.js?v={{ site.asset_version }}" defer></script>
