@@ -4,18 +4,19 @@
     "@graph": [
       {
         "@type": "SoftwareApplication",
-        "@id": "https://gloaming.wwarby.com/#app",
+        "@id": "https://gloaming.unreasonablypopular.com/#app",
         "name": "Gloaming",
         "description": {{ t.meta.description | jsonify }},
         "url": "{{ site.url }}{{ base }}/",
         "inLanguage": "{{ lang.hreflang }}",
-        "image": "https://gloaming.wwarby.com/img/icon.png",
+        "image": "https://gloaming.unreasonablypopular.com/img/icon.png",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "macOS 14 or later",
         "downloadUrl": "https://github.com/wwarby/gloaming/releases/latest/download/Gloaming.dmg",
         "isAccessibleForFree": true,
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "license": "https://opensource.org/licenses/MIT",
+        "publisher": { "@type": "Organization", "@id": "https://unreasonablypopular.com/#company", "name": "Unreasonably Popular", "url": "https://unreasonablypopular.com/" },
         "author": { "@id": "https://wwarby.com/#me" },
         "sameAs": ["https://github.com/wwarby/gloaming"]
       },
@@ -27,11 +28,11 @@
       },
       {
         "@type": "WebSite",
-        "@id": "https://gloaming.wwarby.com/#website",
+        "@id": "https://gloaming.unreasonablypopular.com/#website",
         "name": "Gloaming",
-        "url": "https://gloaming.wwarby.com/",
+        "url": "https://gloaming.unreasonablypopular.com/",
         "inLanguage": {{ site.data.languages | map: "hreflang" | jsonify }},
-        "publisher": { "@id": "https://wwarby.com/#me" }
+        "publisher": { "@id": "https://unreasonablypopular.com/#company" }
       }
     ]
   }

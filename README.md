@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/wwarby/gloaming/releases/latest/download/Gloaming.dmg"><strong>Download for Mac</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://gloaming.wwarby.com">Website</a>
+  <a href="https://gloaming.unreasonablypopular.com">Website</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/wwarby/gloaming/releases">Releases</a>
 </p>
@@ -235,7 +235,7 @@ It runs the unit tests, archives the app, signs it with the Developer ID certifi
 | `Tests/Functional/` | The end-to-end test and a small probe tool for the display APIs. |
 | `notes/` | Measurements and the manual test checklist. |
 | `scripts/` | Release, install, clean and icon scripts. |
-| `docs/` | The website, [gloaming.wwarby.com](https://gloaming.wwarby.com), built with Jekyll and served by Cloudflare (`cloudflare/`) on every push to `main`. `_data/i18n/` holds its text, one file per language. |
+| `docs/` | The website, [gloaming.unreasonablypopular.com](https://gloaming.unreasonablypopular.com), built with Jekyll and served by Cloudflare (`cloudflare/`) on every push to `main`. `_data/i18n/` holds its text, one file per language. |
 | `project.yml` | The XcodeGen project spec. |
 
 ## Licence
