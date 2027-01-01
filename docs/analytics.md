@@ -2,7 +2,7 @@
 
 The Gloaming **app** sends no analytics.
 
-The **website** (gloaming.wwarby.com) loads the anonymous, cookie-free usage script `https://i.wwarby.com/s.js` with site ID `gloaming-site` on every page. It stores nothing on the device, sends nothing on localhost or with Global Privacy Control on, and honours the opt-out link on `privacy.html`. What it collects is described on that page.
+The **website** (gloaming.unreasonablypopular.com) loads the anonymous, cookie-free usage script `https://i.wwarby.com/s.js` with site ID `gloaming-site` on every page. It stores nothing on the device, sends nothing on localhost or with Global Privacy Control on, and honours the opt-out link on `privacy.html`. What it collects is described on that page.
 
 | Event | When it fires | Properties |
 | --- | --- | --- |
