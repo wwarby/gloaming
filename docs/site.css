@@ -88,7 +88,7 @@ h1 { font-family: var(--serif); font-weight: 350; font-variation-settings: "opsz
 .term { position: absolute; left: 7%; top: 16%; right: 7%; bottom: 9%; border-radius: 10px; background: #16142a; border: 1px solid #2e2a4a; padding: 36px 18px 16px; font-family: var(--mono); font-size: 12.5px; line-height: 1.75; color: #c8c2df; overflow: hidden; }
 .term::before { content: ""; position: absolute; top: 12px; left: 14px; width: 10px; height: 10px; border-radius: 50%; background: #ff5f57; box-shadow: 16px 0 #febc2e, 32px 0 #28c840; }
 .term p { white-space: nowrap; opacity: 0; animation: line 16s infinite var(--t, 0s); }
-.term .ok { color: #8fd6a5; } .term .dim { color: #7b7598; } .term .acc { color: #e8b98a; }
+.term .ok { color: #8fd6a5; } .term .dim { color: #8e88ab; } .term .acc { color: #e8b98a; }
 @keyframes line { 0% { opacity: 0; } 2%, 78% { opacity: 1; } 84%, 100% { opacity: 0; } }
 .shade { position: absolute; inset: 0; background: #000; opacity: 0; animation: shade 16s infinite; pointer-events: none; }
 @keyframes shade { 0%, 34% { opacity: 0; } 44%, 80% { opacity: 0.985; } 88%, 100% { opacity: 0; } }
